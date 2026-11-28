@@ -1,22 +1,21 @@
 # Daily AI & DB News
 
-_Last updated: 2026-11-28T13:04:13.287073+13:00._
+_Last updated: 2026-11-29T11:30:00.178318+13:00._
 
-[Read the latest digest](digests/2026-11-28.html)
+[Read the latest digest](digests/2026-11-29.html)
 
 ## Latest top links
 
-- [How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models on Plausible-but-Wrong Patches](https://arxiv.org/abs/2611.33639) — arXiv cs.AI
-- [Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments](https://arxiv.org/abs/2611.34254) — arXiv cs.AI
-- [Letting Models Manage Their Own Context: Where We Stand](https://arxiv.org/abs/2611.34147) — arXiv cs.AI
-- [Context Scaling: A New Frontier of AI Scaling](https://arxiv.org/abs/2611.33160) — arXiv cs.AI
-- [Sports Agent: A Self-Evolving System for Conversational Data Analytics](https://arxiv.org/abs/2611.33700) — arXiv cs.CL
-- [Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents](https://arxiv.org/abs/2611.34341) — arXiv cs.CL
-- [Under the Influence -- of What? A Controlled Evaluation of Influence Functions](https://arxiv.org/abs/2611.34373) — arXiv cs.CL
-- [When Skills Fail to Compose: Compatibility and Retention in Language Models](https://arxiv.org/abs/2611.34398) — arXiv cs.CL
+- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) — TechCrunch AI
+- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) — TechCrunch AI
+- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) — TechCrunch AI
+- [Christophe Pettus: All Your GUCs in a Row: send_abort_for_crash and send_abort_for_kill](https://postgr.es/p/9EA) — Planet PostgreSQL
+- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) — The Verge AI
+- [Ryan Lambert: Postgres 19 Upgrade from Postgres 15](https://postgr.es/p/9ED) — Planet PostgreSQL
 
 ## Recent digests
 
+- [2026-11-29](digests/2026-11-29.html)
 - [2026-11-28](digests/2026-11-28.html)
 - [2026-11-27](digests/2026-11-27.html)
 - [2026-11-26](digests/2026-11-26.html)
@@ -46,7 +45,6 @@ _Last updated: 2026-11-28T13:04:13.287073+13:00._
 - [2026-11-02](digests/2026-11-02.html)
 - [2026-11-01](digests/2026-11-01.html)
 - [2026-10-31](digests/2026-10-31.html)
-- [2026-10-30](digests/2026-10-30.html)
 
 ## About this site
 
