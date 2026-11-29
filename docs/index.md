@@ -1,20 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-11-29T11:30:00.178318+13:00._
+_Last updated: 2026-11-30T11:42:15.639327+13:00._
 
-[Read the latest digest](digests/2026-11-29.html)
+[Read the latest digest](digests/2026-11-30.html)
 
 ## Latest top links
 
-- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) — TechCrunch AI
-- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) — TechCrunch AI
-- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) — TechCrunch AI
-- [Christophe Pettus: All Your GUCs in a Row: send_abort_for_crash and send_abort_for_kill](https://postgr.es/p/9EA) — Planet PostgreSQL
-- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) — The Verge AI
-- [Ryan Lambert: Postgres 19 Upgrade from Postgres 15](https://postgr.es/p/9ED) — Planet PostgreSQL
+- [Chris van Eijk: Peer authentication failed for user "postgres": fixes](https://postgr.es/p/9EH) — Planet PostgreSQL
+- [Christophe Pettus: All Your GUCs in a Row: serializable_buffers](https://postgr.es/p/9EE) — Planet PostgreSQL
+- [Hollis Varden: Upserts, partitions, triggers and string matching on PostgreSQL 18](https://postgr.es/p/9EF) — Planet PostgreSQL
+- [From smart contact lenses to smart bandages, tech is getting closer to the human body](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/) — TechCrunch AI
+- [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/) — TechCrunch AI
+- [Handling Errors Action Sequences In Dataflows Gen2](https://blog.crossjoin.co.uk/2026/11/29/handling-errors-action-sequences-in-dataflows-gen2/) — Chris Webb's BI Blog
+- [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) — TechCrunch AI
+- [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week) — The Verge AI
 
 ## Recent digests
 
+- [2026-11-30](digests/2026-11-30.html)
 - [2026-11-29](digests/2026-11-29.html)
 - [2026-11-28](digests/2026-11-28.html)
 - [2026-11-27](digests/2026-11-27.html)
@@ -44,7 +47,6 @@ _Last updated: 2026-11-29T11:30:00.178318+13:00._
 - [2026-11-03](digests/2026-11-03.html)
 - [2026-11-02](digests/2026-11-02.html)
 - [2026-11-01](digests/2026-11-01.html)
-- [2026-10-31](digests/2026-10-31.html)
 
 ## About this site
 
