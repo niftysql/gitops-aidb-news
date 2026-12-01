@@ -1,107 +1,267 @@
 {
-  "digest_date": "2026-11-30",
-  "generated_at": "2026-11-30T11:42:15.639327+13:00",
+  "digest_date": "2026-12-01",
+  "generated_at": "2026-12-01T19:56:08.139085+13:00",
   "items": [
     {
-      "canonical_url": "https://postgr.es/p/9EH",
-      "published": "2026-11-29T22:30:11+00:00",
+      "canonical_url": "https://www.sqlservercentral.com/blogs/integrating-agentdba-into-claude-code-with-mcp",
+      "published": "2026-11-30T14:45:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "claude",
+        "agent",
+        "mcp",
+        "sql"
+      ],
+      "score": 10.0,
+      "source": "SQLServerCentral",
+      "summary": "The goal is simple: register AgentDBA as an MCP server in Claude Code, so Claude can call it from the console alongside other sources such as other agents, documentation... The post Integrating AgentDBA into Claude Code with MCP appeared first on SQLServerCentral .",
+      "title": "Integrating AgentDBA into Claude Code with MCP",
+      "url": "https://www.sqlservercentral.com/blogs/integrating-agentdba-into-claude-code-with-mcp"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2611.36016",
+      "published": "2026-12-01T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "inference",
+        "training",
+        "fabric"
+      ],
+      "score": 9.2,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2611.36016v1 Announce Type: new Abstract: When a reasoning model encounters a problem with a missing premise, its chain of thought often diagnoses the missing information explicitly -- yet overrides that diagnosis, invents a convenient assumption, and commits to a fabricated answer. Prompting the model to abstain helps only partially at inference time, while conventional post-training assumes that calibrating abstention in weights requires curated datasets of answerable and unanswerable queries. We challenge this assumption with AbstentionOPSD, on-policy reverse-KL self-distillation from a frozen, abstention-prompted copy of the model…",
+      "title": "AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains",
+      "url": "https://arxiv.org/abs/2611.36016"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2611.35187",
+      "published": "2026-12-01T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "gpt",
+        "model"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o is a competent judge who applies precedent correctly. GPT-4o disregards the illegally irrelevant factor of sympathy, similar to students who were sub…",
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "url": "https://arxiv.org/abs/2611.35187"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2611.35635",
+      "published": "2026-12-01T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "benchmark",
+        "oracle"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2611.35635v1 Announce Type: new Abstract: As LLM-based coding agents become increasingly capable of generating visual interactive applications, the bottleneck shifts from code generation to verification. Accordingly, verification moves beyond code-level tests, as many defects surface only through GUI interactions. This underscores the need for \\emph{GUI traversal testing}, which explores applications through their GUIs and reports defective behaviors. With strong visual reasoning ability, VLM-powered GUI agents offer a promising approach to this task. However, existing GUI-agent benchmarks evaluate either navigation capability with tas…",
+      "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+      "url": "https://arxiv.org/abs/2611.35635"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2611.35645",
+      "published": "2026-12-01T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "agent",
+        "benchmark"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2611.35645v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly capable of multi-step decision-making, yet their ability to sustain long-horizon control in real-world dynamic systems has received limited study. In public transit, control actions have delayed and interacting consequences: for example, bus holding changes vehicle headways and passenger queues, thereby altering the conditions encountered by subsequent vehicles and the future validity of past experience. We introduce LongBusBench, a data-grounded benchmark for evaluating LLM agents in long-horizon bus control under evolving operating conditions…",
+      "title": "LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control",
+      "url": "https://arxiv.org/abs/2611.35645"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+      "published": "2026-11-30T15:59:45+00:00",
+      "reasons": [
+        "fresh <30h",
+        "anthropic",
+        "model",
+        "training"
+      ],
+      "score": 7.8,
+      "source": "TechCrunch AI",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+      "canonical_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "published": "2026-11-30T08:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "agent",
+        "enterprise"
+      ],
+      "score": 7.7,
+      "source": "OpenAI Blog",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+      "published": "2026-11-30T21:17:40+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "anthropic"
+      ],
+      "score": 6.9,
+      "source": "TechCrunch AI",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+      "published": "2026-11-30T20:09:28+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "model"
+      ],
+      "score": 6.9,
+      "source": "TechCrunch AI",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "published": "2026-11-30T19:14:07+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "gpt"
+      ],
+      "score": 6.8,
+      "source": "The Verge AI",
+      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "published": "2026-11-30T15:03:11+00:00",
+      "reasons": [
+        "fresh <30h",
+        "training",
+        "chip",
+        "security"
+      ],
+      "score": 6.8,
+      "source": "The Verge AI",
+      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+    },
+    {
+      "canonical_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "published": "2026-11-30T15:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "training"
+      ],
+      "score": 6.6,
+      "source": "Google AI Blog",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "published": "2026-11-30T00:00:00+00:00",
+      "reasons": [
+        "recent <72h",
+        "openai",
+        "ai safety"
+      ],
+      "score": 6.1,
+      "source": "OpenAI Blog",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "published": "2026-11-30T15:15:41+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "anthropic"
+      ],
+      "score": 6.0,
+      "source": "The Verge AI",
+      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "published": "2026-11-30T15:10:04+00:00",
+      "reasons": [
+        "fresh <30h",
+        "anthropic",
+        "model"
+      ],
+      "score": 6.0,
+      "source": "The Verge AI",
+      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9ER",
+      "published": "2026-12-01T02:00:00+00:00",
       "reasons": [
         "fresh <12h",
         "sql"
       ],
       "score": 5.5,
       "source": "Planet PostgreSQL",
-      "summary": "PostgreSQL's Peer authentication failed, measured on the Debian and Ubuntu packages: why sudo -u postgres works, -h localhost, pg_ident.conf and psycopg2.",
-      "title": "Chris van Eijk: Peer authentication failed for user \"postgres\": fixes",
-      "url": "https://postgr.es/p/9EH"
+      "summary": "`server_version` and `server_version_num` look simple until you upgrade packages without restarting the server, or put a pooler in front of it. (I consult on PostgreSQL through PGX Inc..)",
+      "title": "Christophe Pettus: All Your GUCs in a Row: server_version and server_version_num",
+      "url": "https://postgr.es/p/9ER"
     },
     {
-      "canonical_url": "https://postgr.es/p/9EE",
-      "published": "2026-11-29T02:00:00+00:00",
+      "canonical_url": "https://postgr.es/p/9EP",
+      "published": "2026-11-30T18:54:04+00:00",
       "reasons": [
         "fresh <30h",
-        "sql"
+        "sql",
+        "developer"
       ],
-      "score": 4.7,
+      "score": 5.5,
       "source": "Planet PostgreSQL",
-      "summary": "PostgreSQL's `serializable_buffers` controls the cache for serializable transaction metadata. (I consult on PostgreSQL through PGX Inc..)",
-      "title": "Christophe Pettus: All Your GUCs in a Row: serializable_buffers",
-      "url": "https://postgr.es/p/9EE"
+      "summary": "Read time: ~8 minutes PostgreSQL 19 finally lets INSERT hand back the row that already exists, no dummy update, no exception block, no second round trip. PostgreSQL 19 was released on November 19, 2026 . With it, I’m starting a new series: what’s new in PostgreSQL 19 primarily for application developers , the people writing SQL and PL/pgSQL every day, or supporting migrations to PostgreSQL. Part 1 starts with the feature that removes a workaround almost every code base carries: INSERT … ON CONFLICT DO SELECT . The Pattern Every Application Writes Every application has a get-or-create: Register a user by email Find or create a tag Resolve a c…",
+      "title": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 1: INSERT ON CONFLICT DO SELECT",
+      "url": "https://postgr.es/p/9EP"
     },
     {
-      "canonical_url": "https://postgr.es/p/9EF",
-      "published": "2026-11-29T00:00:00+00:00",
+      "canonical_url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+      "published": "2026-11-30T13:00:00+00:00",
       "reasons": [
         "fresh <30h",
-        "sql"
-      ],
-      "score": 4.7,
-      "source": "Planet PostgreSQL",
-      "summary": "Twenty-one small measurements this week, mostly about writing rows and matching text. Two of them went the other way from what I expected. Setup PostgreSQL 18.6, built from source, default settings (work_mem 4MB, shared_buffers 128MB). The database collation is C. MacBook Air M5, 24 GB RAM. Same machine as my previous posts. Query times are EXPLAIN (ANALYZE, BUFFERS, TIMING OFF) execution time, run several times in one session, first run thrown away, median of the rest (3 unless I say otherwise). Inserts, upserts and MERGE ran inside a transaction that I rolled back, so each run starts from the same table. Where I give seconds, that is wall…",
-      "title": "Hollis Varden: Upserts, partitions, triggers and string matching on PostgreSQL 18",
-      "url": "https://postgr.es/p/9EF"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
-      "published": "2026-11-29T21:54:57+00:00",
-      "reasons": [
-        "fresh <12h",
+        "mistral",
         "startup"
       ],
-      "score": 4.3,
-      "source": "TechCrunch AI",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-      "published": "2026-11-29T15:36:00+00:00",
-      "reasons": [
-        "fresh <12h",
-        "funding"
-      ],
-      "score": 4.3,
-      "source": "TechCrunch AI",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-    },
-    {
-      "canonical_url": "https://blog.crossjoin.co.uk/2026/11/29/handling-errors-action-sequences-in-dataflows-gen2",
-      "published": "2026-11-29T20:41:47+00:00",
-      "reasons": [
-        "fresh <12h"
-      ],
-      "score": 4.0,
-      "source": "Chris Webb's BI Blog",
-      "summary": "Following on from my post two weeks ago about report bursting in Dataflows Gen2, I’ve learned something new about action sequences in M (thanks to Curt Hagenlocher for this, although it is mentioned in Ben Gribaudo’s post on actions) which deserves its own post. Let’s take the first example I gave in that previous post … Continue reading Handling Errors Action Sequences In Dataflows Gen2 →",
-      "title": "Handling Errors Action Sequences In Dataflows Gen2",
-      "url": "https://blog.crossjoin.co.uk/2026/11/29/handling-errors-action-sequences-in-dataflows-gen2/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
-      "published": "2026-11-29T21:29:31+00:00",
-      "reasons": [
-        "fresh <12h"
-      ],
-      "score": 3.5,
-      "source": "TechCrunch AI",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
-    },
-    {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "published": "2026-11-29T21:43:48+00:00",
-      "reasons": [
-        "fresh <12h"
-      ],
-      "score": 3.4,
-      "source": "The Verge AI",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+      "score": 5.1,
+      "source": "MIT Technology Review AI",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
     }
   ]
 }
