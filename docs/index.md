@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-01T19:56:08.139085+13:00._
+_Last updated: 2026-12-03T02:55:24.517917+13:00._
 
-[Read the latest digest](digests/2026-12-01.html)
+[Read the latest digest](digests/2026-12-03.html)
 
 ## Latest top links
 
-- [Integrating AgentDBA into Claude Code with MCP](https://www.sqlservercentral.com/blogs/integrating-agentdba-into-claude-code-with-mcp) — SQLServerCentral
-- [AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains](https://arxiv.org/abs/2611.36016) — arXiv cs.AI
-- [Judge AI: A Case-Study of Large Language Models as Judges](https://arxiv.org/abs/2611.35187) — arXiv cs.AI
-- [GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects](https://arxiv.org/abs/2611.35635) — arXiv cs.AI
-- [LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control](https://arxiv.org/abs/2611.35645) — arXiv cs.AI
-- [Anthropic delays its next AI model as Amodei calls for laws to slow the frontier](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/) — TechCrunch AI
-- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) — OpenAI Blog
-- [OpenAI echoes Anthropic’s call to pace AI, minus the details](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/) — TechCrunch AI
+- [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) — TechCrunch AI
+- [Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/) — TechCrunch AI
+- [Are You Copying Agent Jobs the Right Way?](https://www.sqlservercentral.com/blogs/are-you-copying-agent-jobs-the-right-way) — SQLServerCentral
+- [Anthropic seemed poised to end privacy — then its research dropped](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped) — The Verge AI
+- [What's New in SQL Server for the Developer: SQL Server 2017](https://www.sqlservercentral.com/blogs/whats-new-in-sql-server-for-the-developer-sql-server-2017) — SQLServerCentral
+- [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history) — The Verge AI
+- [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) — OpenAI Blog
+- [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/) — MIT Technology Review AI
 
 ## Recent digests
 
+- [2026-12-03](digests/2026-12-03.html)
 - [2026-12-01](digests/2026-12-01.html)
 - [2026-11-30](digests/2026-11-30.html)
 - [2026-11-29](digests/2026-11-29.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-01T19:56:08.139085+13:00._
 - [2026-11-05](digests/2026-11-05.html)
 - [2026-11-04](digests/2026-11-04.html)
 - [2026-11-03](digests/2026-11-03.html)
-- [2026-11-02](digests/2026-11-02.html)
 
 ## About this site
 
