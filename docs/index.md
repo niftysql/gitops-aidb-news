@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-03T02:55:24.517917+13:00._
+_Last updated: 2026-12-04T07:14:43.600214+13:00._
 
-[Read the latest digest](digests/2026-12-03.html)
+[Read the latest digest](digests/2026-12-04.html)
 
 ## Latest top links
 
-- [OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) — TechCrunch AI
-- [Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/) — TechCrunch AI
-- [Are You Copying Agent Jobs the Right Way?](https://www.sqlservercentral.com/blogs/are-you-copying-agent-jobs-the-right-way) — SQLServerCentral
-- [Anthropic seemed poised to end privacy — then its research dropped](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped) — The Verge AI
-- [What's New in SQL Server for the Developer: SQL Server 2017](https://www.sqlservercentral.com/blogs/whats-new-in-sql-server-for-the-developer-sql-server-2017) — SQLServerCentral
-- [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history) — The Verge AI
-- [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) — OpenAI Blog
-- [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/) — MIT Technology Review AI
+- [AgentDBA & Business Context](https://www.sqlservercentral.com/blogs/agentdba-business-context) — SQLServerCentral
+- [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](https://arxiv.org/abs/2612.03867) — arXiv cs.CL
+- [Bitcoin prices plunge after warnings of AI cryptography risks](https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security) — The Verge AI
+- [Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue](https://arxiv.org/abs/2612.02814) — arXiv cs.CL
+- [Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 2: SELECT expression INTO in PL/pgSQL](https://postgr.es/p/9Fj) — Planet PostgreSQL
+- [Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement) — The Verge AI
+- [OpenAI just dropped the cost of Dots by $80 a month](https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign) — The Verge AI
+- [Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering](https://arxiv.org/abs/2612.03321) — arXiv cs.CL
 
 ## Recent digests
 
+- [2026-12-04](digests/2026-12-04.html)
 - [2026-12-03](digests/2026-12-03.html)
 - [2026-12-01](digests/2026-12-01.html)
 - [2026-11-30](digests/2026-11-30.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-03T02:55:24.517917+13:00._
 - [2026-11-06](digests/2026-11-06.html)
 - [2026-11-05](digests/2026-11-05.html)
 - [2026-11-04](digests/2026-11-04.html)
-- [2026-11-03](digests/2026-11-03.html)
 
 ## About this site
 
