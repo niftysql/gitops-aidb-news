@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-04T07:14:43.600214+13:00._
+_Last updated: 2026-12-05T12:17:16.078905+13:00._
 
-[Read the latest digest](digests/2026-12-04.html)
+[Read the latest digest](digests/2026-12-05.html)
 
 ## Latest top links
 
-- [AgentDBA & Business Context](https://www.sqlservercentral.com/blogs/agentdba-business-context) — SQLServerCentral
-- [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](https://arxiv.org/abs/2612.03867) — arXiv cs.CL
-- [Bitcoin prices plunge after warnings of AI cryptography risks](https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security) — The Verge AI
-- [Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue](https://arxiv.org/abs/2612.02814) — arXiv cs.CL
-- [Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 2: SELECT expression INTO in PL/pgSQL](https://postgr.es/p/9Fj) — Planet PostgreSQL
-- [Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement) — The Verge AI
-- [OpenAI just dropped the cost of Dots by $80 a month](https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign) — The Verge AI
-- [Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering](https://arxiv.org/abs/2612.03321) — arXiv cs.CL
+- [How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B](https://arxiv.org/abs/2612.05890) — arXiv cs.CL
+- [KACoBench: Kernel-Algorithm Co-Optimization for Neural Network Inference](https://arxiv.org/abs/2612.05286) — arXiv cs.AI
+- [SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills](https://arxiv.org/abs/2612.04441) — arXiv cs.AI
+- [Enhanced Two-Phase Membership Inference Attacks on Large Language Models](https://arxiv.org/abs/2612.05728) — arXiv cs.CL
+- [Intelligence as a Resource](https://arxiv.org/abs/2612.04545) — arXiv cs.AI
+- [PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation](https://arxiv.org/abs/2612.04775) — arXiv cs.AI
+- [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) — Anthropic Research
+- [FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition](https://arxiv.org/abs/2612.04743) — arXiv cs.CL
 
 ## Recent digests
 
+- [2026-12-05](digests/2026-12-05.html)
 - [2026-12-04](digests/2026-12-04.html)
 - [2026-12-03](digests/2026-12-03.html)
 - [2026-12-01](digests/2026-12-01.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-04T07:14:43.600214+13:00._
 - [2026-11-07](digests/2026-11-07.html)
 - [2026-11-06](digests/2026-11-06.html)
 - [2026-11-05](digests/2026-11-05.html)
-- [2026-11-04](digests/2026-11-04.html)
 
 ## About this site
 
