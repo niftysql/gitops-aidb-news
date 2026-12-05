@@ -1,0 +1,221 @@
+{
+  "digest_date": "2026-12-06",
+  "generated_at": "2026-12-06T11:42:54.305580+13:00",
+  "items": [
+    {
+      "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published": "2026-12-05T00:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "anthropic",
+        "model",
+        "research"
+      ],
+      "score": 9.4,
+      "source": "Anthropic News",
+      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "published": "2026-12-05T20:22:40+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "anthropic",
+        "research",
+        "security"
+      ],
+      "score": 8.5,
+      "source": "TechCrunch AI",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "published": "2026-12-05T19:49:32+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "anthropic",
+        "security"
+      ],
+      "score": 7.6,
+      "source": "The Verge AI",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "canonical_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "2026-12-05T09:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "anthropic"
+      ],
+      "score": 6.9,
+      "source": "OpenAI Blog",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "published": "2026-12-05T00:14:47+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "model"
+      ],
+      "score": 6.1,
+      "source": "TechCrunch AI",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "published": "2026-12-05T15:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model"
+      ],
+      "score": 5.1,
+      "source": "The Verge AI",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/terraform-aurora-postgresql-on-free-tier",
+      "published": "2026-12-04T22:23:53+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql"
+      ],
+      "score": 4.9,
+      "source": "SQLServerCentral",
+      "summary": "I wanted to create an Amazon Aurora PostgreSQL database on AWS using Terraform. The goal was to automate the infrastructure deployment and connect to the database using pgAdmin or... The post Terraform Aurora PostgreSQL on Free Tier appeared first on SQLServerCentral .",
+      "title": "Terraform Aurora PostgreSQL on Free Tier",
+      "url": "https://www.sqlservercentral.com/blogs/terraform-aurora-postgresql-on-free-tier"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9FK",
+      "published": "2026-12-05T07:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql"
+      ],
+      "score": 4.7,
+      "source": "Planet PostgreSQL",
+      "summary": "Set up HugePages for PostgreSQL: size shared_buffers, get the page count from the server, disable Transparent HugePages and verify the result.",
+      "title": "Frank Glück: Enable HugePages for PostgreSQL: A Practical Guide",
+      "url": "https://postgr.es/p/9FK"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9FJ",
+      "published": "2026-12-05T02:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql"
+      ],
+      "score": 4.7,
+      "source": "Planet PostgreSQL",
+      "summary": "Sizing shared_buffers is not about hitting a magic percentage: it is about avoiding the valley between two good regions. (I consult on PostgreSQL through PGX Inc..)",
+      "title": "Christophe Pettus: All Your GUCs in a Row: shared_buffers, Part 2 (with shared_memory_size, shared_memory_size_in_huge_pages and shared_memory_type)",
+      "url": "https://postgr.es/p/9FJ"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "published": "2026-12-04T22:07:35+00:00",
+      "reasons": [
+        "fresh <30h",
+        "chip"
+      ],
+      "score": 4.4,
+      "source": "TechCrunch AI",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+      "published": "2026-12-04T18:52:15+00:00",
+      "reasons": [
+        "fresh <30h",
+        "chip"
+      ],
+      "score": 4.4,
+      "source": "TechCrunch AI",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+      "published": "2026-12-04T15:47:36+00:00",
+      "reasons": [
+        "recent <72h",
+        "agent"
+      ],
+      "score": 3.6,
+      "source": "AWS Machine Learning Blog",
+      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
+    },
+    {
+      "canonical_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "published": "2026-12-04T15:30:06+00:00",
+      "reasons": [
+        "recent <72h",
+        "model"
+      ],
+      "score": 3.6,
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "published": "2026-12-04T18:45:03+00:00",
+      "reasons": [
+        "fresh <30h"
+      ],
+      "score": 2.6,
+      "source": "The Verge AI",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9FD",
+      "published": "2026-12-04T12:15:04+00:00",
+      "reasons": [
+        "recent <72h"
+      ],
+      "score": 2.2,
+      "source": "Planet PostgreSQL",
+      "summary": "I’m so pleased to announce that Bruce Momjian will be joining us in January to discuss his talk, What’s Missing in Postgres? , given at 2026.pgconf.dev . If you’re interested in joining us, please sign up using this form and I will send you an invite to one of the sessions. Sign up now : invites will be sent December 22nd. Read more »",
+      "title": "Robert Haas: Hacking Workshop for January 2027",
+      "url": "https://postgr.es/p/9FD"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "published": "2026-12-04T13:57:34+00:00",
+      "reasons": [
+        "recent <72h"
+      ],
+      "score": 1.8,
+      "source": "The Verge AI",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    }
+  ]
+}
