@@ -1,0 +1,256 @@
+{
+  "digest_date": "2026-12-08",
+  "generated_at": "2026-12-08T18:05:30.339710+13:00",
+  "items": [
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock",
+      "published": "2026-12-07T16:10:22+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "claude",
+        "model",
+        "inference"
+      ],
+      "score": 9.5,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
+      "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore",
+      "published": "2026-12-07T16:16:39+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "mcp",
+        "enterprise"
+      ],
+      "score": 8.6,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no new governance model.",
+      "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Gf",
+      "published": "2026-12-07T14:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "sql"
+      ],
+      "score": 8.1,
+      "source": "Planet PostgreSQL",
+      "summary": "Wire a “smart” LLM memory layer into an incident-response agent, let it run across fifty deployment sessions, and ask it one deceptively simple question on Friday afternoon: “Which commit SHA and --ring_buffer_slots flag mitigated CVE-2026-4113 back in January, and what port was billing-worker using before the May migration?” Nine times out of ten, a write-time extraction pipeline hands back a confident hallucination — or nothing at all. When the turn happened months ago, the memory wrapper fed your raw transcript to a smaller extraction model, distilled five lines of terminal context into {\"entity\": \"billing-worker\", \"status\": \"mitigated\"}…",
+      "title": "Aleksei Aleinikov: AI Agent Memory: Mem0 vs Letta vs Zep vs Postgres & SQLite FTS5",
+      "url": "https://postgr.es/p/9Gf"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning",
+      "published": "2026-12-07T16:15:32+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "mcp"
+      ],
+      "score": 7.8,
+      "source": "AWS Machine Learning Blog",
+      "summary": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-model token usage by 75%.",
+      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+      "published": "2026-12-07T21:20:42+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "training"
+      ],
+      "score": 6.9,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "published": "2026-12-07T18:26:12+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "agent"
+      ],
+      "score": 6.8,
+      "source": "The Verge AI",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    },
+    {
+      "canonical_url": "https://www.anthropic.com/research/social-science-rct",
+      "published": "2026-12-07T00:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "claude",
+        "agent"
+      ],
+      "score": 6.7,
+      "source": "Anthropic Research",
+      "summary": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
+      "title": "Can coding agents accelerate social science?",
+      "url": "https://www.anthropic.com/research/social-science-rct"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/quick-secure-data-loads-with-claude",
+      "published": "2026-12-07T14:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "claude",
+        "sql"
+      ],
+      "score": 6.6,
+      "source": "SQLServerCentral",
+      "summary": "I have been using AI regularly, but less than I was while experimenting earlier in 2026. I’ve found that guiding it along in some of my work, lots of... The post Quick, Secure Data Loads with Claude appeared first on SQLServerCentral .",
+      "title": "Quick, Secure Data Loads with Claude",
+      "url": "https://www.sqlservercentral.com/blogs/quick-secure-data-loads-with-claude"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Gk",
+      "published": "2026-12-07T15:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "sql"
+      ],
+      "score": 6.4,
+      "source": "Planet PostgreSQL",
+      "summary": "Why Average Active Sessions (AAS) is the first metric to check during a Postgres incident, how it grounds AI agents in real evidence, and how pg_ash 2.0 delivers zero-bloat ASH in one SQL file.",
+      "title": "Nikolay Samokhvalov: pg_ash 2.0: Active Session History in pure SQL, built for humans and AI agents",
+      "url": "https://postgr.es/p/9Gk"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Gj",
+      "published": "2026-12-08T03:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql",
+        "developer"
+      ],
+      "score": 6.3,
+      "source": "Planet PostgreSQL",
+      "summary": "Read time: ~5 minutes COPY keeps getting friendlier. PostgreSQL 19 lets it speak JSON, read partitioned tables directly, and load a messy file without throwing whole rows away. This is Part 5 of my series on what’s new in PostgreSQL 19 for application developers. [ part 1 – insert-on-conflict-do-select/ , part 2 – select-expression-into-plpgsql , part 3 – gnore-nulls-window-functions , part 4 – JSON for App Developers ] COPY has been a regular in my “what’s new” posts. In PostgreSQL 17 it learned ON_ERROR ignore . In PostgreSQL 18 it got REJECT_LIMIT . PostgreSQL 19 adds four things an application developer will actually use: Change Directio…",
+      "title": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 5: COPY for Developers",
+      "url": "https://postgr.es/p/9Gj"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "published": "2026-12-07T15:47:33+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "gpt"
+      ],
+      "score": 6.1,
+      "source": "TechCrunch AI",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Gi",
+      "published": "2026-12-08T02:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "PostgreSQL has sixteen parameters with ssl in the name (seventeen as of PostgreSQL 19), and with every one of them at its default, the server does not speak TLS at all. Turn on the one that matters, ssl = on, put a certificate and key where the server can find them, and you get a server that will… (I consult on PostgreSQL through PGX Inc..)",
+      "title": "Christophe Pettus: All Your GUCs in a Row: the ssl parameters",
+      "url": "https://postgr.es/p/9Gi"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "published": "2026-12-07T23:21:34+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent"
+      ],
+      "score": 5.2,
+      "source": "TechCrunch AI",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+      "published": "2026-12-07T14:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "open source"
+      ],
+      "score": 5.2,
+      "source": "TechCrunch AI",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    },
+    {
+      "canonical_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+      "published": "2026-12-07T11:21:08+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai"
+      ],
+      "score": 4.3,
+      "source": "MIT Technology Review AI",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    },
+    {
+      "canonical_url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
+      "published": "2026-12-07T17:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "fabric"
+      ],
+      "score": 4.1,
+      "source": "Microsoft Power BI Blog",
+      "summary": "We're retiring standalone Power BI Copilot on January 15 , 2027 , in favor of Microsoft Copilot in Power BI and Microsoft Fabric (preview) . We're expanding the preview to people without a Copilot Premium license so they can use Fabric IQ in the Power BI service to find reports and ask questions about their data. For more on why we're moving to Microsoft Copilot, read The future of conversational analytics in Fabric blog post. We plan to end support for standalone Copilot from the web (including Power BI Home), Teams, and the Power BI mobile app. The January 15 retirement also includes app-scoped Copilot (preview) , which you can open from a…",
+      "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486"
+    },
+    {
+      "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "published": "2026-12-07T18:00:00+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 4.0,
+      "source": "Google AI Blog",
+      "summary": "Abstract intersecting boxes",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "published": "2026-12-07T21:23:35+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.5,
+      "source": "TechCrunch AI",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    }
+  ]
+}
