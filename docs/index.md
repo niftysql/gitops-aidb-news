@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-08T18:05:30.339710+13:00._
+_Last updated: 2026-12-09T14:53:16.841976+13:00._
 
-[Read the latest digest](digests/2026-12-08.html)
+[Read the latest digest](digests/2026-12-09.html)
 
 ## Latest top links
 
-- [Build a governed generative AI inference solution on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/) — AWS Machine Learning Blog
-- [Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
-- [Aleksei Aleinikov: AI Agent Memory: Mem0 vs Letta vs Zep vs Postgres & SQLite FTS5](https://postgr.es/p/9Gf) — Planet PostgreSQL
-- [Optimize biomedical database agents on AgentCore with reinforcement learning](https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/) — AWS Machine Learning Blog
-- [Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio](https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/) — AWS Machine Learning Blog
-- [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect) — The Verge AI
-- [Can coding agents accelerate social science?](https://www.anthropic.com/research/social-science-rct) — Anthropic Research
-- [Quick, Secure Data Loads with Claude](https://www.sqlservercentral.com/blogs/quick-secure-data-loads-with-claude) — SQLServerCentral
+- [What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa](https://arxiv.org/abs/2612.08248) — arXiv cs.CL
+- [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research) — The Verge AI
+- [Inco AI wants to speed up AI inference using, you guessed it, AI agents](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/) — TechCrunch AI
+- [Aleksei Aleinikov: DuckDB 2.0 vs. ClickHouse 26.11, AWS Athena & PostgreSQL 19: 20M-Row Live Benchmark & FinOps Reality](https://postgr.es/p/9Gn) — Planet PostgreSQL
+- [Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) — TechCrunch AI
+- [How CentralSquare builds and tests software with AI-driven development](https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/) — AWS Machine Learning Blog
+- [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) — OpenAI Blog
+- [Large language models cite what they can find and read](https://arxiv.org/abs/2612.08965) — arXiv cs.CL
 
 ## Recent digests
 
+- [2026-12-09](digests/2026-12-09.html)
 - [2026-12-08](digests/2026-12-08.html)
 - [2026-12-07](digests/2026-12-07.html)
 - [2026-12-06](digests/2026-12-06.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-08T18:05:30.339710+13:00._
 - [2026-11-11](digests/2026-11-11.html)
 - [2026-11-10](digests/2026-11-10.html)
 - [2026-11-09](digests/2026-11-09.html)
-- [2026-11-08](digests/2026-11-08.html)
 
 ## About this site
 
