@@ -1,0 +1,254 @@
+{
+  "digest_date": "2026-12-10",
+  "generated_at": "2026-12-10T19:16:31.977103+13:00",
+  "items": [
+    {
+      "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "published": "2026-12-09T22:30:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "gemini",
+        "agent",
+        "chip"
+      ],
+      "score": 9.1,
+      "source": "Google AI Blog",
+      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published": "2026-12-09T16:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "agent",
+        "research"
+      ],
+      "score": 7.7,
+      "source": "OpenAI Blog",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+      "published": "2026-12-09T19:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "anthropic",
+        "claude"
+      ],
+      "score": 6.9,
+      "source": "TechCrunch AI",
+      "summary": "Anthropic is also releasing a curated page of public artifacts.",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published": "2026-12-09T18:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "gpt"
+      ],
+      "score": 6.9,
+      "source": "OpenAI Blog",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "published": "2026-12-09T23:19:04+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "gpt"
+      ],
+      "score": 6.8,
+      "source": "The Verge AI",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9GX",
+      "published": "2026-12-09T14:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "sql"
+      ],
+      "score": 6.4,
+      "source": "Planet PostgreSQL",
+      "summary": "Threshold alerts page you after an outage begins. Cliffs & Walls forecasts deterministic Postgres limits months ahead and flags armed performance cliffs before production traffic trips them. Today is Day 3 of PostgresAI Launch Week 2 . On Day 1 we open-sourced our PostgreSQL 17-19 agent skills and pg_ash 2.0 . Yesterday we shipped Monitoring v4 . Today we are launching Cliffs & Walls in PostgresAI Console: continuous forecasting and precursor detection across 25 PostgreSQL 14-19 failure modes (11 hard walls and 14 performance cliffs). Fig. 1 Walls and cliffs overview (sample data). One view combines projected hard limits (with p50 median and…",
+      "title": "Nikolay Samokhvalov: Cliffs & Walls: see Postgres hard limits and performance cliffs before production hits them",
+      "url": "https://postgr.es/p/9GX"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+      "published": "2026-12-09T17:47:47+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gemini",
+        "gpt"
+      ],
+      "score": 6.1,
+      "source": "TechCrunch AI",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+      "published": "2026-12-09T22:26:39+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "startup"
+      ],
+      "score": 6.0,
+      "source": "TechCrunch AI",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "published": "2026-12-09T14:30:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gemini",
+        "agent"
+      ],
+      "score": 6.0,
+      "source": "The Verge AI",
+      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+    },
+    {
+      "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "published": "2026-12-09T09:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gpt",
+        "research"
+      ],
+      "score": 6.0,
+      "source": "OpenAI Blog",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9H4",
+      "published": "2026-12-10T05:45:10+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "It is 03:14 UTC. Your Kubernetes HPA just scaled the API deployment from 8 pods to 60 pods during a traffic spike. Database CPU is sitting comfortably at 18% , disk IOPS are flat, and then every checkout pod starts throwing: FATAL: sorry, too many clients already So an engineer bumps PostgreSQL max_connections from 100 to 1,000 and restarts the primary. Five minutes later, p99 query latency jumps 14×, ProcArrayLock lights up pg_stat_activity , and the database OOM-kills itself. Dropping PgBouncer in front of PostgreSQL fixes the connection storm — right up until the next morning’s deploy crashes every ORM query with ERROR: prepared statement…",
+      "title": "Aleksei Aleinikov: PostgreSQL Connection Pooling: PgBouncer, Pgpool-II, Odyssey & PgDog",
+      "url": "https://postgr.es/p/9H4"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9GG",
+      "published": "2026-12-09T20:57:54+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "On 6th of April 2026, Masahiko Sawada committed patch: Allow autovacuum to use parallel vacuum workers. Previously, autovacuum always disabled parallel vacuum regardless of the table's index count or configuration. This commit enables autovacuum workers to use parallel index vacuuming and index cleanup, using the same parallel vacuum infrastructure as manual VACUUM. Two … Continue reading \"Missed in PostgreSQL 19 : Allow autovacuum to use parallel vacuum workers.\"",
+      "title": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Allow autovacuum to use parallel vacuum workers.",
+      "url": "https://postgr.es/p/9GG"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9GF",
+      "published": "2026-12-09T20:01:49+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "On 27th of March 2026, Nathan Bossart committed patch: Add rudimentary table prioritization to autovacuum. Autovacuum workers scan pg_class twice to collect the set of tables to process. The first pass is for plain relations and materialized views, and the second is for TOAST tables. When the worker finds a table to process, it … Continue reading \"Missed in PostgreSQL 19 : Add rudimentary table prioritization to autovacuum.\"",
+      "title": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Add rudimentary table prioritization to autovacuum.",
+      "url": "https://postgr.es/p/9GF"
+    },
+    {
+      "canonical_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "published": "2026-12-09T19:14:53+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model"
+      ],
+      "score": 5.2,
+      "source": "Hugging Face Blog",
+      "summary": "",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+      "published": "2026-12-09T15:25:26+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "startup"
+      ],
+      "score": 5.2,
+      "source": "TechCrunch AI",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+    },
+    {
+      "canonical_url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+      "published": "2026-12-09T14:54:05+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "research"
+      ],
+      "score": 5.1,
+      "source": "MIT Technology Review AI",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/data-ceili-2027-call-for-speakers",
+      "published": "2026-12-09T14:18:23+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql"
+      ],
+      "score": 4.9,
+      "source": "SQLServerCentral",
+      "summary": "Data Céilí 2027 Call for Speakers is now live! Data Céilí (pronounced kay-lee), is Ireland’s free, community led, Data Platform event. We had a fantastic event this year so…we’re... The post Data Céilí 2027 Call for Speakers! appeared first on SQLServerCentral .",
+      "title": "Data Céilí 2027 Call for Speakers!",
+      "url": "https://www.sqlservercentral.com/blogs/data-ceili-2027-call-for-speakers"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/top-v-rank-sqlnewblogger",
+      "published": "2026-12-09T14:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql"
+      ],
+      "score": 4.9,
+      "source": "SQLServerCentral",
+      "summary": "This follows on from my last post and shows how TOP can look like RANK in a query. Another post for me that is simple and hopefully serves as... The post TOP v RANK: #SQLNewBlogger appeared first on SQLServerCentral .",
+      "title": "TOP v RANK: #SQLNewBlogger",
+      "url": "https://www.sqlservercentral.com/blogs/top-v-rank-sqlnewblogger"
+    }
+  ]
+}

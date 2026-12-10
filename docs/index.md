@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-09T14:53:16.841976+13:00._
+_Last updated: 2026-12-10T19:16:31.977103+13:00._
 
-[Read the latest digest](digests/2026-12-09.html)
+[Read the latest digest](digests/2026-12-10.html)
 
 ## Latest top links
 
-- [What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa](https://arxiv.org/abs/2612.08248) — arXiv cs.CL
-- [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research) — The Verge AI
-- [Inco AI wants to speed up AI inference using, you guessed it, AI agents](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/) — TechCrunch AI
-- [Aleksei Aleinikov: DuckDB 2.0 vs. ClickHouse 26.11, AWS Athena & PostgreSQL 19: 20M-Row Live Benchmark & FinOps Reality](https://postgr.es/p/9Gn) — Planet PostgreSQL
-- [Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) — TechCrunch AI
-- [How CentralSquare builds and tests software with AI-driven development](https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/) — AWS Machine Learning Blog
-- [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) — OpenAI Blog
-- [Large language models cite what they can find and read](https://arxiv.org/abs/2612.08965) — arXiv cs.CL
+- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog
+- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) — OpenAI Blog
+- [Claude’s new explore page will let you find artifacts created by your colleagues](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/) — TechCrunch AI
+- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — OpenAI Blog
+- [OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others](https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations) — The Verge AI
+- [Nikolay Samokhvalov: Cliffs & Walls: see Postgres hard limits and performance cliffs before production hits them](https://postgr.es/p/9GX) — Planet PostgreSQL
+- [ChatGPT is once again Apple’s most downloaded free iPhone app in the US](https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/) — TechCrunch AI
+- [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/) — TechCrunch AI
 
 ## Recent digests
 
+- [2026-12-10](digests/2026-12-10.html)
 - [2026-12-09](digests/2026-12-09.html)
 - [2026-12-08](digests/2026-12-08.html)
 - [2026-12-07](digests/2026-12-07.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-09T14:53:16.841976+13:00._
 - [2026-11-12](digests/2026-11-12.html)
 - [2026-11-11](digests/2026-11-11.html)
 - [2026-11-10](digests/2026-11-10.html)
-- [2026-11-09](digests/2026-11-09.html)
 
 ## About this site
 
