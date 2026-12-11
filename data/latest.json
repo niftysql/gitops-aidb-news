@@ -1,54 +1,145 @@
 {
-  "digest_date": "2026-12-10",
-  "generated_at": "2026-12-10T19:16:31.977103+13:00",
+  "digest_date": "2026-12-11",
+  "generated_at": "2026-12-11T21:05:43.940602+13:00",
   "items": [
     {
-      "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "published": "2026-12-09T22:30:00+00:00",
+      "canonical_url": "https://arxiv.org/abs/2612.15908",
+      "published": "2026-12-11T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "gpt",
+        "model",
+        "agent",
+        "training"
+      ],
+      "score": 10.1,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budget, using metered tools in a sandbox without gradients or training. The target behaviour is knowing misalignment (\"Level B\"): the m…",
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "url": "https://arxiv.org/abs/2612.15908"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.16576",
+      "published": "2026-12-11T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "agent",
+        "training",
+        "research"
+      ],
+      "score": 9.2,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.16576v1 Announce Type: new Abstract: We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM research agents are driven by scalar search signals that dictate whether search is progressing and what to explore next. Yet recommender-model trials are costly, and a score conflates the underlying idea with its implementation, training configuration, and evaluation noise: a low score can obscure a promising idea, while a high score need not indicate a genuine gain. RECTHRY is instead driven by explicit hypotheses, where trial s…",
+      "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+      "url": "https://arxiv.org/abs/2612.16576"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "published": "2026-12-10T21:59:56+00:00",
       "reasons": [
         "fresh <12h",
         "gemini",
-        "agent",
-        "chip"
-      ],
-      "score": 9.1,
-      "source": "Google AI Blog",
-      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-    },
-    {
-      "canonical_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "published": "2026-12-09T16:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "openai",
-        "agent",
-        "research"
-      ],
-      "score": 7.7,
-      "source": "OpenAI Blog",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
-      "published": "2026-12-09T19:00:00+00:00",
-      "reasons": [
-        "fresh <12h",
-        "anthropic",
+        "gpt",
         "claude"
       ],
-      "score": 6.9,
-      "source": "TechCrunch AI",
-      "summary": "Anthropic is also releasing a curated page of public artifacts.",
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+      "score": 8.5,
+      "source": "The Verge AI",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
     },
     {
-      "canonical_url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "published": "2026-12-09T18:00:00+00:00",
+      "canonical_url": "https://arxiv.org/abs/2612.15697",
+      "published": "2026-12-11T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "agent",
+        "training"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long trajectories are compacted into summaries, subagents return only their final answers, and retrieval shows only a few candidates. We propose an alternative form of co-design at the architectural level. The harness dynamically programs specialized sub-models that turn arbitrary information into Activation Contex…",
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "url": "https://arxiv.org/abs/2612.15697"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.15898",
+      "published": "2026-12-11T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "agent",
+        "benchmark"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this problem, this paper proposes Skill Attribution via C…",
+      "title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "url": "https://arxiv.org/abs/2612.15898"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer",
+      "published": "2026-12-10T17:09:29+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "training"
+      ],
+      "score": 7.8,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset.",
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/"
+    },
+    {
+      "canonical_url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
+      "published": "2026-12-10T22:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "github copilot"
+      ],
+      "score": 7.5,
+      "source": "Microsoft Power BI Blog",
+      "summary": "In August, we introduced VS Code integration for Power BI Desktop . Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop. Now, we’re building on that experience by making Power BI’s agentic authoring capabilities easier to discover and launch directly from Power BI Desktop. When working with a Power BI Project (PBIP) with VS Code installed, you’ll see Open in VS Code on the Power BI Desktop Home ribbon and project name flyout. From there, you can launch your current project into VS Code with GitHub Copilot and the Power BI Authoring plugin . Figure: Open in VS Cod…",
+      "title": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Hc",
+      "published": "2026-12-11T00:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql",
+        "sql server"
+      ],
+      "score": 7.2,
+      "source": "Planet PostgreSQL",
+      "summary": "A plan to move a multi-tenant SQL Server platform to PostgreSQL usually opens with a pilot: pick one small customer, move it, learn from it. I think that has the order backwards. The first tenant should teach almost nothing. If it does teach a lot, the preparation was not finished, and the lesson was paid for by a customer. My view is that a phased migration is decided before the first tenant moves. The first cutover is the last step of the preparation, not the first step of the migration. Six things have to exist by then. None of them is the migration tool. Read the full post: Before the First Tenant Moves: SQL Server to PostgreSQL .",
+      "title": "can goktug ozdem: Before the First Tenant Moves: SQL Server to PostgreSQL",
+      "url": "https://postgr.es/p/9Hc"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Ha",
+      "published": "2026-12-10T14:24:47+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql",
+        "sql server",
+        "open source"
+      ],
+      "score": 7.2,
+      "source": "Planet PostgreSQL",
+      "summary": "If you've been anywhere near a news feed over the last week or so, you'll have seen some fairly alarming headlines about cryptography, some of which left people with the impression that RSA had been broken. It hasn't, but something real did happen, and since most of us trust TLS to protect the traffic between our applications and our PostgreSQL servers (and between the servers themselves, if you're running replication), I think it's worth setting out what was actually announced, what it means for PostgreSQL users, and what we're doing about it in the pgEdge open source tools. What was actually announced Three separate things landed within a…",
+      "title": "Dave Page: Post-Quantum Cryptography (PQC) and PostgreSQL: What This Month's Announcements Mean",
+      "url": "https://postgr.es/p/9Ha"
+    },
+    {
+      "canonical_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "published": "2026-12-10T08:00:00+00:00",
       "reasons": [
         "fresh <30h",
         "openai",
@@ -56,199 +147,120 @@
       ],
       "score": 6.9,
       "source": "OpenAI Blog",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
     },
     {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "published": "2026-12-09T23:19:04+00:00",
-      "reasons": [
-        "fresh <12h",
-        "openai",
-        "gpt"
-      ],
-      "score": 6.8,
-      "source": "The Verge AI",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-    },
-    {
-      "canonical_url": "https://postgr.es/p/9GX",
-      "published": "2026-12-09T14:00:00+00:00",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
+      "published": "2026-12-10T19:11:01+00:00",
       "reasons": [
         "fresh <30h",
-        "agent",
-        "sql"
-      ],
-      "score": 6.4,
-      "source": "Planet PostgreSQL",
-      "summary": "Threshold alerts page you after an outage begins. Cliffs & Walls forecasts deterministic Postgres limits months ahead and flags armed performance cliffs before production traffic trips them. Today is Day 3 of PostgresAI Launch Week 2 . On Day 1 we open-sourced our PostgreSQL 17-19 agent skills and pg_ash 2.0 . Yesterday we shipped Monitoring v4 . Today we are launching Cliffs & Walls in PostgresAI Console: continuous forecasting and precursor detection across 25 PostgreSQL 14-19 failure modes (11 hard walls and 14 performance cliffs). Fig. 1 Walls and cliffs overview (sample data). One view combines projected hard limits (with p50 median and…",
-      "title": "Nikolay Samokhvalov: Cliffs & Walls: see Postgres hard limits and performance cliffs before production hits them",
-      "url": "https://postgr.es/p/9GX"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
-      "published": "2026-12-09T17:47:47+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gemini",
-        "gpt"
-      ],
-      "score": 6.1,
-      "source": "TechCrunch AI",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
-      "published": "2026-12-09T22:26:39+00:00",
-      "reasons": [
-        "fresh <12h",
-        "agent",
-        "startup"
-      ],
-      "score": 6.0,
-      "source": "TechCrunch AI",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
-    },
-    {
-      "canonical_url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "published": "2026-12-09T14:30:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gemini",
+        "model",
         "agent"
       ],
-      "score": 6.0,
-      "source": "The Verge AI",
-      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+      "score": 6.1,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/"
     },
     {
-      "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "published": "2026-12-09T09:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gpt",
-        "research"
-      ],
-      "score": 6.0,
-      "source": "OpenAI Blog",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-    },
-    {
-      "canonical_url": "https://postgr.es/p/9H4",
-      "published": "2026-12-10T05:45:10+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+      "published": "2026-12-11T07:41:20+00:00",
       "reasons": [
         "fresh <12h",
-        "sql"
-      ],
-      "score": 5.5,
-      "source": "Planet PostgreSQL",
-      "summary": "It is 03:14 UTC. Your Kubernetes HPA just scaled the API deployment from 8 pods to 60 pods during a traffic spike. Database CPU is sitting comfortably at 18% , disk IOPS are flat, and then every checkout pod starts throwing: FATAL: sorry, too many clients already So an engineer bumps PostgreSQL max_connections from 100 to 1,000 and restarts the primary. Five minutes later, p99 query latency jumps 14×, ProcArrayLock lights up pg_stat_activity , and the database OOM-kills itself. Dropping PgBouncer in front of PostgreSQL fixes the connection storm — right up until the next morning’s deploy crashes every ORM query with ERROR: prepared statement…",
-      "title": "Aleksei Aleinikov: PostgreSQL Connection Pooling: PgBouncer, Pgpool-II, Odyssey & PgDog",
-      "url": "https://postgr.es/p/9H4"
-    },
-    {
-      "canonical_url": "https://postgr.es/p/9GG",
-      "published": "2026-12-09T20:57:54+00:00",
-      "reasons": [
-        "fresh <12h",
-        "sql"
-      ],
-      "score": 5.5,
-      "source": "Planet PostgreSQL",
-      "summary": "On 6th of April 2026, Masahiko Sawada committed patch: Allow autovacuum to use parallel vacuum workers. Previously, autovacuum always disabled parallel vacuum regardless of the table's index count or configuration. This commit enables autovacuum workers to use parallel index vacuuming and index cleanup, using the same parallel vacuum infrastructure as manual VACUUM. Two … Continue reading \"Missed in PostgreSQL 19 : Allow autovacuum to use parallel vacuum workers.\"",
-      "title": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Allow autovacuum to use parallel vacuum workers.",
-      "url": "https://postgr.es/p/9GG"
-    },
-    {
-      "canonical_url": "https://postgr.es/p/9GF",
-      "published": "2026-12-09T20:01:49+00:00",
-      "reasons": [
-        "fresh <12h",
-        "sql"
-      ],
-      "score": 5.5,
-      "source": "Planet PostgreSQL",
-      "summary": "On 27th of March 2026, Nathan Bossart committed patch: Add rudimentary table prioritization to autovacuum. Autovacuum workers scan pg_class twice to collect the set of tables to process. The first pass is for plain relations and materialized views, and the second is for TOAST tables. When the worker finds a table to process, it … Continue reading \"Missed in PostgreSQL 19 : Add rudimentary table prioritization to autovacuum.\"",
-      "title": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Add rudimentary table prioritization to autovacuum.",
-      "url": "https://postgr.es/p/9GF"
-    },
-    {
-      "canonical_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "published": "2026-12-09T19:14:53+00:00",
-      "reasons": [
-        "fresh <12h",
-        "model"
-      ],
-      "score": 5.2,
-      "source": "Hugging Face Blog",
-      "summary": "",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
-      "published": "2026-12-09T15:25:26+00:00",
-      "reasons": [
-        "fresh <30h",
         "agent",
         "startup"
       ],
-      "score": 5.2,
+      "score": 6.0,
       "source": "TechCrunch AI",
-      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
     },
     {
-      "canonical_url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
-      "published": "2026-12-09T14:54:05+00:00",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
+      "published": "2026-12-10T22:29:27+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "security"
+      ],
+      "score": 6.0,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "published": "2026-12-10T19:29:32+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gemini",
+        "model"
+      ],
+      "score": 6.0,
+      "source": "The Verge AI",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    },
+    {
+      "canonical_url": "https://openai.com/policies/au-privacy-information",
+      "published": "2026-12-10T12:00:00+00:00",
       "reasons": [
         "fresh <30h",
         "openai",
-        "research"
+        "privacy"
       ],
-      "score": 5.1,
-      "source": "MIT Technology Review AI",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+      "score": 6.0,
+      "source": "OpenAI Blog",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information"
     },
     {
-      "canonical_url": "https://www.sqlservercentral.com/blogs/data-ceili-2027-call-for-speakers",
-      "published": "2026-12-09T14:18:23+00:00",
+      "canonical_url": "https://www.sqlservercentral.com/blogs/fabric-apps-and-power-bi-desktop-for-apps-how-they-fit-together",
+      "published": "2026-12-10T16:00:00+00:00",
       "reasons": [
         "fresh <30h",
-        "sql"
+        "sql",
+        "fabric"
       ],
-      "score": 4.9,
+      "score": 5.7,
       "source": "SQLServerCentral",
-      "summary": "Data Céilí 2027 Call for Speakers is now live! Data Céilí (pronounced kay-lee), is Ireland’s free, community led, Data Platform event. We had a fantastic event this year so…we’re... The post Data Céilí 2027 Call for Speakers! appeared first on SQLServerCentral .",
-      "title": "Data Céilí 2027 Call for Speakers!",
-      "url": "https://www.sqlservercentral.com/blogs/data-ceili-2027-call-for-speakers"
+      "summary": "Modern Report Builder has been renamed to Power BI Desktop for Apps, the AI-assisted authoring tool that creates Fabric Apps. That relationship is the starting point for understanding where... The post Fabric Apps and Power BI Desktop for Apps: How They Fit Together appeared first on SQLServerCentral .",
+      "title": "Fabric Apps and Power BI Desktop for Apps: How They Fit Together",
+      "url": "https://www.sqlservercentral.com/blogs/fabric-apps-and-power-bi-desktop-for-apps-how-they-fit-together"
     },
     {
-      "canonical_url": "https://www.sqlservercentral.com/blogs/top-v-rank-sqlnewblogger",
-      "published": "2026-12-09T14:00:00+00:00",
+      "canonical_url": "https://postgr.es/p/9He",
+      "published": "2026-12-11T07:00:00+00:00",
       "reasons": [
-        "fresh <30h",
+        "fresh <12h",
         "sql"
       ],
-      "score": 4.9,
-      "source": "SQLServerCentral",
-      "summary": "This follows on from my last post and shows how TOP can look like RANK in a query. Another post for me that is simple and hopefully serves as... The post TOP v RANK: #SQLNewBlogger appeared first on SQLServerCentral .",
-      "title": "TOP v RANK: #SQLNewBlogger",
-      "url": "https://www.sqlservercentral.com/blogs/top-v-rank-sqlnewblogger"
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "Find unused, duplicate and bloated PostgreSQL indexes, spot missing ones and choose between B-tree, GIN, GiST and BRIN, with queries tested on PostgreSQL 18.",
+      "title": "Frank Glück: Optimize PostgreSQL Indexes: Maintenance, Monitoring, Setup",
+      "url": "https://postgr.es/p/9He"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9H7",
+      "published": "2026-12-10T15:05:01+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql",
+        "developer"
+      ],
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "In a previous blog post , I talked about how PostgreSQL 19 was late getting out the door because LLMs are finding PostgreSQL bugs faster than PostgreSQL developers can fix them. Of course, many PostgreSQL developers also have LLMs. Doesn’t that solve the problem? Can we just … fix all the bugs, or tell the LLM to fix all the bugs? Read more »",
+      "title": "Robert Haas: LLM Bug Finders vs. Human Bug Fixers",
+      "url": "https://postgr.es/p/9H7"
     }
   ]
 }

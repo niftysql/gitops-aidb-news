@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-10T19:16:31.977103+13:00._
+_Last updated: 2026-12-11T21:05:43.940602+13:00._
 
-[Read the latest digest](digests/2026-12-10.html)
+[Read the latest digest](digests/2026-12-11.html)
 
 ## Latest top links
 
-- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog
-- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) — OpenAI Blog
-- [Claude’s new explore page will let you find artifacts created by your colleagues](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/) — TechCrunch AI
-- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — OpenAI Blog
-- [OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others](https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations) — The Verge AI
-- [Nikolay Samokhvalov: Cliffs & Walls: see Postgres hard limits and performance cliffs before production hits them](https://postgr.es/p/9GX) — Planet PostgreSQL
-- [ChatGPT is once again Apple’s most downloaded free iPhone app in the US](https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/) — TechCrunch AI
-- [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/) — TechCrunch AI
+- [Can Weight-Space Programming Misalign LLMs?](https://arxiv.org/abs/2612.15908) — arXiv cs.AI
+- [Open-Ended Autonomous Model Research for Recommendation Systems](https://arxiv.org/abs/2612.16576) — arXiv cs.AI
+- [The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants) — The Verge AI
+- [Harness/Model Co-Design at the Architectural Level via Programmable Latent Context](https://arxiv.org/abs/2612.15697) — arXiv cs.AI
+- [Agentic Skill Attribution via Causal Graph Discovery](https://arxiv.org/abs/2612.15898) — arXiv cs.AI
+- [Accelerate data preparation with the Amazon SageMaker AI optimizer](https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/) — AWS Machine Learning Blog
+- [Agentic Analytics Launcher from Power BI Desktop with VS Code](https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369) — Microsoft Power BI Blog
+- [can goktug ozdem: Before the First Tenant Moves: SQL Server to PostgreSQL](https://postgr.es/p/9Hc) — Planet PostgreSQL
 
 ## Recent digests
 
+- [2026-12-11](digests/2026-12-11.html)
 - [2026-12-10](digests/2026-12-10.html)
 - [2026-12-09](digests/2026-12-09.html)
 - [2026-12-08](digests/2026-12-08.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-10T19:16:31.977103+13:00._
 - [2026-11-13](digests/2026-11-13.html)
 - [2026-11-12](digests/2026-11-12.html)
 - [2026-11-11](digests/2026-11-11.html)
-- [2026-11-10](digests/2026-11-10.html)
 
 ## About this site
 
