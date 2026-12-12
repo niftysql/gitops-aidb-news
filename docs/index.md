@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-11T21:05:43.940602+13:00._
+_Last updated: 2026-12-12T21:14:40.308301+13:00._
 
-[Read the latest digest](digests/2026-12-11.html)
+[Read the latest digest](digests/2026-12-12.html)
 
 ## Latest top links
 
-- [Can Weight-Space Programming Misalign LLMs?](https://arxiv.org/abs/2612.15908) — arXiv cs.AI
-- [Open-Ended Autonomous Model Research for Recommendation Systems](https://arxiv.org/abs/2612.16576) — arXiv cs.AI
-- [The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants) — The Verge AI
-- [Harness/Model Co-Design at the Architectural Level via Programmable Latent Context](https://arxiv.org/abs/2612.15697) — arXiv cs.AI
-- [Agentic Skill Attribution via Causal Graph Discovery](https://arxiv.org/abs/2612.15898) — arXiv cs.AI
-- [Accelerate data preparation with the Amazon SageMaker AI optimizer](https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/) — AWS Machine Learning Blog
-- [Agentic Analytics Launcher from Power BI Desktop with VS Code](https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369) — Microsoft Power BI Blog
-- [can goktug ozdem: Before the First Tenant Moves: SQL Server to PostgreSQL](https://postgr.es/p/9Hc) — Planet PostgreSQL
+- [Introducing Claude Managed Agents for Amazon Bedrock (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/) — AWS Machine Learning Blog
+- [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra) — The Verge AI
+- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI Blog
+- [Hubert 'depesz' Lubaczewski: New why-upgrade.depesz.com](https://postgr.es/p/9Hf) — Planet PostgreSQL
+- [3 New Layouts for Day of Data](https://www.sqlservercentral.com/blogs/3-new-layouts-for-day-of-data) — SQLServerCentral
+- [Nikolay Samokhvalov: DBLab 5 beta and DBLab Cloud: git worktree for Postgres](https://postgr.es/p/9Hk) — Planet PostgreSQL
+- [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/) — TechCrunch AI
+- [A New Word: Drisson](https://www.sqlservercentral.com/blogs/a-new-word-drisson) — SQLServerCentral
 
 ## Recent digests
 
+- [2026-12-12](digests/2026-12-12.html)
 - [2026-12-11](digests/2026-12-11.html)
 - [2026-12-10](digests/2026-12-10.html)
 - [2026-12-09](digests/2026-12-09.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-11T21:05:43.940602+13:00._
 - [2026-11-14](digests/2026-11-14.html)
 - [2026-11-13](digests/2026-11-13.html)
 - [2026-11-12](digests/2026-11-12.html)
-- [2026-11-11](digests/2026-11-11.html)
 
 ## About this site
 
