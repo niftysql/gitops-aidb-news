@@ -1,0 +1,155 @@
+{
+  "digest_date": "2026-12-13",
+  "generated_at": "2026-12-13T19:27:45.589110+13:00",
+  "items": [
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "published": "2026-12-12T19:13:02+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "agent",
+        "research",
+        "security"
+      ],
+      "score": 8.4,
+      "source": "The Verge AI",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "published": "2026-12-12T18:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "anthropic",
+        "ai safety"
+      ],
+      "score": 7.8,
+      "source": "TechCrunch AI",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/solving-the-mystery-of-the-missing-mlv-data",
+      "published": "2026-12-13T04:32:10+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql",
+        "fabric"
+      ],
+      "score": 6.5,
+      "source": "SQLServerCentral",
+      "summary": "Optimal refresh can skip a Fabric materialized lake view when its source Delta table is deleted and rewritten. Here's why, and how to catch it. The post Solving the Mystery... The post Solving the Mystery of the Missing MLV Data appeared first on SQLServerCentral .",
+      "title": "Solving the Mystery of the Missing MLV Data",
+      "url": "https://www.sqlservercentral.com/blogs/solving-the-mystery-of-the-missing-mlv-data"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "published": "2026-12-12T17:24:57+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "gpt"
+      ],
+      "score": 6.0,
+      "source": "The Verge AI",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/no-more-hand-editing-yaml-the-day-of-data-event-data-editor",
+      "published": "2026-12-12T22:20:04+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.7,
+      "source": "SQLServerCentral",
+      "summary": "No More Hand-Editing YAML: The Day of Data Event Data Editor The post No More Hand-Editing YAML: The Day of Data Event Data Editor appeared first on SQLServerCentral .",
+      "title": "No More Hand-Editing YAML: The Day of Data Event Data Editor",
+      "url": "https://www.sqlservercentral.com/blogs/no-more-hand-editing-yaml-the-day-of-data-event-data-editor"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Hl",
+      "published": "2026-12-12T06:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql",
+        "security"
+      ],
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "A manual review of table security is done by reading. A consultant or an engineer opens the Row-Level Security (RLS) policies, the grants and some of the functions, and writes down a conclusion such as \"tenant isolation is enforced on the invoices table\". The client receives that sentence in a report. The conclusion may well be correct. The difficulty is that the client has no way to check it, because a written finding cannot be run. This is the first of five posts on security coverage in UnitAutogen for PostgreSQL, and it explains why a finding that can be run again is a different kind of evidence from one that can only be read. A written f…",
+      "title": "Munaf Khatri: A manual RLS review is an opinion. Nobody can rerun it.",
+      "url": "https://postgr.es/p/9Hl"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "published": "2026-12-12T17:27:55+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai"
+      ],
+      "score": 4.4,
+      "source": "TechCrunch AI",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "published": "2026-12-12T20:50:56+00:00",
+      "reasons": [
+        "fresh <12h",
+        "startup"
+      ],
+      "score": 4.3,
+      "source": "TechCrunch AI",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Hm",
+      "published": "2026-12-12T00:00:00+00:00",
+      "reasons": [
+        "recent <72h",
+        "sql"
+      ],
+      "score": 3.9,
+      "source": "Planet PostgreSQL",
+      "summary": "Tracing PostgreSQL with eBPF is a powerful technique to understand the internals of the database. However, tracing production builds of PostgreSQL (i.e., the optimized and stripped binaries that distributions ship) can be challenging due to compiler optimizations and missing debug symbols. For a long time, my pg-lock-tracer tool collection needed a debug build of PostgreSQL (i.e., a build compiled without optimizations and with debug symbols) to work properly. The tools trace the locking activity of PostgreSQL in real time, for example, which locks a backend requests and is granted, and which tables it opens and closes. Without a debug build…",
+      "title": "Jan Kristof Nidzwetzki: Tracing PostgreSQL Production Builds with eBPF and DWARF",
+      "url": "https://postgr.es/p/9Hm"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "published": "2026-12-12T12:00:00+00:00",
+      "reasons": [
+        "fresh <30h"
+      ],
+      "score": 2.6,
+      "source": "The Verge AI",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "published": "2026-12-11T23:13:05+00:00",
+      "reasons": [
+        "recent <72h"
+      ],
+      "score": 1.8,
+      "source": "The Verge AI",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    }
+  ]
+}
