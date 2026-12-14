@@ -1,0 +1,138 @@
+{
+  "digest_date": "2026-12-14",
+  "generated_at": "2026-12-14T19:28:37.345746+13:00",
+  "items": [
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "published": "2026-12-13T19:33:17+00:00",
+      "reasons": [
+        "fresh <12h",
+        "anthropic",
+        "claude",
+        "ai safety"
+      ],
+      "score": 8.6,
+      "source": "TechCrunch AI",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/power-bi-report-server-two-nodes-one-database-move",
+      "published": "2026-12-14T02:33:23+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql",
+        "fabric"
+      ],
+      "score": 6.5,
+      "source": "SQLServerCentral",
+      "summary": "(2026-Dec-13) This is a continuation of my previous post, Paginated Reporting at Scale: Choosing the Right Microsoft Platform, where I shared the journey from testing Microsoft Fabric to choosing Power... The post Power BI Report Server: Two Nodes, One Database Move appeared first on SQLServerCentral .",
+      "title": "Power BI Report Server: Two Nodes, One Database Move",
+      "url": "https://www.sqlservercentral.com/blogs/power-bi-report-server-two-nodes-one-database-move"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Hp",
+      "published": "2026-12-13T21:45:37+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql",
+        "security"
+      ],
+      "score": 6.3,
+      "source": "Planet PostgreSQL",
+      "summary": "Row-Level Security isn't a feature most PostgreSQL users reach for every day. Personally I know only a handful of cases where it's used successfully. Because it's interesting and relatively niche, it attracts a fair bit of cargo-culting. One piece of advice shows up in both Supabase's RLS guide and Neon's RLS guide : wrap auth.uid() or current_setting() in (SELECT ...) so the planner turns it into an InitPlan and runs it once per statement instead of once per row. The advice comes from real query plans, though it's usually repeated without the conditions attached. Once an index covers tenant_id , the wrapper stops saving calls and starts hid…",
+      "title": "Radim Marek: The (SELECT ...) in your RLS policy",
+      "url": "https://postgr.es/p/9Hp"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Hq",
+      "published": "2026-12-13T22:30:12+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "Thirty-four PostgreSQL errors through Hibernate 6.6 and 7.4: ten change class, and Spring's JPA layer turns permission denied into JpaSystemException.",
+      "title": "Chris van Eijk: Hibernate 6 to 7: which PostgreSQL exceptions changed",
+      "url": "https://postgr.es/p/9Hq"
+    },
+    {
+      "canonical_url": "https://blog.crossjoin.co.uk/2026/12/13/the-impact-of-value-filter-behavior-on-performance-in-power-bi-directquery-semantic-models",
+      "published": "2026-12-13T17:43:07+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model"
+      ],
+      "score": 4.9,
+      "source": "Chris Webb's BI Blog",
+      "summary": "The Value Filter Behavior property was introduced in Power BI semantic models a year ago. You can find the docs here and as you would expect, Marco and Alberto have an excellent article on it here explaining its impact on the output of DAX queries that I suggest you read. The article and the concepts … Continue reading The Impact Of Value Filter Behavior On Performance In Power BI DirectQuery Semantic Models →",
+      "title": "The Impact Of Value Filter Behavior On Performance In Power BI DirectQuery Semantic Models",
+      "url": "https://blog.crossjoin.co.uk/2026/12/13/the-impact-of-value-filter-behavior-on-performance-in-power-bi-directquery-semantic-models/"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Ho",
+      "published": "2026-12-13T15:24:10+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql"
+      ],
+      "score": 4.7,
+      "source": "Planet PostgreSQL",
+      "summary": "On 30 November, the Prague PostgreSQL Meetup Group met, organized by Gülçin Yıldırım Jelínek, Mayur B., Radim Marek. Devrim Gündüz and Mehmet Ince delivered a talk. On 1 December, the Belgian PostgreSQL Meetup Group met, organized by Boriss Mejias and Stefan Fercot. Sebastiaan Mannem and Raoul De Guchteneere delivered a talk. On 1 December, the Meetup Toulouse TLSPUG met, organized by Geoffrey Coulaud and Jean-Christophe Arnu. Philippe Viegas and Jean-Christophe Arnu delivered a talk. On 3 December, the Stuttgart PostgreSQL Meetup Group met, organized by Christoph Moench-Tegeder and Daria Aleshkova. Christoph Mönch-Tegeder delivered a talk.…",
+      "title": "Cornelia Biacsics: Contributions for week 48",
+      "url": "https://postgr.es/p/9Ho"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Hn",
+      "published": "2026-12-13T07:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql"
+      ],
+      "score": 4.7,
+      "source": "Planet PostgreSQL",
+      "summary": "Vector search, embeddings and RAG without a second database: what pgvector can do, when it pays off and when it does not. Understand it now.",
+      "title": "Frank Glück: pgvector: AI Search Directly in PostgreSQL",
+      "url": "https://postgr.es/p/9Hn"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "published": "2026-12-13T21:51:05+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.5,
+      "source": "TechCrunch AI",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "published": "2026-12-13T15:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "research"
+      ],
+      "score": 3.5,
+      "source": "TechCrunch AI",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "published": "2026-12-13T16:00:00+00:00",
+      "reasons": [
+        "fresh <30h"
+      ],
+      "score": 2.7,
+      "source": "TechCrunch AI",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    }
+  ]
+}

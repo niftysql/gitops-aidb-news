@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-13T19:27:45.589110+13:00._
+_Last updated: 2026-12-14T19:28:37.345746+13:00._
 
-[Read the latest digest](digests/2026-12-13.html)
+[Read the latest digest](digests/2026-12-14.html)
 
 ## Latest top links
 
-- [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) — The Verge AI
-- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) — TechCrunch AI
-- [Solving the Mystery of the Missing MLV Data](https://www.sqlservercentral.com/blogs/solving-the-mystery-of-the-missing-mlv-data) — SQLServerCentral
-- [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures) — The Verge AI
-- [No More Hand-Editing YAML: The Day of Data Event Data Editor](https://www.sqlservercentral.com/blogs/no-more-hand-editing-yaml-the-day-of-data-event-data-editor) — SQLServerCentral
-- [Munaf Khatri: A manual RLS review is an opinion. Nobody can rerun it.](https://postgr.es/p/9Hl) — Planet PostgreSQL
-- [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/) — TechCrunch AI
-- [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) — TechCrunch AI
+- [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) — TechCrunch AI
+- [Power BI Report Server: Two Nodes, One Database Move](https://www.sqlservercentral.com/blogs/power-bi-report-server-two-nodes-one-database-move) — SQLServerCentral
+- [Radim Marek: The (SELECT ...) in your RLS policy](https://postgr.es/p/9Hp) — Planet PostgreSQL
+- [Chris van Eijk: Hibernate 6 to 7: which PostgreSQL exceptions changed](https://postgr.es/p/9Hq) — Planet PostgreSQL
+- [The Impact Of Value Filter Behavior On Performance In Power BI DirectQuery Semantic Models](https://blog.crossjoin.co.uk/2026/12/13/the-impact-of-value-filter-behavior-on-performance-in-power-bi-directquery-semantic-models/) — Chris Webb's BI Blog
+- [Cornelia Biacsics: Contributions for week 48](https://postgr.es/p/9Ho) — Planet PostgreSQL
+- [Frank Glück: pgvector: AI Search Directly in PostgreSQL](https://postgr.es/p/9Hn) — Planet PostgreSQL
+- [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/) — TechCrunch AI
 
 ## Recent digests
 
+- [2026-12-14](digests/2026-12-14.html)
 - [2026-12-13](digests/2026-12-13.html)
 - [2026-12-12](digests/2026-12-12.html)
 - [2026-12-11](digests/2026-12-11.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-13T19:27:45.589110+13:00._
 - [2026-11-16](digests/2026-11-16.html)
 - [2026-11-15](digests/2026-11-15.html)
 - [2026-11-14](digests/2026-11-14.html)
-- [2026-11-13](digests/2026-11-13.html)
 
 ## About this site
 
