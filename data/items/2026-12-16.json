@@ -1,0 +1,269 @@
+{
+  "digest_date": "2026-12-16",
+  "generated_at": "2026-12-16T01:44:26.075875+13:00",
+  "items": [
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.19234",
+      "published": "2026-12-15T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "agent",
+        "benchmark",
+        "multimodal",
+        "privacy"
+      ],
+      "score": 10.0,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when a persons face is not visible, can MLLMs accurately infer their internal affective state from the surrounding context? To investig…",
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "url": "https://arxiv.org/abs/2612.19234"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Hx",
+      "published": "2026-12-15T07:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql",
+        "sql server",
+        "oracle",
+        "mysql"
+      ],
+      "score": 9.7,
+      "source": "Planet PostgreSQL",
+      "summary": "PostgreSQL compared with Oracle, SQL Server, MySQL and Db2: licenses, SQL features, transactions and limits in clear, easy-to-read comparison tables.",
+      "title": "Frank Glück: PostgreSQL Compared: What the Free Database Can Really Do",
+      "url": "https://postgr.es/p/9Hx"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.19412",
+      "published": "2026-12-15T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "inference",
+        "training",
+        "privacy"
+      ],
+      "score": 9.2,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.19412v1 Announce Type: new Abstract: In speculative decoding (SD), draft model accuracy has been a primary determinant of end-to-end autoregressive LLM generation performance. However, training a centralized, general-purpose drafter may not be feasible for inference providers due to service-level agreement constraints and data privacy concerns. Consequently, individual entities train and provide specialized drafters tailored to their respective workload domains. The coexistence of multiple specialized drafters within a shared inference environment introduces hardware efficiency challenges, as their sequential execution increases t…",
+      "title": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.19412"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.19294",
+      "published": "2026-12-15T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "benchmark",
+        "training"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.19294v1 Announce Type: new Abstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietly diverge. In the system's released benchmark outputs, 46 of 65 checker-approved loop rewrites (71%) fail a deeper check, and 32 produce wrong result…",
+      "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+      "url": "https://arxiv.org/abs/2612.19294"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.19414",
+      "published": "2026-12-15T05:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "agent",
+        "benchmark"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.19414v1 Announce Type: new Abstract: Multi-agent LLM planning pipelines are often evaluated on benchmarks that a single strong model already solves perfectly, making claims about the benefits of debate, verification, and repair difficult to test. We introduce AJuG, a three-component blocks-world planning pipeline: Adda (multi-persona debate), Guru (solver-grounded verification), and Juggad (LLM-proposed, solver-verified constraint repair). We evaluate it on a hardened nine-task benchmark designed to expose performance differences. Across 10 trials per task, debate, with or without verification, provides no measurable benefit over…",
+      "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+      "url": "https://arxiv.org/abs/2612.19414"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Hu",
+      "published": "2026-12-14T18:59:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "sql",
+        "sql server"
+      ],
+      "score": 8.1,
+      "source": "Planet PostgreSQL",
+      "summary": "At PGConf.EU 2026 in Valencia, I presented radar + radar-analyst: Agentless Diagnostic Snapshots for PostgreSQL , and the recording is now on my YouTube channel. During the Q&A, someone asked whether there was a blog post on how we put guardrails around the LLM in radar-analyst: what we tried, and what worked. My answer was \"Blog post, no time. I'll write one, I promise.\" So, here it is. 📊 View the slides: radar + radar-analyst: Agentless Diagnostic Snapshots for PostgreSQL (PDF) Why another diagnostic tool? When something goes wrong with a PostgreSQL server, you have two kinds of tool available, and each comes at the problem from a differen…",
+      "title": "Jimmy Angelakos: radar + radar-analyst: diagnosing PostgreSQL from one zip file",
+      "url": "https://postgr.es/p/9Hu"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "published": "2026-12-14T19:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "gpt",
+        "model"
+      ],
+      "score": 7.7,
+      "source": "The Verge AI",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/sql-server-log-shipping-fail-over-and-fail-back-without-a-new-full-backup",
+      "published": "2026-12-15T02:53:41+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql",
+        "sql server"
+      ],
+      "score": 7.4,
+      "source": "SQLServerCentral",
+      "summary": "SQL Server Log Shipping: Fail Over and Fail Back Without a New Full Backup Log shipping remains a popular way to keep a standby copy of... The post SQL Server Log Shipping: Fail Over and Fail Back Without a New Full Backup appeared first on SQLServerCentral .",
+      "title": "SQL Server Log Shipping: Fail Over and Fail Back Without a New Full Backup",
+      "url": "https://www.sqlservercentral.com/blogs/sql-server-log-shipping-fail-over-and-fail-back-without-a-new-full-backup"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Hy",
+      "published": "2026-12-15T04:00:17+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "sql"
+      ],
+      "score": 7.2,
+      "source": "Planet PostgreSQL",
+      "summary": "For decades, PostgreSQL High Availability (HA) relied on dedicated Distributed Consensus Stores (DCS) and external agents. Tools like Patroni (using Consul, etcd , or ZooKeeper ) or repmgr (using SSH and polling) became the industry standard. When moving PostgreSQL to Kubernetes, database administrators (DBAs) frequently ask one critical question: \" Can I trust an automated Kubernetes orchestrator not to corrupt my cluster during a network partition? \" The short answer is yes, but not by stuffing Patroni inside a pod. CloudNativePG (CNPG) eliminates external HA managers entirely, relying instead on native Kubernetes primitives, a built-in in…",
+      "title": "Wellingtone Luvonga: Failover and Split-Brain Prevention: Life Without repmgr or Patroni",
+      "url": "https://postgr.es/p/9Hy"
+    },
+    {
+      "canonical_url": "https://www.anthropic.com/institute/scaling-agents",
+      "published": "2026-12-15T00:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "anthropic",
+        "agent"
+      ],
+      "score": 6.7,
+      "source": "Anthropic Research",
+      "summary": "Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&D and science.",
+      "title": "Evidence from scaling agents at Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/why-technical-user-groups-still-matter-in-2027",
+      "published": "2026-12-14T17:21:32+00:00",
+      "reasons": [
+        "fresh <30h",
+        "training",
+        "sql"
+      ],
+      "score": 6.6,
+      "source": "SQLServerCentral",
+      "summary": "When was the last time you attended a local technical user group? With all the online training, virtual conferences, YouTube videos, and now AI at our fingertips, it’s easy... The post Why Technical User Groups Still Matter in 2027 appeared first on SQLServerCentral .",
+      "title": "Why Technical User Groups Still Matter in 2027",
+      "url": "https://www.sqlservercentral.com/blogs/why-technical-user-groups-still-matter-in-2027"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Hw",
+      "published": "2026-12-14T12:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql",
+        "sql server"
+      ],
+      "score": 6.4,
+      "source": "Planet PostgreSQL",
+      "summary": "In the first post in this series , we discussed one of the major differences between SQL Server and Postgres with regards to diagnosing query issues after the fact. Specifically we talked about how you need to make some choices ahead of time in Postgres to ensure the metrics and query plans you need are logged before you have issues. Otherwise, you’ll have nothing to go back and look at when the server fell over when that on-call alert goes off at 3:07am. If you followed along and set the log_min_duration_statement configuration value, you now have something to work with the next morning. The log tells you which statements took longer than t…",
+      "title": "Ryan Booz: Capturing Production Query Plans in Postgres: auto_explain for SQL Server DBAs",
+      "url": "https://postgr.es/p/9Hw"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "published": "2026-12-14T19:38:11+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "model"
+      ],
+      "score": 6.1,
+      "source": "TechCrunch AI",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+      "published": "2026-12-14T17:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gemini",
+        "agent"
+      ],
+      "score": 6.1,
+      "source": "TechCrunch AI",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/is-insurance-the-answer",
+      "published": "2026-12-14T18:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "research"
+      ],
+      "score": 6.0,
+      "source": "OpenAI Blog",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "published": "2026-12-14T17:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gemini",
+        "agent"
+      ],
+      "score": 6.0,
+      "source": "The Verge AI",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "published": "2026-12-14T15:27:04+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "training"
+      ],
+      "score": 6.0,
+      "source": "The Verge AI",
+      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+    },
+    {
+      "canonical_url": "https://openai.com/index/preserving-human-understanding",
+      "published": "2026-12-14T12:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "research"
+      ],
+      "score": 6.0,
+      "source": "OpenAI Blog",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding"
+    }
+  ]
+}

@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-14T19:28:37.345746+13:00._
+_Last updated: 2026-12-16T01:44:26.075875+13:00._
 
-[Read the latest digest](digests/2026-12-14.html)
+[Read the latest digest](digests/2026-12-16.html)
 
 ## Latest top links
 
-- [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) — TechCrunch AI
-- [Power BI Report Server: Two Nodes, One Database Move](https://www.sqlservercentral.com/blogs/power-bi-report-server-two-nodes-one-database-move) — SQLServerCentral
-- [Radim Marek: The (SELECT ...) in your RLS policy](https://postgr.es/p/9Hp) — Planet PostgreSQL
-- [Chris van Eijk: Hibernate 6 to 7: which PostgreSQL exceptions changed](https://postgr.es/p/9Hq) — Planet PostgreSQL
-- [The Impact Of Value Filter Behavior On Performance In Power BI DirectQuery Semantic Models](https://blog.crossjoin.co.uk/2026/12/13/the-impact-of-value-filter-behavior-on-performance-in-power-bi-directquery-semantic-models/) — Chris Webb's BI Blog
-- [Cornelia Biacsics: Contributions for week 48](https://postgr.es/p/9Ho) — Planet PostgreSQL
-- [Frank Glück: pgvector: AI Search Directly in PostgreSQL](https://postgr.es/p/9Hn) — Planet PostgreSQL
-- [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/) — TechCrunch AI
+- [Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy](https://arxiv.org/abs/2612.19234) — arXiv cs.AI
+- [Frank Glück: PostgreSQL Compared: What the Free Database Can Really Do](https://postgr.es/p/9Hx) — Planet PostgreSQL
+- [Consolidating Specialized Drafters for Multi-Domain Speculative Decoding](https://arxiv.org/abs/2612.19412) — arXiv cs.AI
+- [Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study](https://arxiv.org/abs/2612.19294) — arXiv cs.AI
+- [Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound](https://arxiv.org/abs/2612.19414) — arXiv cs.AI
+- [Jimmy Angelakos: radar + radar-analyst: diagnosing PostgreSQL from one zip file](https://postgr.es/p/9Hu) — Planet PostgreSQL
+- [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use) — The Verge AI
+- [SQL Server Log Shipping: Fail Over and Fail Back Without a New Full Backup](https://www.sqlservercentral.com/blogs/sql-server-log-shipping-fail-over-and-fail-back-without-a-new-full-backup) — SQLServerCentral
 
 ## Recent digests
 
+- [2026-12-16](digests/2026-12-16.html)
 - [2026-12-14](digests/2026-12-14.html)
 - [2026-12-13](digests/2026-12-13.html)
 - [2026-12-12](digests/2026-12-12.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-14T19:28:37.345746+13:00._
 - [2026-11-17](digests/2026-11-17.html)
 - [2026-11-16](digests/2026-11-16.html)
 - [2026-11-15](digests/2026-11-15.html)
-- [2026-11-14](digests/2026-11-14.html)
 
 ## About this site
 
