@@ -1,19 +1,19 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-16T01:44:26.075875+13:00._
+_Last updated: 2026-12-16T20:42:51.639151+13:00._
 
 [Read the latest digest](digests/2026-12-16.html)
 
 ## Latest top links
 
-- [Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy](https://arxiv.org/abs/2612.19234) — arXiv cs.AI
-- [Frank Glück: PostgreSQL Compared: What the Free Database Can Really Do](https://postgr.es/p/9Hx) — Planet PostgreSQL
-- [Consolidating Specialized Drafters for Multi-Domain Speculative Decoding](https://arxiv.org/abs/2612.19412) — arXiv cs.AI
-- [Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study](https://arxiv.org/abs/2612.19294) — arXiv cs.AI
-- [Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound](https://arxiv.org/abs/2612.19414) — arXiv cs.AI
-- [Jimmy Angelakos: radar + radar-analyst: diagnosing PostgreSQL from one zip file](https://postgr.es/p/9Hu) — Planet PostgreSQL
-- [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use) — The Verge AI
-- [SQL Server Log Shipping: Fail Over and Fail Back Without a New Full Backup](https://www.sqlservercentral.com/blogs/sql-server-log-shipping-fail-over-and-fail-back-without-a-new-full-backup) — SQLServerCentral
+- [Power BI September 2026 Feature Summary](https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831) — Microsoft Power BI Blog
+- [Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch) — The Verge AI
+- [Build apps from your semantic models with Power BI Desktop for Apps (Preview)](https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415) — Microsoft Power BI Blog
+- [What's New in SQL Server for the Developer: SQL Server 2022](https://www.sqlservercentral.com/blogs/whats-new-in-sql-server-for-the-developer-sql-server-2022) — SQLServerCentral
+- [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/) — TechCrunch AI
+- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) — OpenAI Blog
+- [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research) — The Verge AI
+- [A Proactive SQL Server DBA Doesn’t Always Wait Until Monday](https://www.sqlservercentral.com/blogs/a-proactive-sql-server-dba-doesnt-always-wait-until-monday) — SQLServerCentral
 
 ## Recent digests
 
