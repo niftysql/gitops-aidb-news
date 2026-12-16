@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-16T20:42:51.639151+13:00._
+_Last updated: 2026-12-17T12:05:26.392115+13:00._
 
-[Read the latest digest](digests/2026-12-16.html)
+[Read the latest digest](digests/2026-12-17.html)
 
 ## Latest top links
 
-- [Power BI September 2026 Feature Summary](https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831) — Microsoft Power BI Blog
-- [Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch) — The Verge AI
-- [Build apps from your semantic models with Power BI Desktop for Apps (Preview)](https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415) — Microsoft Power BI Blog
-- [What's New in SQL Server for the Developer: SQL Server 2022](https://www.sqlservercentral.com/blogs/whats-new-in-sql-server-for-the-developer-sql-server-2022) — SQLServerCentral
-- [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/) — TechCrunch AI
-- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) — OpenAI Blog
-- [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research) — The Verge AI
-- [A Proactive SQL Server DBA Doesn’t Always Wait Until Monday](https://www.sqlservercentral.com/blogs/a-proactive-sql-server-dba-doesnt-always-wait-until-monday) — SQLServerCentral
+- [VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents](https://arxiv.org/abs/2612.23724) — arXiv cs.AI
+- [FalseLead: Auditing Research Records for Reliable AI Self-Improvement](https://arxiv.org/abs/2612.23467) — arXiv cs.AI
+- [States sue AI giants to halt ‘ultrahazardous’ AI development](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity) — The Verge AI
+- [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) — MIT Technology Review AI
+- [Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324) — arXiv cs.AI
+- [NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data](https://arxiv.org/abs/2612.23422) — arXiv cs.AI
+- [Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/) — AWS Machine Learning Blog
+- [Introducing the SQLEspresso Series: What Is It and What’s in It for Me?](https://www.sqlservercentral.com/blogs/introducing-the-sqlespresso-series-what-is-it-and-whats-in-it-for-me) — SQLServerCentral
 
 ## Recent digests
 
+- [2026-12-17](digests/2026-12-17.html)
 - [2026-12-16](digests/2026-12-16.html)
 - [2026-12-14](digests/2026-12-14.html)
 - [2026-12-13](digests/2026-12-13.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-16T20:42:51.639151+13:00._
 - [2026-11-18](digests/2026-11-18.html)
 - [2026-11-17](digests/2026-11-17.html)
 - [2026-11-16](digests/2026-11-16.html)
-- [2026-11-15](digests/2026-11-15.html)
 
 ## About this site
 

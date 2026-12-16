@@ -1,260 +1,272 @@
 {
-  "digest_date": "2026-12-16",
-  "generated_at": "2026-12-16T20:42:51.639151+13:00",
+  "digest_date": "2026-12-17",
+  "generated_at": "2026-12-17T12:05:26.392115+13:00",
   "items": [
     {
-      "canonical_url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831",
-      "published": "2026-12-15T21:13:54+00:00",
-      "reasons": [
-        "fresh <12h",
-        "model",
-        "sql",
-        "developer",
-        "fabric"
-      ],
-      "score": 9.1,
-      "source": "Microsoft Power BI Blog",
-      "summary": "As the Power BI, Microsoft Fabric, data, and analytics community gathers in Barcelona for the European Microsoft Fabric + SQL Community Conference, this month is packed with news. From new Copilot and AI experiences to reporting, modeling, data connectivity, developer enhancements, and mobile updates, we're sharing the latest innovations designed to help you build, analyze, and act on your data more effectively. Whether you're joining us in person or following along from afar, this roundup is your guide to everything new across Power BI this month. Table of Contents General Deprecation of Old File Picker experience in Power BI Desktop Copilo…",
-      "title": "Power BI September 2026 Feature Summary",
-      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831"
-    },
-    {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "published": "2026-12-15T16:30:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "gemini",
-        "gpt",
-        "claude"
-      ],
-      "score": 7.7,
-      "source": "The Verge AI",
-      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]",
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
-    },
-    {
-      "canonical_url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
-      "published": "2026-12-15T18:00:00+00:00",
+      "canonical_url": "https://arxiv.org/abs/2612.23724",
+      "published": "2026-12-16T05:00:00+00:00",
       "reasons": [
         "fresh <30h",
         "model",
         "agent",
-        "fabric"
+        "inference",
+        "training",
+        "gpu",
+        "machine learning"
       ],
-      "score": 7.5,
-      "source": "Microsoft Power BI Blog",
-      "summary": "In Power BI's next chapter , we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what you need, build a Fabric app using an existing Power BI semantic model, and refine the result through chat or manual edits. You can now publish your app to a Power BI Pro workspace or a workspace on Fabric capacity. The agent helps you get started; you decide if the experience actually works for the people using it. For Power BI creators, the starting point is familiar. You can begin in Power BI Desktop, open the separate Power…",
-      "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
-      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415"
+      "score": 11.8,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.23724v1 Announce Type: new Abstract: GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference. Testing checks a kernel on only a few inputs, whereas formal verification can prove it correct for all valid inputs. However, verifying real-world kernels is challenging: it requires a faithful formal model of the kernel, a way to handle floating-point arithmetic, and substantial manual proof effort. This paper introduces VeriTile, a framework for verifying kernels written in Triton, a popular Python-based GPU programming language, using the Lean proof assistant. To o…",
+      "title": "VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents",
+      "url": "https://arxiv.org/abs/2612.23724"
     },
     {
-      "canonical_url": "https://www.sqlservercentral.com/blogs/whats-new-in-sql-server-for-the-developer-sql-server-2022",
-      "published": "2026-12-15T13:00:11+00:00",
+      "canonical_url": "https://arxiv.org/abs/2612.23467",
+      "published": "2026-12-16T05:00:00+00:00",
       "reasons": [
         "fresh <30h",
-        "sql",
-        "sql server",
-        "developer"
-      ],
-      "score": 7.4,
-      "source": "SQLServerCentral",
-      "summary": "Part 5 of my What's New in SQL Server for the Developer series. STRING_SPLIT ordinal, GENERATE_SERIES, GREATEST and LEAST, DATETRUNC, the new JSON functions and the WINDOW clause, with... The post What's New in SQL Server for the Developer: SQL Server 2022 appeared first on SQLServerCentral .",
-      "title": "What's New in SQL Server for the Developer: SQL Server 2022",
-      "url": "https://www.sqlservercentral.com/blogs/whats-new-in-sql-server-for-the-developer-sql-server-2022"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
-      "published": "2026-12-15T23:35:00+00:00",
-      "reasons": [
-        "fresh <12h",
-        "openai",
-        "model"
-      ],
-      "score": 6.9,
-      "source": "TechCrunch AI",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-    },
-    {
-      "canonical_url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published": "2026-12-15T18:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "openai",
-        "gpt"
-      ],
-      "score": 6.9,
-      "source": "OpenAI Blog",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming"
-    },
-    {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "published": "2026-12-15T19:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
+        "model",
         "agent",
-        "ai safety",
+        "benchmark",
+        "training",
         "research"
       ],
-      "score": 6.8,
-      "source": "The Verge AI",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+      "score": 10.1,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.23467v1 Announce Type: new Abstract: Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones. Because these records can grow faster than people can check them, the system needs to be able to check its conclusions against the experimental evidence. We introduce FALSELEAD, a benchmark that evaluates this ability using experimental records from a real language model training project. Domain experts used AI agents to run and document experiment…",
+      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.23467"
     },
     {
-      "canonical_url": "https://www.sqlservercentral.com/blogs/a-proactive-sql-server-dba-doesnt-always-wait-until-monday",
-      "published": "2026-12-15T12:15:00+00:00",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "published": "2026-12-16T13:13:06+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "anthropic",
+        "model"
+      ],
+      "score": 8.5,
+      "source": "The Verge AI",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    },
+    {
+      "canonical_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+      "published": "2026-12-16T13:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "training",
+        "security",
+        "enterprise"
+      ],
+      "score": 8.4,
+      "source": "MIT Technology Review AI",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.23324",
+      "published": "2026-12-16T05:00:00+00:00",
       "reasons": [
         "fresh <30h",
+        "model",
+        "agent",
+        "benchmark",
+        "privacy"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.23324v1 Announce Type: new Abstract: AI agents increasingly negotiate, delegate and transact across organizational boundaries, introducing risks beyond conventional content safety. Existing guards primarily judge isolated messages against fixed harm taxonomies, overlooking contextual violations and tenant-specific policies. We introduce A2X-MultiLabel, a multi-label benchmark for agent-to-agent conversations spanning privacy, behavioral integrity and coordination failures. We also introduce A2X-Semantic-Guard, a family of guard models that evaluate each message in session context, with branched architectures that support independe…",
+      "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
+      "url": "https://arxiv.org/abs/2612.23324"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.23422",
+      "published": "2026-12-16T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "training",
+        "multimodal"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.23422v1 Announce Type: new Abstract: Sequential datasets that combine structured events and natural language support industrial forecasting, workflow modeling, and agentic AI, but sensitive content often prevents their reuse. We present NeMo Safe Synthesizer, an open-source library for generating ordered mixed-type records under a shared schema. It jointly models numeric, categorical, and free-form text fields, preserves within-entity order, and supports training and generation in customer-managed environments. Because customer use cases involve sensitive data, the associated datasets and evaluation outcomes are confidential. We t…",
+      "title": "NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data",
+      "url": "https://arxiv.org/abs/2612.23422"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+      "published": "2026-12-16T20:36:31+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "mcp",
+        "research"
+      ],
+      "score": 7.7,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/introducing-the-sqlespresso-series-what-is-it-and-whats-in-it-for-me",
+      "published": "2026-12-16T15:09:05+00:00",
+      "reasons": [
+        "fresh <12h",
         "sql",
         "sql server"
       ],
-      "score": 6.6,
+      "score": 7.4,
       "source": "SQLServerCentral",
-      "summary": "Being a proactive SQL Server DBA sometimes means addressing an issue before Monday arrives. A little preventive maintenance today can save hours of troubleshooting tomorrow. Continue reading ? The post... The post A Proactive SQL Server DBA Doesn’t Always Wait Until Monday appeared first on SQLServerCentral .",
-      "title": "A Proactive SQL Server DBA Doesn’t Always Wait Until Monday",
-      "url": "https://www.sqlservercentral.com/blogs/a-proactive-sql-server-dba-doesnt-always-wait-until-monday"
+      "summary": "Have you ever heard about a SQL Server or Azure feature and thought, That sounds interesting, but what exactly is it, and why should I care? Trust me, you’re... The post Introducing the SQLEspresso Series: What Is It and What’s in It for Me? appeared first on SQLServerCentral .",
+      "title": "Introducing the SQLEspresso Series: What Is It and What’s in It for Me?",
+      "url": "https://www.sqlservercentral.com/blogs/introducing-the-sqlespresso-series-what-is-it-and-whats-in-it-for-me"
     },
     {
-      "canonical_url": "https://postgr.es/p/9HG",
-      "published": "2026-12-15T22:02:07+00:00",
-      "reasons": [
-        "fresh <12h",
-        "sql",
-        "developer"
-      ],
-      "score": 6.3,
-      "source": "Planet PostgreSQL",
-      "summary": "Introduction PGConf.Asia 2026 successfully concluded on November 18, 2026, marking a historic milestone as the first-ever PostgreSQL conference held in Hong Kong . Hosted at InnoCentre, the two-day event brought together PostgreSQL developers, contributors, database professionals, technology companies and open-source enthusiasts from around the world. With over 170 registered attendees, 8 sponsors, 3 local communities and more than 50 sessions across three parallel tracks , the conference demonstrated the growing interest in PostgreSQL and the strength of its community across Asia. The conference featured a diverse technical program covering…",
-      "title": "cary huang: PGConf.Asia 2026 – Hong Kong’s First-Ever PostgreSQL Conference Successfully Concludes",
-      "url": "https://postgr.es/p/9HG"
-    },
-    {
-      "canonical_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "published": "2026-12-15T09:55:26+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published": "2026-12-16T00:00:00+00:00",
       "reasons": [
         "fresh <30h",
-        "gemini",
+        "openai",
         "model"
       ],
-      "score": 6.3,
-      "source": "Google DeepMind Blog",
-      "summary": "",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+      "score": 6.9,
+      "source": "OpenAI Blog",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
-      "published": "2026-12-15T19:38:01+00:00",
+      "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "published": "2026-12-16T00:00:00+00:00",
       "reasons": [
         "fresh <30h",
         "model",
         "agent"
       ],
-      "score": 6.1,
-      "source": "AWS Machine Learning Blog",
-      "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
-      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/"
+      "score": 6.9,
+      "source": "Anthropic News",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
     },
     {
-      "canonical_url": "https://openai.com/index/enterprise-ai-in-2027",
-      "published": "2026-12-15T06:00:00+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+      "published": "2026-12-16T19:13:34+00:00",
       "reasons": [
-        "fresh <30h",
+        "fresh <12h",
         "agent",
-        "enterprise"
+        "startup",
+        "security"
+      ],
+      "score": 6.8,
+      "source": "TechCrunch AI",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+      "published": "2026-12-16T18:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "startup",
+        "security"
+      ],
+      "score": 6.8,
+      "source": "TechCrunch AI",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "published": "2026-12-16T16:33:19+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "agent"
+      ],
+      "score": 6.8,
+      "source": "The Verge AI",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "published": "2026-12-16T22:01:11+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "research"
       ],
       "score": 6.0,
-      "source": "OpenAI Blog",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027"
+      "source": "TechCrunch AI",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
     },
     {
-      "canonical_url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
-      "published": "2026-12-15T18:50:48+00:00",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+      "published": "2026-12-16T19:53:32+00:00",
       "reasons": [
-        "fresh <30h",
-        "model",
-        "developer"
+        "fresh <12h",
+        "agent",
+        "security"
       ],
-      "score": 5.8,
-      "source": "Microsoft Power BI Blog",
-      "summary": "Welcome to the December 2026 Power BI Feature Summary! As we close out the year, we’re bringing you another packed month of updates designed to make it easier to build, customize, manage, and deliver insights with Power BI. This month, you’ll find a wide range of reporting enhancements, including more flexible formatting and authoring experiences, along with continued improvements to the new Power Query experience. We’re also introducing new capabilities across modeling, mobile, embedded analytics, and developer workflows, including TMDL view on the web and CI/CD support for reports. Read on to explore everything new in Power BI this month,…",
-      "title": "Power BI December 2026 Feature Summary",
-      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242"
+      "score": 6.0,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
     },
     {
-      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "published": "2026-12-15T17:30:00+00:00",
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "published": "2026-12-16T16:00:00+00:00",
       "reasons": [
-        "fresh <30h",
-        "gemini",
-        "research"
+        "fresh <12h",
+        "gemini"
       ],
       "score": 5.7,
       "source": "Google AI Blog",
-      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     {
-      "canonical_url": "https://postgr.es/p/9HH",
-      "published": "2026-12-16T04:09:00+00:00",
+      "canonical_url": "https://www.sqlservercentral.com/blogs/null-and-in-or-not-in-sqlnewblogger",
+      "published": "2026-12-16T14:01:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.7,
+      "source": "SQLServerCentral",
+      "summary": "I saw Pinal post a query issue in his Careless and Careful query post. I don’t know I’ve ever realized this, or known isn’t an issue, so I decided... The post NULL and IN (or NOT IN): #SQLNewBlogger appeared first on SQLServerCentral .",
+      "title": "NULL and IN (or NOT IN): #SQLNewBlogger",
+      "url": "https://www.sqlservercentral.com/blogs/null-and-in-or-not-in-sqlnewblogger"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9HK",
+      "published": "2026-12-16T20:04:28+00:00",
       "reasons": [
         "fresh <12h",
         "sql"
       ],
       "score": 5.5,
       "source": "Planet PostgreSQL",
-      "summary": "Your pager fires at 02:40 UTC. You SSH into the database bastion, run patronictl list , and breathe a sigh of relief: node pg2 stepped down cleanly, pg3 is already marked Leader | running with zero replication lag, and CPU across the cluster sits under 10%. Then you open the API error dashboard. Every single POST /orders request is still failing with HTTP 500 — and application logs are flooding with hundreds of lines per second of: ERROR: cannot execute INSERT in a read-only transaction (SQLSTATE 25006) This is the single most common post-failover outage in self-hosted PostgreSQL clusters. Teams spend weeks tuning Patroni lease timers, testi…",
-      "title": "Aleksei Aleinikov: PostgreSQL Switched Leader — Why Are Writes Still Failing? Patroni, HAProxy & PgBouncer Guide",
-      "url": "https://postgr.es/p/9HH"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
-      "published": "2026-12-15T21:34:10+00:00",
-      "reasons": [
-        "fresh <12h",
-        "model"
-      ],
-      "score": 5.2,
-      "source": "TechCrunch AI",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
-      "published": "2026-12-15T20:49:47+00:00",
-      "reasons": [
-        "fresh <12h",
-        "agent"
-      ],
-      "score": 5.2,
-      "source": "TechCrunch AI",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
-    },
-    {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
-      "published": "2026-12-15T20:43:18+00:00",
-      "reasons": [
-        "fresh <12h",
-        "agent"
-      ],
-      "score": 5.2,
-      "source": "AWS Machine Learning Blog",
-      "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
-      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/"
+      "summary": "Lot of time lately with pg_duckdb postgres extension. Great extension. Easy to run on CloudNativePG: https://cnpg-extensions.github.io/extensions/pg-duckdb I’ve exported TB of data from postgres into S3 parquet files. Turns out DuckDB can be a major resource hog . TLDR: After much pain, I now have a SQL query to estimate parquet-export memory requirements on pg_duckdb 1.2.3 (bundles DuckDB 2.0.1) – scroll down. [ I also opened PR 30422 ] against DuckDB with a mere 13 LOC which fixes this bad memory code. We’ll see if they find it amongst hundreds of AI generated issues and PRs. Below: DuckDB had 210 GB and it ran for 7 hours – then crashed.…",
+      "title": "Jeremy Schneider: pg_duckdb COPY Parquet Out of Memory Error",
+      "url": "https://postgr.es/p/9HK"
     }
   ]
 }
