@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-17T12:05:26.392115+13:00._
+_Last updated: 2026-12-18T09:36:15.658144+13:00._
 
-[Read the latest digest](digests/2026-12-17.html)
+[Read the latest digest](digests/2026-12-18.html)
 
 ## Latest top links
 
-- [VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents](https://arxiv.org/abs/2612.23724) — arXiv cs.AI
-- [FalseLead: Auditing Research Records for Reliable AI Self-Improvement](https://arxiv.org/abs/2612.23467) — arXiv cs.AI
-- [States sue AI giants to halt ‘ultrahazardous’ AI development](https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity) — The Verge AI
-- [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) — MIT Technology Review AI
-- [Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324) — arXiv cs.AI
-- [NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data](https://arxiv.org/abs/2612.23422) — arXiv cs.AI
-- [Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/) — AWS Machine Learning Blog
-- [Introducing the SQLEspresso Series: What Is It and What’s in It for Me?](https://www.sqlservercentral.com/blogs/introducing-the-sqlespresso-series-what-is-it-and-whats-in-it-for-me) — SQLServerCentral
+- [Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible](https://arxiv.org/abs/2612.25166) — arXiv cs.CL
+- [Apriel Agent Preview: Efficient Post-Training for Enterprise Agents](https://arxiv.org/abs/2612.25636) — arXiv cs.AI
+- [Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents](https://arxiv.org/abs/2612.25837) — arXiv cs.AI
+- [Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2](https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/) — AWS Machine Learning Blog
+- [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872) — arXiv cs.CL
+- [Fast Weight External Memory](https://arxiv.org/abs/2612.27029) — arXiv cs.CL
+- [Where to split large models across GPU nodes, Part 1: Training](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/) — AWS Machine Learning Blog
+- [Where to split large models across GPU nodes, Part 2: Inference](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/) — AWS Machine Learning Blog
 
 ## Recent digests
 
+- [2026-12-18](digests/2026-12-18.html)
 - [2026-12-17](digests/2026-12-17.html)
 - [2026-12-16](digests/2026-12-16.html)
 - [2026-12-14](digests/2026-12-14.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-17T12:05:26.392115+13:00._
 - [2026-11-19](digests/2026-11-19.html)
 - [2026-11-18](digests/2026-11-18.html)
 - [2026-11-17](digests/2026-11-17.html)
-- [2026-11-16](digests/2026-11-16.html)
 
 ## About this site
 
