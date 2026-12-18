@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-18T09:36:15.658144+13:00._
+_Last updated: 2026-12-19T09:34:05.570912+13:00._
 
-[Read the latest digest](digests/2026-12-18.html)
+[Read the latest digest](digests/2026-12-19.html)
 
 ## Latest top links
 
-- [Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible](https://arxiv.org/abs/2612.25166) — arXiv cs.CL
-- [Apriel Agent Preview: Efficient Post-Training for Enterprise Agents](https://arxiv.org/abs/2612.25636) — arXiv cs.AI
-- [Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents](https://arxiv.org/abs/2612.25837) — arXiv cs.AI
-- [Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2](https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/) — AWS Machine Learning Blog
-- [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872) — arXiv cs.CL
-- [Fast Weight External Memory](https://arxiv.org/abs/2612.27029) — arXiv cs.CL
-- [Where to split large models across GPU nodes, Part 1: Training](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/) — AWS Machine Learning Blog
-- [Where to split large models across GPU nodes, Part 2: Inference](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/) — AWS Machine Learning Blog
+- [Decision-Process Cards: Rethinking How RL Claims Are Reported](https://arxiv.org/abs/2612.27947) — arXiv cs.AI
+- [Penro Loop: The Endless Ascent Inside a Finite Context Window](https://arxiv.org/abs/2612.27532) — arXiv cs.CL
+- [Text Judges Can't Hear: Prosodic Contrast Sets Expose Systematic Bias in Voice AI Evaluation](https://arxiv.org/abs/2612.28076) — arXiv cs.CL
+- [Ownership by label: what production language models use to decide whether they wrote a turn](https://arxiv.org/abs/2612.28125) — arXiv cs.CL
+- [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses) — The Verge AI
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI Blog
+- [Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks](https://arxiv.org/abs/2612.27710) — arXiv cs.CL
+- [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog
 
 ## Recent digests
 
+- [2026-12-19](digests/2026-12-19.html)
 - [2026-12-18](digests/2026-12-18.html)
 - [2026-12-17](digests/2026-12-17.html)
 - [2026-12-16](digests/2026-12-16.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-18T09:36:15.658144+13:00._
 - [2026-11-20](digests/2026-11-20.html)
 - [2026-11-19](digests/2026-11-19.html)
 - [2026-11-18](digests/2026-11-18.html)
-- [2026-11-17](digests/2026-11-17.html)
 
 ## About this site
 
