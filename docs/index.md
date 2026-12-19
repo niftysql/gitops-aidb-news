@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-19T09:34:05.570912+13:00._
+_Last updated: 2026-12-20T08:51:47.624473+13:00._
 
-[Read the latest digest](digests/2026-12-19.html)
+[Read the latest digest](digests/2026-12-20.html)
 
 ## Latest top links
 
-- [Decision-Process Cards: Rethinking How RL Claims Are Reported](https://arxiv.org/abs/2612.27947) — arXiv cs.AI
-- [Penro Loop: The Endless Ascent Inside a Finite Context Window](https://arxiv.org/abs/2612.27532) — arXiv cs.CL
-- [Text Judges Can't Hear: Prosodic Contrast Sets Expose Systematic Bias in Voice AI Evaluation](https://arxiv.org/abs/2612.28076) — arXiv cs.CL
-- [Ownership by label: what production language models use to decide whether they wrote a turn](https://arxiv.org/abs/2612.28125) — arXiv cs.CL
-- [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses) — The Verge AI
-- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI Blog
-- [Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks](https://arxiv.org/abs/2612.27710) — arXiv cs.CL
-- [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog
+- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/) — TechCrunch AI
+- [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review) — The Verge AI
+- [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) — The Verge AI
+- [Copilot Work IQ as my onboarding buddy](https://www.sqlservercentral.com/blogs/copilot-work-iq-as-my-onboarding-buddy) — SQLServerCentral
+- [Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/) — AWS Machine Learning Blog
+- [Set numeric targets in Amazon SageMaker AI inference recommendations](https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/) — AWS Machine Learning Blog
+- [Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/) — TechCrunch AI
 
 ## Recent digests
 
+- [2026-12-20](digests/2026-12-20.html)
 - [2026-12-19](digests/2026-12-19.html)
 - [2026-12-18](digests/2026-12-18.html)
 - [2026-12-17](digests/2026-12-17.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-19T09:34:05.570912+13:00._
 - [2026-11-21](digests/2026-11-21.html)
 - [2026-11-20](digests/2026-11-20.html)
 - [2026-11-19](digests/2026-11-19.html)
-- [2026-11-18](digests/2026-11-18.html)
 
 ## About this site
 
