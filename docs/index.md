@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-20T08:51:47.624473+13:00._
+_Last updated: 2026-12-21T09:07:49.755326+13:00._
 
-[Read the latest digest](digests/2026-12-20.html)
+[Read the latest digest](digests/2026-12-21.html)
 
 ## Latest top links
 
-- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/) — TechCrunch AI
-- [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review) — The Verge AI
-- [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) — The Verge AI
-- [Copilot Work IQ as my onboarding buddy](https://www.sqlservercentral.com/blogs/copilot-work-iq-as-my-onboarding-buddy) — SQLServerCentral
-- [Introducing GLM 5.4 on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/) — AWS Machine Learning Blog
-- [Set numeric targets in Amazon SageMaker AI inference recommendations](https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/) — AWS Machine Learning Blog
-- [Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
-- [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/) — TechCrunch AI
+- [Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add IMPLIES logical operator.](https://postgr.es/p/9I6) — Planet PostgreSQL
+- [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) — TechCrunch AI
+- [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem) — The Verge AI
+- [Creating Excel Entities With Data From Power BI](https://blog.crossjoin.co.uk/2026/12/20/creating-excel-entities-with-data-from-power-bi/) — Chris Webb's BI Blog
+- [Pavel Stehule: new extension pg_search_path_guard](https://postgr.es/p/9I5) — Planet PostgreSQL
+- [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/) — TechCrunch AI
+- [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/) — TechCrunch AI
+- [Semyon Binev: Inside LogIndex, Part III: Scaling the Primary Write Path — the Flush List, the Buffer Map, and the XLog Queue](https://postgr.es/p/9I3) — Planet PostgreSQL
 
 ## Recent digests
 
+- [2026-12-21](digests/2026-12-21.html)
 - [2026-12-20](digests/2026-12-20.html)
 - [2026-12-19](digests/2026-12-19.html)
 - [2026-12-18](digests/2026-12-18.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-20T08:51:47.624473+13:00._
 - [2026-11-22](digests/2026-11-22.html)
 - [2026-11-21](digests/2026-11-21.html)
 - [2026-11-20](digests/2026-11-20.html)
-- [2026-11-19](digests/2026-11-19.html)
 
 ## About this site
 

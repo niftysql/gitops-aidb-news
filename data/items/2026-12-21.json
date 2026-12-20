@@ -1,0 +1,118 @@
+{
+  "digest_date": "2026-12-21",
+  "generated_at": "2026-12-21T09:07:49.755326+13:00",
+  "items": [
+    {
+      "canonical_url": "https://postgr.es/p/9I6",
+      "published": "2026-12-20T19:25:50+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "On 11th of December 2026, Nathan Bossart committed patch: Add IMPLIES logical operator. This commit adds an IMPLIES operator for boolean values. \"a IMPLIES b\" is equivalent to \"NOT a OR b\", but it is easier to read in conditional rules like CHECK constraints. For example, CHECK (NOT shipped OR ship_date IS NOT … Continue reading \"Waiting for PostgreSQL 20 – Add IMPLIES logical operator.\"",
+      "title": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add IMPLIES logical operator.",
+      "url": "https://postgr.es/p/9I6"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "published": "2026-12-19T20:05:57+00:00",
+      "reasons": [
+        "fresh <30h",
+        "anthropic",
+        "research"
+      ],
+      "score": 5.2,
+      "source": "TechCrunch AI",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published": "2026-12-20T11:59:15+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai"
+      ],
+      "score": 5.1,
+      "source": "The Verge AI",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+      "canonical_url": "https://blog.crossjoin.co.uk/2026/12/20/creating-excel-entities-with-data-from-power-bi",
+      "published": "2026-12-20T17:32:13+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 4.0,
+      "source": "Chris Webb's BI Blog",
+      "summary": "When I saw the recent announcement about the new entities functionality in Excel I naturally wanted to try them out and see if I could use them to display data from Power BI using my favourite Excel feature, cube functions. After a lot of time spent re-learning dynamic arrays I managed to get a simple … Continue reading Creating Excel Entities With Data From Power BI →",
+      "title": "Creating Excel Entities With Data From Power BI",
+      "url": "https://blog.crossjoin.co.uk/2026/12/20/creating-excel-entities-with-data-from-power-bi/"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9I5",
+      "published": "2026-12-20T17:24:19+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.8,
+      "source": "Planet PostgreSQL",
+      "summary": "I wrote new small extension pg_search_path_guard . This extension doesn't allow query execution when the search_path setting is possibly insecure (when a schema pg_catalog is explicitly specified there and it is not first item of list). (2026-12-20 17:57:53) postgres=# show shared_preload_libraries ; ┌──────────────────────────┐ │ shared_preload_libraries │ ╞══════════════════════════╡ │ pg_search_path_guard │ └──────────────────────────┘ (1 row) (2026-12-20 17:57:57) postgres=# set search_path to public, pg_catalog; WARNING: insecure \"search_path\" setting detected HINT: The \"pg_catalog\" is not the first entry in \"search_path\". SET (2026-12-…",
+      "title": "Pavel Stehule: new extension pg_search_path_guard",
+      "url": "https://postgr.es/p/9I5"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+      "published": "2026-12-20T17:26:34+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.5,
+      "source": "TechCrunch AI",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "published": "2026-12-20T16:10:00+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.5,
+      "source": "TechCrunch AI",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9I3",
+      "published": "2026-12-20T06:00:00+00:00",
+      "reasons": [
+        "fresh <30h"
+      ],
+      "score": 3.0,
+      "source": "Planet PostgreSQL",
+      "summary": "Every write on a shared-storage primary goes through three hot structures: one flush list, a coarsely partitioned buffer map, and a spinlock that serializes WAL reservation. This article takes them apart and shows how we scaled them, and finally removed the reservation spinlock with a lock-free CAS.",
+      "title": "Semyon Binev: Inside LogIndex, Part III: Scaling the Primary Write Path — the Flush List, the Buffer Map, and the XLog Queue",
+      "url": "https://postgr.es/p/9I3"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "published": "2026-12-19T20:43:28+00:00",
+      "reasons": [
+        "fresh <30h"
+      ],
+      "score": 2.7,
+      "source": "TechCrunch AI",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    }
+  ]
+}
