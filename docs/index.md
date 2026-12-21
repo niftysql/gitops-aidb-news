@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-21T09:07:49.755326+13:00._
+_Last updated: 2026-12-22T12:04:05.129376+13:00._
 
-[Read the latest digest](digests/2026-12-21.html)
+[Read the latest digest](digests/2026-12-22.html)
 
 ## Latest top links
 
-- [Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add IMPLIES logical operator.](https://postgr.es/p/9I6) — Planet PostgreSQL
-- [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) — TechCrunch AI
-- [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem) — The Verge AI
-- [Creating Excel Entities With Data From Power BI](https://blog.crossjoin.co.uk/2026/12/20/creating-excel-entities-with-data-from-power-bi/) — Chris Webb's BI Blog
-- [Pavel Stehule: new extension pg_search_path_guard](https://postgr.es/p/9I5) — Planet PostgreSQL
-- [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/) — TechCrunch AI
-- [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/) — TechCrunch AI
-- [Semyon Binev: Inside LogIndex, Part III: Scaling the Primary Write Path — the Flush List, the Buffer Map, and the XLog Queue](https://postgr.es/p/9I3) — Planet PostgreSQL
+- [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) — OpenAI Blog
+- [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions) — The Verge AI
+- [RIGI-1: Hill-Climbing Medicine](https://arxiv.org/abs/2612.30445) — arXiv cs.CL
+- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/) — TechCrunch AI
+- [OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/) — TechCrunch AI
+- [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/) — TechCrunch AI
+- [Harnessing Frontier Models for Closed-Loop Driving](https://arxiv.org/abs/2612.30158) — arXiv cs.AI
+- [Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search](https://arxiv.org/abs/2612.30423) — arXiv cs.CL
 
 ## Recent digests
 
+- [2026-12-22](digests/2026-12-22.html)
 - [2026-12-21](digests/2026-12-21.html)
 - [2026-12-20](digests/2026-12-20.html)
 - [2026-12-19](digests/2026-12-19.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-21T09:07:49.755326+13:00._
 - [2026-11-23](digests/2026-11-23.html)
 - [2026-11-22](digests/2026-11-22.html)
 - [2026-11-21](digests/2026-11-21.html)
-- [2026-11-20](digests/2026-11-20.html)
 
 ## About this site
 
