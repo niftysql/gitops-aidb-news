@@ -1,0 +1,268 @@
+{
+  "digest_date": "2026-12-23",
+  "generated_at": "2026-12-23T10:30:31.072204+13:00",
+  "items": [
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.31832",
+      "published": "2026-12-22T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "benchmark",
+        "inference",
+        "gpu"
+      ],
+      "score": 11.0,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.31832v1 Announce Type: new Abstract: Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that would otherwise have held the KV cache. We present Assay, a system that raises the offline generation throughput of a model served by vLLM on one GPU and is designed to run unsupervised for weeks. Assay…",
+      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+      "url": "https://arxiv.org/abs/2612.31832"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.31884",
+      "published": "2026-12-22T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gpt",
+        "claude",
+        "model",
+        "agent"
+      ],
+      "score": 9.3,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.31884v1 Announce Type: new Abstract: LLM agents are starting to decide from experiment dashboards whether to ship the treatment of an A/B test. We simulate 630 online experiments day by day with known ground truth, in seven categories, four of them classic traps: stopping at a significant interim look, a sample ratio mismatch, a secondary metric significant by chance, and Simpson's paradox. With a plain prompt, four open LLMs (1.5-7B) shipped 45-100% of the traps, and a best-practice checklist did not fix this reliably. Three frontier models (Claude Opus 5.5, GPT-6.1, DeepSeek V4 Pro) failed differently: Opus and GPT-6.1 shipped n…",
+      "title": "Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests",
+      "url": "https://arxiv.org/abs/2612.31884"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.32257",
+      "published": "2026-12-22T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "training",
+        "developer"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.32257v1 Announce Type: new Abstract: Large language model-based coding agents resolve repository-level software engineering tasks through long-horizon autonomous execution. During such executions, they are prone to process defects that undermine both task resolution and the value of the resulting trajectories as training data. Human developers already mitigate such defects by intervening at runtime, but manual intervention is difficult to scale. To automate and scale it, we can introduce dedicated sub-agents to monitor the rollout, diagnose process defects, and perform remediations. A straightforward remediation is to inject a gui…",
+      "title": "Runtime Intervention for Reliable Coding Agents",
+      "url": "https://arxiv.org/abs/2612.32257"
+    },
+    {
+      "canonical_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "published": "2026-12-22T14:02:46+00:00",
+      "reasons": [
+        "fresh <12h",
+        "deepmind",
+        "agent",
+        "security"
+      ],
+      "score": 8.2,
+      "source": "Google DeepMind Blog",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/whats-new-in-sql-server-for-the-developer-sql-server-2025",
+      "published": "2026-12-22T13:00:18+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql",
+        "sql server",
+        "developer"
+      ],
+      "score": 8.2,
+      "source": "SQLServerCentral",
+      "summary": "Part 6 of my What's New in SQL Server for the Developer series. Change event streaming, fuzzy string matching, regular expressions, REST API calls, the native JSON data type... The post What's New in SQL Server for the Developer: SQL Server 2025 appeared first on SQLServerCentral .",
+      "title": "What's New in SQL Server for the Developer: SQL Server 2025",
+      "url": "https://www.sqlservercentral.com/blogs/whats-new-in-sql-server-for-the-developer-sql-server-2025"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Im",
+      "published": "2026-12-22T12:47:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql",
+        "sql server",
+        "mysql"
+      ],
+      "score": 8.0,
+      "source": "Planet PostgreSQL",
+      "summary": "pgloader, pgcopydb and pg_auto_failover move data into Postgres, copy it between Postgres servers, and keep a Postgres service available through failures. Azure Database for PostgreSQL runs its migration service on pgcopydb, VMware Tanzu documents pg_auto_failover as its high availability option, and pgloader has been migrating MySQL, SQL Server and SQLite databases to Postgres since 2013. All three were paid work when they started. Today none of them is, and the issue trackers show the difference: while the work was funded, 69% to 95% of the issues opened by outside contributors got a reply from a maintainer within a week; in recent years,…",
+      "title": "Dimitri Fontaine: Maintaining pgloader, pgcopydb and pg_auto_failover Without an Employer",
+      "url": "https://postgr.es/p/9Im"
+    },
+    {
+      "canonical_url": "https://openai.com/index/openai-safety-cases-update",
+      "published": "2026-12-22T12:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "training"
+      ],
+      "score": 7.7,
+      "source": "OpenAI Blog",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.31455",
+      "published": "2026-12-22T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "benchmark"
+      ],
+      "score": 7.6,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world…",
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "url": "https://arxiv.org/abs/2612.31455"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "published": "2026-12-22T19:43:10+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "anthropic"
+      ],
+      "score": 6.8,
+      "source": "The Verge AI",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "published": "2026-12-21T19:30:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "anthropic",
+        "model"
+      ],
+      "score": 6.1,
+      "source": "TechCrunch AI",
+      "summary": "Pricing will remain the same for both models.",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+      "published": "2026-12-22T21:13:30+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model",
+        "startup"
+      ],
+      "score": 6.0,
+      "source": "TechCrunch AI",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
+      "published": "2026-12-22T19:42:53+00:00",
+      "reasons": [
+        "fresh <12h",
+        "training",
+        "enterprise"
+      ],
+      "score": 6.0,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey",
+      "published": "2026-12-22T19:38:45+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "research"
+      ],
+      "score": 6.0,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.",
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/"
+    },
+    {
+      "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "2026-12-22T19:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "gpt"
+      ],
+      "score": 6.0,
+      "source": "OpenAI Blog",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "published": "2026-12-22T16:41:50+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "developer"
+      ],
+      "score": 6.0,
+      "source": "TechCrunch AI",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "canonical_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "published": "2026-12-21T19:26:41+00:00",
+      "reasons": [
+        "fresh <30h",
+        "anthropic",
+        "claude"
+      ],
+      "score": 6.0,
+      "source": "MIT Technology Review AI",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "published": "2026-12-21T17:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "open source",
+        "funding"
+      ],
+      "score": 6.0,
+      "source": "TechCrunch AI",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/azure-arc-what-is-it-and-whats-in-it-for-me",
+      "published": "2026-12-22T15:13:30+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.7,
+      "source": "SQLServerCentral",
+      "summary": "As part of my SQLEspresso series, What Is It and What’s in It for Me?, we’re going to explore Azure feature that sounds more complicated than it really is:... The post Azure Arc: What Is It and What’s in It for Me? appeared first on SQLServerCentral .",
+      "title": "Azure Arc: What Is It and What’s in It for Me?",
+      "url": "https://www.sqlservercentral.com/blogs/azure-arc-what-is-it-and-whats-in-it-for-me"
+    }
+  ]
+}

@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-22T12:04:05.129376+13:00._
+_Last updated: 2026-12-23T10:30:31.072204+13:00._
 
-[Read the latest digest](digests/2026-12-22.html)
+[Read the latest digest](digests/2026-12-23.html)
 
 ## Latest top links
 
-- [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) — OpenAI Blog
-- [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions) — The Verge AI
-- [RIGI-1: Hill-Climbing Medicine](https://arxiv.org/abs/2612.30445) — arXiv cs.CL
-- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/) — TechCrunch AI
-- [OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/) — TechCrunch AI
-- [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/) — TechCrunch AI
-- [Harnessing Frontier Models for Closed-Loop Driving](https://arxiv.org/abs/2612.30158) — arXiv cs.AI
-- [Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search](https://arxiv.org/abs/2612.30423) — arXiv cs.CL
+- [Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput](https://arxiv.org/abs/2612.31832) — arXiv cs.AI
+- [Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests](https://arxiv.org/abs/2612.31884) — arXiv cs.AI
+- [Runtime Intervention for Reliable Coding Agents](https://arxiv.org/abs/2612.32257) — arXiv cs.AI
+- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) — Google DeepMind Blog
+- [What's New in SQL Server for the Developer: SQL Server 2025](https://www.sqlservercentral.com/blogs/whats-new-in-sql-server-for-the-developer-sql-server-2025) — SQLServerCentral
+- [Dimitri Fontaine: Maintaining pgloader, pgcopydb and pg_auto_failover Without an Employer](https://postgr.es/p/9Im) — Planet PostgreSQL
+- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) — OpenAI Blog
+- [DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455) — arXiv cs.AI
 
 ## Recent digests
 
+- [2026-12-23](digests/2026-12-23.html)
 - [2026-12-22](digests/2026-12-22.html)
 - [2026-12-21](digests/2026-12-21.html)
 - [2026-12-20](digests/2026-12-20.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-22T12:04:05.129376+13:00._
 - [2026-11-24](digests/2026-11-24.html)
 - [2026-11-23](digests/2026-11-23.html)
 - [2026-11-22](digests/2026-11-22.html)
-- [2026-11-21](digests/2026-11-21.html)
 
 ## About this site
 
