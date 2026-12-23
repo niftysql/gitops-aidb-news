@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-23T10:30:31.072204+13:00._
+_Last updated: 2026-12-24T10:21:48.106828+13:00._
 
-[Read the latest digest](digests/2026-12-23.html)
+[Read the latest digest](digests/2026-12-24.html)
 
 ## Latest top links
 
-- [Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput](https://arxiv.org/abs/2612.31832) — arXiv cs.AI
-- [Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests](https://arxiv.org/abs/2612.31884) — arXiv cs.AI
-- [Runtime Intervention for Reliable Coding Agents](https://arxiv.org/abs/2612.32257) — arXiv cs.AI
-- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) — Google DeepMind Blog
-- [What's New in SQL Server for the Developer: SQL Server 2025](https://www.sqlservercentral.com/blogs/whats-new-in-sql-server-for-the-developer-sql-server-2025) — SQLServerCentral
-- [Dimitri Fontaine: Maintaining pgloader, pgcopydb and pg_auto_failover Without an Employer](https://postgr.es/p/9Im) — Planet PostgreSQL
-- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) — OpenAI Blog
-- [DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455) — arXiv cs.AI
+- [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards) — The Verge AI
+- [Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now) — The Verge AI
+- [Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/) — AWS Machine Learning Blog
+- [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/) — TechCrunch AI
+- [Aleksei Aleinikov: Go vs Rust for Backend APIs: I Built the Same Service Twice](https://postgr.es/p/9Ir) — Planet PostgreSQL
+- [Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/) — AWS Machine Learning Blog
+- [December Car Update: Autonomous Experiences](https://www.sqlservercentral.com/blogs/december-car-update-autonomous-experiences) — SQLServerCentral
+- [Compare different storage engines for semantic models](https://www.sqlbi.com/tv/compare-different-storage-engines-for-semantic-models/) — SQLBI
 
 ## Recent digests
 
+- [2026-12-24](digests/2026-12-24.html)
 - [2026-12-23](digests/2026-12-23.html)
 - [2026-12-22](digests/2026-12-22.html)
 - [2026-12-21](digests/2026-12-21.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-23T10:30:31.072204+13:00._
 - [2026-11-25](digests/2026-11-25.html)
 - [2026-11-24](digests/2026-11-24.html)
 - [2026-11-23](digests/2026-11-23.html)
-- [2026-11-22](digests/2026-11-22.html)
 
 ## About this site
 

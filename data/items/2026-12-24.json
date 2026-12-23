@@ -1,0 +1,252 @@
+{
+  "digest_date": "2026-12-24",
+  "generated_at": "2026-12-24T10:21:48.106828+13:00",
+  "items": [
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "published": "2026-12-23T16:07:21+00:00",
+      "reasons": [
+        "fresh <12h",
+        "anthropic",
+        "model",
+        "ai safety",
+        "research"
+      ],
+      "score": 9.3,
+      "source": "The Verge AI",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "published": "2026-12-23T15:13:22+00:00",
+      "reasons": [
+        "fresh <12h",
+        "anthropic",
+        "claude",
+        "model"
+      ],
+      "score": 8.5,
+      "source": "The Verge AI",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "published": "2026-12-22T23:26:22+00:00",
+      "reasons": [
+        "fresh <30h",
+        "claude",
+        "model",
+        "agent"
+      ],
+      "score": 7.8,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "published": "2026-12-23T18:51:10+00:00",
+      "reasons": [
+        "fresh <12h",
+        "anthropic",
+        "agent",
+        "research"
+      ],
+      "score": 7.7,
+      "source": "TechCrunch AI",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Ir",
+      "published": "2026-12-23T05:51:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "benchmark",
+        "sql"
+      ],
+      "score": 6.4,
+      "source": "Planet PostgreSQL",
+      "summary": "The usual story goes like this. A team picks Rust for a new service because Rust is the fast one. The first load test comes back slower than the Go service it was supposed to replace. Nobody wrote slow code. The connection pool was checking every connection before every query. That is what my own test did on its first run. I wrote the same order API twice, in Go and in Rust, put both in front of one PostgreSQL with identical limits, and Go came out 47% ahead. By the end the best Rust build led by 6 to 11%, and the widest gap in the whole benchmark was between two Rust database drivers. Go vs Rust for a backend API: the short answer Behind ev…",
+      "title": "Aleksei Aleinikov: Go vs Rust for Backend APIs: I Built the Same Service Twice",
+      "url": "https://postgr.es/p/9Ir"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
+      "published": "2026-12-22T22:45:37+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent",
+        "sql"
+      ],
+      "score": 6.1,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/december-car-update-autonomous-experiences",
+      "published": "2026-12-23T13:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.7,
+      "source": "SQLServerCentral",
+      "summary": "I was in Austin earlier this month, staying a few miles from our office. I booked an Uber one morning to get to work, and the app popped an... The post December Car Update: Autonomous Experiences appeared first on SQLServerCentral .",
+      "title": "December Car Update: Autonomous Experiences",
+      "url": "https://www.sqlservercentral.com/blogs/december-car-update-autonomous-experiences"
+    },
+    {
+      "canonical_url": "https://www.sqlbi.com/tv/compare-different-storage-engines-for-semantic-models",
+      "published": "2026-12-22T12:00:43+00:00",
+      "reasons": [
+        "recent <72h",
+        "model",
+        "sql"
+      ],
+      "score": 5.7,
+      "source": "SQLBI",
+      "summary": "Semantic models can store data using different storage engines: VertiPaq (Import), Delta/Parquet (Direct Lake), DirectQuery over SQL, and composite models (formerly known as DirectQuery over Analysis Services and Power BI datasets). This video, updated with the latest features released until…",
+      "title": "Compare different storage engines for semantic models",
+      "url": "https://www.sqlbi.com/tv/compare-different-storage-engines-for-semantic-models/"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Iv",
+      "published": "2026-12-23T15:02:08+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "Spending a year doing the job they didn't know they needed Growth More and more companies are looking to PostgreSQL to support their data management needs. It sounds like a commercial phrase from a software vendor; it's just that PostgreSQL does not really have \"a vendor\" to root for it. PostgreSQL's popularity and growth come purely from merit, which is a big deal, especially in IT, where we thrive on hype and big marketing budgets. There is something profoundly different about PostgreSQL. The standard saying is that PostgreSQL is a product from its community. As you look closer and slowly become part of this, you learn that PostgreSQL _is_…",
+      "title": "Jan Karremans: PostgreSQL is the community",
+      "url": "https://postgr.es/p/9Iv"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9It",
+      "published": "2026-12-23T13:40:42+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "On 15 December, The Prague PostgreSQL Meetup met, organized by Gülçin Yıldırım Jelínek and Mayur B. Speakers: Hans-Jürgen Schönig Pavlo Golub Adam Kalisz On 16 December, the Postgres Meetup for All met virtually, organized by Elizabeth Christensen and Ryan Booz. Franck Pachot delivered a talk. On 16 December, the PostgreSQL User Group Vienna met, organized by Cornelia Biacsics and Ranjeet Meghwar. Sasa Vilic, Felix Hackl and Mayur B. spoke at the event. On 18 December, PgHyd Meetup happened Organized by: ​Hari Kiran Ameen Abbas Rajesh Madiwale Speakers: Aarti NR Lokesh Abboju Naresh Gandi, Pavan Kumar Dubasi Swarna Teja Vinay Kumar Dumpa On…",
+      "title": "Cornelia Biacsics: Contributions for week 50 & 51",
+      "url": "https://postgr.es/p/9It"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+      "published": "2026-12-23T16:21:50+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent"
+      ],
+      "score": 5.2,
+      "source": "AWS Machine Learning Blog",
+      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/"
+    },
+    {
+      "canonical_url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
+      "published": "2026-12-23T17:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent"
+      ],
+      "score": 5.1,
+      "source": "MIT Technology Review AI",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "published": "2026-12-23T12:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model"
+      ],
+      "score": 5.1,
+      "source": "The Verge AI",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
+      "title": "No human in the loop",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Is",
+      "published": "2026-12-23T08:00:39+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql"
+      ],
+      "score": 4.7,
+      "source": "Planet PostgreSQL",
+      "summary": "This has been a great - really great - year. AI has risen, Postgres 19 has been delayed, and we stand to expect 2027 to be one of the most seismic... oh, who am I kidding :) Let's just ask Postgres what 2027 actually looks like. Every built-in object has a hardcoded Object Identifier (OID) and 2027 has been sitting pg_proc for ages. Continue reading on boringsql.com (1 min)",
+      "title": "Radim Marek: What PostgreSQL has to say about 2027",
+      "url": "https://postgr.es/p/9Is"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
+      "published": "2026-12-22T21:40:14+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent"
+      ],
+      "score": 4.4,
+      "source": "AWS Machine Learning Blog",
+      "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+      "published": "2026-12-22T20:43:51+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent"
+      ],
+      "score": 4.4,
+      "source": "TechCrunch AI",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "published": "2026-12-22T15:45:15+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent"
+      ],
+      "score": 4.4,
+      "source": "TechCrunch AI",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "published": "2026-12-23T16:43:29+00:00",
+      "reasons": [
+        "fresh <12h",
+        "security"
+      ],
+      "score": 4.3,
+      "source": "TechCrunch AI",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    }
+  ]
+}
