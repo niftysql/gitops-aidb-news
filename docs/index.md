@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-24T10:21:48.106828+13:00._
+_Last updated: 2026-12-25T10:19:21.487354+13:00._
 
-[Read the latest digest](digests/2026-12-24.html)
+[Read the latest digest](digests/2026-12-25.html)
 
 ## Latest top links
 
-- [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards) — The Verge AI
-- [Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now) — The Verge AI
-- [Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/) — AWS Machine Learning Blog
-- [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/) — TechCrunch AI
-- [Aleksei Aleinikov: Go vs Rust for Backend APIs: I Built the Same Service Twice](https://postgr.es/p/9Ir) — Planet PostgreSQL
-- [Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/) — AWS Machine Learning Blog
-- [December Car Update: Autonomous Experiences](https://www.sqlservercentral.com/blogs/december-car-update-autonomous-experiences) — SQLServerCentral
-- [Compare different storage engines for semantic models](https://www.sqlbi.com/tv/compare-different-storage-engines-for-semantic-models/) — SQLBI
+- [OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident) — The Verge AI
+- [Book Review: Copilots and Agents for Dynamics 365 Business Central](https://www.sqlservercentral.com/blogs/book-review-copilots-and-agents-for-dynamics-365-business-central) — SQLServerCentral
+- [More Capacity Won’t Always Fix Slow Power BI](https://www.sqlservercentral.com/blogs/more-capacity-wont-always-fix-slow-power-bi) — SQLServerCentral
+- [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/) — TechCrunch AI
+- [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/) — MIT Technology Review AI
+- [Guy Drori: TRY…CATCH to EXCEPTION: why your log rows disappear](https://postgr.es/p/9Iz) — Planet PostgreSQL
+- [Guy Drori: UPDATE … FROM with a JOIN: why PostgreSQL updates every row](https://postgr.es/p/9Iy) — Planet PostgreSQL
 
 ## Recent digests
 
+- [2026-12-25](digests/2026-12-25.html)
 - [2026-12-24](digests/2026-12-24.html)
 - [2026-12-23](digests/2026-12-23.html)
 - [2026-12-22](digests/2026-12-22.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-24T10:21:48.106828+13:00._
 - [2026-11-26](digests/2026-11-26.html)
 - [2026-11-25](digests/2026-11-25.html)
 - [2026-11-24](digests/2026-11-24.html)
-- [2026-11-23](digests/2026-11-23.html)
 
 ## About this site
 

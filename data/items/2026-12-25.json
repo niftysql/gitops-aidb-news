@@ -1,0 +1,252 @@
+{
+  "digest_date": "2026-12-25",
+  "generated_at": "2026-12-25T10:19:21.487354+13:00",
+  "items": [
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "published": "2026-12-24T10:50:37+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "model",
+        "agent"
+      ],
+      "score": 8.5,
+      "source": "The Verge AI",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/book-review-copilots-and-agents-for-dynamics-365-business-central",
+      "published": "2026-12-24T11:15:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "sql"
+      ],
+      "score": 7.4,
+      "source": "SQLServerCentral",
+      "summary": "AI has been getting a lot of attention lately, and it's becoming harder to ignore how quickly it's finding its way into the tools and platforms we use every... The post Book Review: Copilots and Agents for Dynamics 365 Business Central appeared first on SQLServerCentral .",
+      "title": "Book Review: Copilots and Agents for Dynamics 365 Business Central",
+      "url": "https://www.sqlservercentral.com/blogs/book-review-copilots-and-agents-for-dynamics-365-business-central"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/more-capacity-wont-always-fix-slow-power-bi",
+      "published": "2026-12-24T05:57:21+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "sql",
+        "fabric"
+      ],
+      "score": 7.4,
+      "source": "SQLServerCentral",
+      "summary": "I’m a Fabric administrator, and when a report or a semantic model refresh is slow, people often ask me whether we need more capacity. It’s a fair question, but... The post More Capacity Won’t Always Fix Slow Power BI appeared first on SQLServerCentral .",
+      "title": "More Capacity Won’t Always Fix Slow Power BI",
+      "url": "https://www.sqlservercentral.com/blogs/more-capacity-wont-always-fix-slow-power-bi"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "published": "2026-12-24T15:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "gpt",
+        "claude"
+      ],
+      "score": 6.9,
+      "source": "TechCrunch AI",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "published": "2026-12-24T01:38:04+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "security"
+      ],
+      "score": 6.9,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+    },
+    {
+      "canonical_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "published": "2026-12-24T10:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "anthropic",
+        "claude"
+      ],
+      "score": 6.8,
+      "source": "MIT Technology Review AI",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Iz",
+      "published": "2026-12-24T07:45:05+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql",
+        "sql server"
+      ],
+      "score": 6.4,
+      "source": "Planet PostgreSQL",
+      "summary": "A procedure logs “started”, fails, then logs “failed”. How many log rows remain? SQL Server: 2 PostgreSQL, typical conversion: 1 Most conversions turn TRY…CATCH into BEGIN … EXCEPTION. The two look alike, but they treat the work done before the error differently. The example A procedure writes “started” to a log, adds a payment, and writes “failed” if something goes wrong. We call it with a payment number that already exists. -- PostgreSQL, typical conversion BEGIN INSERT INTO import_log(msg) VALUES ('started'); INSERT INTO payments(id, amount) VALUES (p_id, p_amount); -- fails INSERT INTO import_log(msg) VALUES ('done'); EXCEPTION WHEN OTHE…",
+      "title": "Guy Drori: TRY…CATCH to EXCEPTION: why your log rows disappear",
+      "url": "https://postgr.es/p/9Iz"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Iy",
+      "published": "2026-12-24T07:45:05+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql",
+        "sql server"
+      ],
+      "score": 6.4,
+      "source": "Planet PostgreSQL",
+      "summary": "One of three orders belongs to a VIP. How many orders get the discount? SQL Server: 1 PostgreSQL, typical conversion: 3 This is one of the most dangerous differences between the two databases. The converted statement runs without an error and changes rows it should never touch. The example We want to give a 15% discount to VIP customers only. There are three orders, and one belongs to a VIP. SQL Server (changes 1 row) UPDATE o SET discount = 15 FROM orders o JOIN vip v ON v.customer_id = o.customer_id; PostgreSQL, typical conversion (changes all 3 rows) UPDATE orders SET discount = 15 FROM orders o JOIN vip v ON v.customer_id = o.customer_id…",
+      "title": "Guy Drori: UPDATE … FROM with a JOIN: why PostgreSQL updates every row",
+      "url": "https://postgr.es/p/9Iy"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9Ix",
+      "published": "2026-12-24T07:45:05+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql",
+        "sql server"
+      ],
+      "score": 6.4,
+      "source": "Planet PostgreSQL",
+      "summary": "A ticket is opened at 23:30 and closed at 00:30. How many days? SQL Server: 1 PostgreSQL, typical conversion: 0 PostgreSQL has no DATEDIFF function, so converted code usually subtracts one timestamp from the other. That looks right and often gives the right answer. It is wrong whenever less than a full day has passed but midnight was crossed. The example A ticket is opened at 23:30 and closed at 00:30 the next morning. SQL Server (returns 1) SELECT DATEDIFF(day, '2026-03-01 23:30', '2026-03-02 00:30'); PostgreSQL, typical conversion (returns 0) SELECT EXTRACT(DAY FROM timestamp '2026-03-02 00:30' - timestamp '2026-03-01 23:30'); Why it happe…",
+      "title": "Guy Drori: DATEDIFF in PostgreSQL: why the converted code is one day off",
+      "url": "https://postgr.es/p/9Ix"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "published": "2026-12-23T22:19:38+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "ai safety"
+      ],
+      "score": 6.1,
+      "source": "TechCrunch AI",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/migrate-extended-events-sessions-to-a-new-server",
+      "published": "2026-12-24T17:14:12+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.7,
+      "source": "SQLServerCentral",
+      "summary": "I moved 75 Extended Events sessions to a new server in one evening: emoji names, running state and all, every definition identical on the other side. Here's why the... The post Migrate Extended Events Sessions to a New Server appeared first on SQLServerCentral .",
+      "title": "Migrate Extended Events Sessions to a New Server",
+      "url": "https://www.sqlservercentral.com/blogs/migrate-extended-events-sessions-to-a-new-server"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9IB",
+      "published": "2026-12-24T15:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "On December 16, 71 people registered and 31 joined me live for “Life After PostgreSQL 14”, a walkthrough of moving a production database to PostgreSQL 18 with a write pause of seconds. The questions at the end were the best part of the hour, so here they are, with the answers I gave and a little more detail. The recording is here: Life After PostgreSQL 14 . 1. What happens to DDL changes while blue and green are replicating? Logical replication does not carry DDL. The safest path is a DDL freeze for the replication window, which is usually one to two weeks. If the business cannot freeze schema changes that long, apply each change to the Post…",
+      "title": "semab tariq: PostgreSQL 14 to 18: What Teams Asked Us",
+      "url": "https://postgr.es/p/9IB"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "published": "2026-12-24T18:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent"
+      ],
+      "score": 5.1,
+      "source": "The Verge AI",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "published": "2026-12-24T13:08:03+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model"
+      ],
+      "score": 5.1,
+      "source": "The Verge AI",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
+      "published": "2026-12-23T21:52:19+00:00",
+      "reasons": [
+        "fresh <30h",
+        "agent"
+      ],
+      "score": 4.4,
+      "source": "AWS Machine Learning Blog",
+      "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "published": "2026-12-24T16:01:28+00:00",
+      "reasons": [
+        "fresh <12h"
+      ],
+      "score": 3.5,
+      "source": "TechCrunch AI",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
+      "published": "2026-12-23T23:54:25+00:00",
+      "reasons": [
+        "fresh <30h",
+        "enterprise"
+      ],
+      "score": 3.5,
+      "source": "AWS Machine Learning Blog",
+      "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "published": "2026-12-23T18:12:10+00:00",
+      "reasons": [
+        "fresh <30h",
+        "security"
+      ],
+      "score": 3.5,
+      "source": "TechCrunch AI",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+    }
+  ]
+}
