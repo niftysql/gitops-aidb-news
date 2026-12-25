@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-25T10:19:21.487354+13:00._
+_Last updated: 2026-12-26T10:20:47.653147+13:00._
 
-[Read the latest digest](digests/2026-12-25.html)
+[Read the latest digest](digests/2026-12-26.html)
 
 ## Latest top links
 
-- [OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident) — The Verge AI
-- [Book Review: Copilots and Agents for Dynamics 365 Business Central](https://www.sqlservercentral.com/blogs/book-review-copilots-and-agents-for-dynamics-365-business-central) — SQLServerCentral
-- [More Capacity Won’t Always Fix Slow Power BI](https://www.sqlservercentral.com/blogs/more-capacity-wont-always-fix-slow-power-bi) — SQLServerCentral
-- [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/) — TechCrunch AI
-- [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
-- [AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/) — MIT Technology Review AI
-- [Guy Drori: TRY…CATCH to EXCEPTION: why your log rows disappear](https://postgr.es/p/9Iz) — Planet PostgreSQL
-- [Guy Drori: UPDATE … FROM with a JOIN: why PostgreSQL updates every row](https://postgr.es/p/9Iy) — Planet PostgreSQL
+- [Capabilities of Gemini 4 in Medicine](https://arxiv.org/abs/2612.38225) — arXiv cs.AI
+- [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768) — arXiv cs.AI
+- [Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games](https://arxiv.org/abs/2612.38043) — arXiv cs.AI
+- [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](https://arxiv.org/abs/2612.38051) — arXiv cs.AI
+- [Merry Christmas from SQL Server (Bah! Humbug!)](https://www.sqlservercentral.com/blogs/merry-christmas-from-sql-server-bah-humbug) — SQLServerCentral
+- [Chris Travers: Understanding Superuser in PostgreSQL](https://postgr.es/p/9IE) — Planet PostgreSQL
+- [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/) — TechCrunch AI
+- [T-SQL Tuesday #205 (on Christmas): Using AI](https://www.sqlservercentral.com/blogs/t-sql-tuesday-205-on-christmas-using-ai) — SQLServerCentral
 
 ## Recent digests
 
+- [2026-12-26](digests/2026-12-26.html)
 - [2026-12-25](digests/2026-12-25.html)
 - [2026-12-24](digests/2026-12-24.html)
 - [2026-12-23](digests/2026-12-23.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-25T10:19:21.487354+13:00._
 - [2026-11-27](digests/2026-11-27.html)
 - [2026-11-26](digests/2026-11-26.html)
 - [2026-11-25](digests/2026-11-25.html)
-- [2026-11-24](digests/2026-11-24.html)
 
 ## About this site
 
