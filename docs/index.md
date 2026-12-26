@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-26T10:20:47.653147+13:00._
+_Last updated: 2026-12-27T09:10:01.928099+13:00._
 
-[Read the latest digest](digests/2026-12-26.html)
+[Read the latest digest](digests/2026-12-27.html)
 
 ## Latest top links
 
-- [Capabilities of Gemini 4 in Medicine](https://arxiv.org/abs/2612.38225) — arXiv cs.AI
-- [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768) — arXiv cs.AI
-- [Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games](https://arxiv.org/abs/2612.38043) — arXiv cs.AI
-- [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](https://arxiv.org/abs/2612.38051) — arXiv cs.AI
-- [Merry Christmas from SQL Server (Bah! Humbug!)](https://www.sqlservercentral.com/blogs/merry-christmas-from-sql-server-bah-humbug) — SQLServerCentral
-- [Chris Travers: Understanding Superuser in PostgreSQL](https://postgr.es/p/9IE) — Planet PostgreSQL
-- [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/) — TechCrunch AI
-- [T-SQL Tuesday #205 (on Christmas): Using AI](https://www.sqlservercentral.com/blogs/t-sql-tuesday-205-on-christmas-using-ai) — SQLServerCentral
+- [QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075) — arXiv cs.AI
+- [Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization](https://arxiv.org/abs/2612.40621) — arXiv cs.AI
+- [Artur Ścigajło: Two Requests, One Enrollment: Prevent Duplicate Inserts in PostgreSQL with ON CONFLICT](https://postgr.es/p/9IL) — Planet PostgreSQL
+- [What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780) — arXiv cs.AI
+- [Inference-Time Attention Manipulation](https://arxiv.org/abs/2612.39943) — arXiv cs.AI
+- [Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts](https://arxiv.org/abs/2612.39960) — arXiv cs.CL
+- [When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains](https://arxiv.org/abs/2612.40127) — arXiv cs.CL
+- [LiveDraft: Speculative Revision for Streaming Vision-Language Inference](https://arxiv.org/abs/2612.40183) — arXiv cs.CL
 
 ## Recent digests
 
+- [2026-12-27](digests/2026-12-27.html)
 - [2026-12-26](digests/2026-12-26.html)
 - [2026-12-25](digests/2026-12-25.html)
 - [2026-12-24](digests/2026-12-24.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-26T10:20:47.653147+13:00._
 - [2026-11-28](digests/2026-11-28.html)
 - [2026-11-27](digests/2026-11-27.html)
 - [2026-11-26](digests/2026-11-26.html)
-- [2026-11-25](digests/2026-11-25.html)
 
 ## About this site
 
