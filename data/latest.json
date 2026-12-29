@@ -1,38 +1,70 @@
 {
-  "digest_date": "2026-12-28",
-  "generated_at": "2026-12-28T09:42:30.550390+13:00",
+  "digest_date": "2026-12-29",
+  "generated_at": "2026-12-29T13:38:16.551091+13:00",
   "items": [
     {
-      "canonical_url": "https://www.sqlservercentral.com/blogs/sql-server-health-check-your-top-5-delivered",
-      "published": "2026-12-27T16:05:39+00:00",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "published": "2026-12-28T18:05:17+00:00",
       "reasons": [
         "fresh <12h",
-        "sql",
-        "sql server"
+        "model",
+        "agent",
+        "mcp",
+        "enterprise"
+      ],
+      "score": 9.4,
+      "source": "AWS Machine Learning Blog",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "published": "2026-12-28T17:08:11+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "agent",
+        "inference"
+      ],
+      "score": 8.6,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "published": "2026-12-28T20:33:01+00:00",
+      "reasons": [
+        "fresh <12h",
+        "openai",
+        "anthropic",
+        "startup"
+      ],
+      "score": 7.7,
+      "source": "TechCrunch AI",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/sql-agent-jobs-that-lie-about-failures",
+      "published": "2026-12-28T17:02:34+00:00",
+      "reasons": [
+        "fresh <12h",
+        "agent",
+        "sql"
       ],
       "score": 7.4,
       "source": "SQLServerCentral",
-      "summary": "A daily SQL Server health check: five checks, one email, no extra tools. Know what broke before somebody walks over to tell you. The post SQL Server Health Check: Your... The post SQL Server Health Check: Your Top 5, Delivered appeared first on SQLServerCentral .",
-      "title": "SQL Server Health Check: Your Top 5, Delivered",
-      "url": "https://www.sqlservercentral.com/blogs/sql-server-health-check-your-top-5-delivered"
+      "summary": "SQL Agent jobs can report success while a step inside them failed. Find those hidden failures, read sysjobhistory durations correctly, and get real end times. The post SQL Agent Jobs... The post SQL Agent Jobs That Lie About Failures appeared first on SQLServerCentral .",
+      "title": "SQL Agent Jobs That Lie About Failures",
+      "url": "https://www.sqlservercentral.com/blogs/sql-agent-jobs-that-lie-about-failures"
     },
     {
-      "canonical_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "published": "2026-12-27T19:32:22+00:00",
-      "reasons": [
-        "fresh <12h",
-        "gemini",
-        "model"
-      ],
-      "score": 6.9,
-      "source": "TechCrunch AI",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-    },
-    {
-      "canonical_url": "https://postgr.es/p/9JO",
-      "published": "2026-12-27T00:00:00+00:00",
+      "canonical_url": "https://postgr.es/p/9JW",
+      "published": "2026-12-28T00:00:00+00:00",
       "reasons": [
         "fresh <30h",
         "sql",
@@ -40,70 +72,178 @@
       ],
       "score": 6.4,
       "source": "Planet PostgreSQL",
-      "summary": "The tables are the easy part of an Oracle to PostgreSQL migration. The hard part is everything that converts without an error and then gives a different answer: an order total without its cents, an empty string that is no longer NULL , a procedure that commits and saves nothing. To study such cases, I built a migration lab : an Oracle database of an invented retailer, with about 1,500 objects, made hard to convert on purpose. I ran migration tools on it and wrote down what they convert, where they fail and what is left for you. Everything is public on GitHub, so you can repeat it. For all the tables, the free tool Ora2Pg estimates two and a…",
-      "title": "Taras Kloba: Oracle to PostgreSQL Migration: Step-by-Step Guide, Tools & Checklist",
-      "url": "https://postgr.es/p/9JO"
+      "summary": "An invoice arrives twice. The application tries to insert it twice. Oracle rejects the second insert, and the application recognizes ORA-00001 and shows the invoice it already has. In the lab, PostgreSQL behind a SQL proxy rejected the duplicate too. The Python driver raised the same exception and returned the same numeric code. But the field that held ORA-00001 was empty . An application checking that string would have missed the duplicate. That’s what to look for when someone offers to move an Oracle application without rewriting it. Which parts of the conversation with the database have to stay exactly the same? Two ways to keep the SQL A…",
+      "title": "Taras Kloba: Oracle to PostgreSQL Without a Full Rewrite? Liberatii and DbSaci",
+      "url": "https://postgr.es/p/9JW"
     },
     {
-      "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "published": "2026-12-27T14:50:31+00:00",
+      "canonical_url": "https://postgr.es/p/9JR",
+      "published": "2026-12-28T00:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql",
+        "oracle"
+      ],
+      "score": 6.4,
+      "source": "Planet PostgreSQL",
+      "summary": "Imagine: your company has decided to leave Oracle, and the board asks one question. How long will it take? You ask three times and get three answers. 58 days of work. 133. And, with the help of AI, anything between 77 and 224. I didn’t make these numbers up. They all belong to the same database, which I built to test migration tools . The tools count the code. They know nothing about your team: how fast it works, which questions it has answered before, and how it proves that the new database gives the same results as the old one. With one database, you can live with that. With ten, or with a new customer every few months, you need more than…",
+      "title": "Taras Kloba: How to Build an Oracle to PostgreSQL Migration Practice on Azure",
+      "url": "https://postgr.es/p/9JR"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9JX",
+      "published": "2026-12-28T00:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql",
+        "oracle"
+      ],
+      "score": 6.4,
+      "source": "Planet PostgreSQL",
+      "summary": "Would you approve $700,000 a year for PostgreSQL on Azure? For 20 production servers with a standby each, the calculator comes close : $701,940.94. The harder question is whether every application needs a server that large. To see why, start with a smaller example from Azure Catalyst. Five Oracle instances. All five are Ready with conditions . Now look above the chart: Discovery success: 20% . Only one instance supplied database-level data. Start with that one. The Azure Portal screenshots and figures come from Microsoft Learn’s Oracle assessment example , not a run in my lab. The 20-server budget is a separate planning scenario, not a recom…",
+      "title": "Taras Kloba: A Free Oracle to PostgreSQL Assessment with Azure Catalyst",
+      "url": "https://postgr.es/p/9JX"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/my-software-time-machine",
+      "published": "2026-12-28T16:00:00+00:00",
       "reasons": [
         "fresh <12h",
-        "gemini"
+        "sql"
       ],
-      "score": 5.4,
-      "source": "Google DeepMind Blog",
-      "summary": "",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      "score": 5.7,
+      "source": "SQLServerCentral",
+      "summary": "How many of the software packages in the picture below have you used? My actual Teams background. For those of you who have been on a Teams call with... The post My Software Time Machine appeared first on SQLServerCentral .",
+      "title": "My Software Time Machine",
+      "url": "https://www.sqlservercentral.com/blogs/my-software-time-machine"
     },
     {
-      "canonical_url": "https://blog.crossjoin.co.uk/2026/12/27/benefits-of-returning-multiple-resultsets-from-a-single-dax-query",
-      "published": "2026-12-27T16:19:01+00:00",
+      "canonical_url": "https://www.sqlservercentral.com/blogs/my-2026-review-travels",
+      "published": "2026-12-28T14:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.7,
+      "source": "SQLServerCentral",
+      "summary": "I’m trying something a little different this year, as I look back at 2026. I’m looking at data, but also using AI to do some analysis of what has... The post My 2026 Review: Travels appeared first on SQLServerCentral .",
+      "title": "My 2026 Review: Travels",
+      "url": "https://www.sqlservercentral.com/blogs/my-2026-review-travels"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9JV",
+      "published": "2026-12-28T20:07:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql"
+      ],
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "Added SLES 16.1 and LEAP 16.1 support to PostgreSQL RPM repository: https://zypp.postgresql.org/news/sles-16.1-leap-16.1-packages-available/ Please see https://zypp.postgresql.org for installation instructions. Enjoy!",
+      "title": "Devrim GÜNDÜZ: SLES 16.1 and OpenSuSE Leap 16.1 packages are now available",
+      "url": "https://postgr.es/p/9JV"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "published": "2026-12-28T21:27:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model"
+      ],
+      "score": 5.2,
+      "source": "TechCrunch AI",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+      "published": "2026-12-28T16:30:45+00:00",
+      "reasons": [
+        "fresh <12h",
+        "model"
+      ],
+      "score": 5.2,
+      "source": "AWS Machine Learning Blog",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "published": "2026-12-28T15:13:10+00:00",
+      "reasons": [
+        "fresh <12h",
+        "chip"
+      ],
+      "score": 5.1,
+      "source": "The Verge AI",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "published": "2026-12-27T22:15:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "chip"
+      ],
+      "score": 4.4,
+      "source": "TechCrunch AI",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "published": "2026-12-28T22:30:28+00:00",
+      "reasons": [
+        "fresh <12h",
+        "security"
+      ],
+      "score": 4.3,
+      "source": "TechCrunch AI",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "canonical_url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "published": "2026-12-28T12:30:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model"
+      ],
+      "score": 4.3,
+      "source": "The Verge AI",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+    },
+    {
+      "canonical_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "published": "2026-12-28T16:00:00+00:00",
       "reasons": [
         "fresh <12h"
       ],
       "score": 4.0,
-      "source": "Chris Webb's BI Blog",
-      "summary": "Did you know that a single DAX query can have multiple EVALUATE statements and so return multiple resultsets? This is not a new feature – I’m pretty sure it’s been the case since DAX was invented – but since very few people ever wrote DAX queries no-one ever cared about this. Why would you when … Continue reading Benefits Of Returning Multiple Resultsets From A Single DAX Query →",
-      "title": "Benefits Of Returning Multiple Resultsets From A Single DAX Query",
-      "url": "https://blog.crossjoin.co.uk/2026/12/27/benefits-of-returning-multiple-resultsets-from-a-single-dax-query/"
+      "source": "Google AI Blog",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
     },
     {
-      "canonical_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
-      "published": "2026-12-27T17:00:00+00:00",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "published": "2026-12-28T13:00:00+00:00",
       "reasons": [
         "fresh <12h"
       ],
-      "score": 3.5,
-      "source": "TechCrunch AI",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-    },
-    {
-      "canonical_url": "https://postgr.es/p/9JN",
-      "published": "2026-12-27T06:00:00+00:00",
-      "reasons": [
-        "fresh <30h"
-      ],
-      "score": 3.0,
-      "source": "Planet PostgreSQL",
-      "summary": "Skipping the mini-transaction for single-page WAL records removed a lock that had been quietly covering a race: a replica could clear a page's OUTDATE flag one record too early. Separately, a fast shutdown issued right after an online promote could hang until pg_ctl timed out. This article takes both bugs apart and shows how we fixed them.",
-      "title": "Semyon Binev: Inside LogIndex, Part IV: Two Correctness Fixes — the OUTDATE Race and the Online-Promote Shutdown Window",
-      "url": "https://postgr.es/p/9JN"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "published": "2026-12-26T21:30:32+00:00",
-      "reasons": [
-        "fresh <30h"
-      ],
-      "score": 2.7,
-      "source": "TechCrunch AI",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      "score": 3.4,
+      "source": "The Verge AI",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
     }
   ]
 }

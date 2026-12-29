@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-28T09:42:30.550390+13:00._
+_Last updated: 2026-12-29T13:38:16.551091+13:00._
 
-[Read the latest digest](digests/2026-12-28.html)
+[Read the latest digest](digests/2026-12-29.html)
 
 ## Latest top links
 
-- [SQL Server Health Check: Your Top 5, Delivered](https://www.sqlservercentral.com/blogs/sql-server-health-check-your-top-5-delivered) — SQLServerCentral
-- [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/) — TechCrunch AI
-- [Taras Kloba: Oracle to PostgreSQL Migration: Step-by-Step Guide, Tools & Checklist](https://postgr.es/p/9JO) — Planet PostgreSQL
-- [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) — Google DeepMind Blog
-- [Benefits Of Returning Multiple Resultsets From A Single DAX Query](https://blog.crossjoin.co.uk/2026/12/27/benefits-of-returning-multiple-resultsets-from-a-single-dax-query/) — Chris Webb's BI Blog
-- [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/) — TechCrunch AI
-- [Semyon Binev: Inside LogIndex, Part IV: Two Correctness Fixes — the OUTDATE Race and the Online-Promote Shutdown Window](https://postgr.es/p/9JN) — Planet PostgreSQL
-- [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) — TechCrunch AI
+- [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) — AWS Machine Learning Blog
+- [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/) — TechCrunch AI
+- [SQL Agent Jobs That Lie About Failures](https://www.sqlservercentral.com/blogs/sql-agent-jobs-that-lie-about-failures) — SQLServerCentral
+- [Taras Kloba: Oracle to PostgreSQL Without a Full Rewrite? Liberatii and DbSaci](https://postgr.es/p/9JW) — Planet PostgreSQL
+- [Taras Kloba: How to Build an Oracle to PostgreSQL Migration Practice on Azure](https://postgr.es/p/9JR) — Planet PostgreSQL
+- [Taras Kloba: A Free Oracle to PostgreSQL Assessment with Azure Catalyst](https://postgr.es/p/9JX) — Planet PostgreSQL
+- [My Software Time Machine](https://www.sqlservercentral.com/blogs/my-software-time-machine) — SQLServerCentral
 
 ## Recent digests
 
+- [2026-12-29](digests/2026-12-29.html)
 - [2026-12-28](digests/2026-12-28.html)
 - [2026-12-27](digests/2026-12-27.html)
 - [2026-12-26](digests/2026-12-26.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-28T09:42:30.550390+13:00._
 - [2026-11-30](digests/2026-11-30.html)
 - [2026-11-29](digests/2026-11-29.html)
 - [2026-11-28](digests/2026-11-28.html)
-- [2026-11-27](digests/2026-11-27.html)
 
 ## About this site
 
