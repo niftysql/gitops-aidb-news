@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-29T13:38:16.551091+13:00._
+_Last updated: 2026-12-30T11:15:04.830806+13:00._
 
-[Read the latest digest](digests/2026-12-29.html)
+[Read the latest digest](digests/2026-12-30.html)
 
 ## Latest top links
 
-- [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
-- [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) — AWS Machine Learning Blog
-- [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/) — TechCrunch AI
-- [SQL Agent Jobs That Lie About Failures](https://www.sqlservercentral.com/blogs/sql-agent-jobs-that-lie-about-failures) — SQLServerCentral
-- [Taras Kloba: Oracle to PostgreSQL Without a Full Rewrite? Liberatii and DbSaci](https://postgr.es/p/9JW) — Planet PostgreSQL
-- [Taras Kloba: How to Build an Oracle to PostgreSQL Migration Practice on Azure](https://postgr.es/p/9JR) — Planet PostgreSQL
-- [Taras Kloba: A Free Oracle to PostgreSQL Assessment with Azure Catalyst](https://postgr.es/p/9JX) — Planet PostgreSQL
-- [My Software Time Machine](https://www.sqlservercentral.com/blogs/my-software-time-machine) — SQLServerCentral
+- [Pavlo Golub: Postgres 20 adds IMPLIES, and you don’t need it \[VIDEO\]](https://postgr.es/p/9K0) — Planet PostgreSQL
+- [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) — The Verge AI
+- [Failed Job Alerts That Actually Tell You Why](https://www.sqlservercentral.com/blogs/failed-job-alerts-that-actually-tell-you-why) — SQLServerCentral
+- [The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/) — Google AI Blog
+- [When One SQL Server Session Brings Everything to a Halt](https://www.sqlservercentral.com/blogs/when-one-sql-server-session-brings-everything-to-a-halt) — SQLServerCentral
+- [Devrim GÜNDÜZ: The PostgreSQL RPM repositories in 2026, in numbers](https://postgr.es/p/9JZ) — Planet PostgreSQL
+- [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) — The Verge AI
 
 ## Recent digests
 
+- [2026-12-30](digests/2026-12-30.html)
 - [2026-12-29](digests/2026-12-29.html)
 - [2026-12-28](digests/2026-12-28.html)
 - [2026-12-27](digests/2026-12-27.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-29T13:38:16.551091+13:00._
 - [2026-12-01](digests/2026-12-01.html)
 - [2026-11-30](digests/2026-11-30.html)
 - [2026-11-29](digests/2026-11-29.html)
-- [2026-11-28](digests/2026-11-28.html)
 
 ## About this site
 

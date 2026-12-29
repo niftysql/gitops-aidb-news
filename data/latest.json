@@ -1,56 +1,56 @@
 {
-  "digest_date": "2026-12-29",
-  "generated_at": "2026-12-29T13:38:16.551091+13:00",
+  "digest_date": "2026-12-30",
+  "generated_at": "2026-12-30T11:15:04.830806+13:00",
   "items": [
     {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
-      "published": "2026-12-28T18:05:17+00:00",
+      "canonical_url": "https://postgr.es/p/9K0",
+      "published": "2026-12-29T08:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql",
+        "sql server",
+        "oracle",
+        "mysql"
+      ],
+      "score": 8.9,
+      "source": "Planet PostgreSQL",
+      "summary": "Postgres 20 adds a new logical operator: IMPLIES . Strictly speaking you don’t need it, since NOT and OR already say the same thing. But look what it does to a CHECK constraint. 🙂 In the video I write the same rule four ways and check where they disagree on NULL . Then I show why chaining IMPLIES is a syntax error, what actually gets stored in the catalog, and which other databases have the operator (MySQL, SQL Server, Oracle and SQLite are covered). It was committed to the development branch on 2026-12-11, so it is not released yet. All terminal output in the video is from a 20devel build. IMPLIES was written by Vik Fearing with Nathan Boss…",
+      "title": "Pavlo Golub: Postgres 20 adds IMPLIES, and you don’t need it [VIDEO]",
+      "url": "https://postgr.es/p/9K0"
+    },
+    {
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
+      "published": "2026-12-29T16:50:05+00:00",
       "reasons": [
         "fresh <12h",
         "model",
-        "agent",
-        "mcp",
-        "enterprise"
-      ],
-      "score": 9.4,
-      "source": "AWS Machine Learning Blog",
-      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
-      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
-    },
-    {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
-      "published": "2026-12-28T17:08:11+00:00",
-      "reasons": [
-        "fresh <12h",
-        "openai",
         "agent",
         "inference"
       ],
       "score": 8.6,
       "source": "AWS Machine Learning Blog",
-      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
-      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+      "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/"
     },
     {
-      "canonical_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-      "published": "2026-12-28T20:33:01+00:00",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "published": "2026-12-29T11:11:29+00:00",
       "reasons": [
         "fresh <12h",
-        "openai",
         "anthropic",
-        "startup"
+        "claude",
+        "developer"
       ],
-      "score": 7.7,
-      "source": "TechCrunch AI",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+      "score": 7.6,
+      "source": "The Verge AI",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
     },
     {
-      "canonical_url": "https://www.sqlservercentral.com/blogs/sql-agent-jobs-that-lie-about-failures",
-      "published": "2026-12-28T17:02:34+00:00",
+      "canonical_url": "https://www.sqlservercentral.com/blogs/failed-job-alerts-that-actually-tell-you-why",
+      "published": "2026-12-29T16:15:30+00:00",
       "reasons": [
         "fresh <12h",
         "agent",
@@ -58,192 +58,194 @@
       ],
       "score": 7.4,
       "source": "SQLServerCentral",
-      "summary": "SQL Agent jobs can report success while a step inside them failed. Find those hidden failures, read sysjobhistory durations correctly, and get real end times. The post SQL Agent Jobs... The post SQL Agent Jobs That Lie About Failures appeared first on SQLServerCentral .",
-      "title": "SQL Agent Jobs That Lie About Failures",
-      "url": "https://www.sqlservercentral.com/blogs/sql-agent-jobs-that-lie-about-failures"
+      "summary": "Failed job alerts for SQL Agent that include the error message, go to the team that owns the job, and skip repeats. One procedure, no per-job setup. The post Failed... The post Failed Job Alerts That Actually Tell You Why appeared first on SQLServerCentral .",
+      "title": "Failed Job Alerts That Actually Tell You Why",
+      "url": "https://www.sqlservercentral.com/blogs/failed-job-alerts-that-actually-tell-you-why"
     },
     {
-      "canonical_url": "https://postgr.es/p/9JW",
-      "published": "2026-12-28T00:00:00+00:00",
+      "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "published": "2026-12-29T15:00:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "gemini",
+        "model"
+      ],
+      "score": 7.4,
+      "source": "Google AI Blog",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    },
+    {
+      "canonical_url": "https://www.sqlservercentral.com/blogs/when-one-sql-server-session-brings-everything-to-a-halt",
+      "published": "2026-12-29T12:15:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "sql",
+        "sql server"
+      ],
+      "score": 7.4,
+      "source": "SQLServerCentral",
+      "summary": "When SQL Server blocking affects application performance, terminating a session might seem like the quickest fix. But understanding what's holding the locks and why can help prevent the same... The post When One SQL Server Session Brings Everything to a Halt appeared first on SQLServerCentral .",
+      "title": "When One SQL Server Session Brings Everything to a Halt",
+      "url": "https://www.sqlservercentral.com/blogs/when-one-sql-server-session-brings-everything-to-a-halt"
+    },
+    {
+      "canonical_url": "https://postgr.es/p/9JZ",
+      "published": "2026-12-29T06:20:00+00:00",
       "reasons": [
         "fresh <30h",
-        "sql",
-        "oracle"
+        "claude",
+        "sql"
       ],
       "score": 6.4,
       "source": "Planet PostgreSQL",
-      "summary": "An invoice arrives twice. The application tries to insert it twice. Oracle rejects the second insert, and the application recognizes ORA-00001 and shows the invoice it already has. In the lab, PostgreSQL behind a SQL proxy rejected the duplicate too. The Python driver raised the same exception and returned the same numeric code. But the field that held ORA-00001 was empty . An application checking that string would have missed the duplicate. That’s what to look for when someone offers to move an Oracle application without rewriting it. Which parts of the conversation with the database have to stay exactly the same? Two ways to keep the SQL A…",
-      "title": "Taras Kloba: Oracle to PostgreSQL Without a Full Rewrite? Liberatii and DbSaci",
-      "url": "https://postgr.es/p/9JW"
+      "summary": "The year is almost over, so I looked at the git history of the three repositories behind the PostgreSQL RPMs: pgrpms (the spec files), and the yum.postgresql.org and zypp.postgresql.org websites. I intentionally ignored pgweb git repo for very funny reason (I used to break .org website, but nowadays I don't, so fingers crossed!) All numbers are as of 28 December 2026. Utilised Claude for crunching numbers: Commits Repository 2025 (to 28 Dec) 2026 (to 28 Dec) Change pgrpms 1,591 2,638 +66% yum.postgresql.org website 394 158 -60% zypp.postgresql.org website 20 62 +210% Total 2,005 2,858 +43% The year had two very different parts. Until the end…",
+      "title": "Devrim GÜNDÜZ: The PostgreSQL RPM repositories in 2026, in numbers",
+      "url": "https://postgr.es/p/9JZ"
     },
     {
-      "canonical_url": "https://postgr.es/p/9JR",
-      "published": "2026-12-28T00:00:00+00:00",
+      "canonical_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "published": "2026-12-29T13:57:14+00:00",
       "reasons": [
-        "fresh <30h",
-        "sql",
-        "oracle"
+        "fresh <12h",
+        "training",
+        "privacy"
       ],
-      "score": 6.4,
-      "source": "Planet PostgreSQL",
-      "summary": "Imagine: your company has decided to leave Oracle, and the board asks one question. How long will it take? You ask three times and get three answers. 58 days of work. 133. And, with the help of AI, anything between 77 and 224. I didn’t make these numbers up. They all belong to the same database, which I built to test migration tools . The tools count the code. They know nothing about your team: how fast it works, which questions it has answered before, and how it proves that the new database gives the same results as the old one. With one database, you can live with that. With ten, or with a new customer every few months, you need more than…",
-      "title": "Taras Kloba: How to Build an Oracle to PostgreSQL Migration Practice on Azure",
-      "url": "https://postgr.es/p/9JR"
+      "score": 5.9,
+      "source": "The Verge AI",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
     },
     {
-      "canonical_url": "https://postgr.es/p/9JX",
-      "published": "2026-12-28T00:00:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "sql",
-        "oracle"
-      ],
-      "score": 6.4,
-      "source": "Planet PostgreSQL",
-      "summary": "Would you approve $700,000 a year for PostgreSQL on Azure? For 20 production servers with a standby each, the calculator comes close : $701,940.94. The harder question is whether every application needs a server that large. To see why, start with a smaller example from Azure Catalyst. Five Oracle instances. All five are Ready with conditions . Now look above the chart: Discovery success: 20% . Only one instance supplied database-level data. Start with that one. The Azure Portal screenshots and figures come from Microsoft Learn’s Oracle assessment example , not a run in my lab. The 20-server budget is a separate planning scenario, not a recom…",
-      "title": "Taras Kloba: A Free Oracle to PostgreSQL Assessment with Azure Catalyst",
-      "url": "https://postgr.es/p/9JX"
-    },
-    {
-      "canonical_url": "https://www.sqlservercentral.com/blogs/my-software-time-machine",
-      "published": "2026-12-28T16:00:00+00:00",
+      "canonical_url": "https://www.sqlbi.com/tv/what-happened-in-2026",
+      "published": "2026-12-29T11:00:17+00:00",
       "reasons": [
         "fresh <12h",
         "sql"
       ],
-      "score": 5.7,
-      "source": "SQLServerCentral",
-      "summary": "How many of the software packages in the picture below have you used? My actual Teams background. For those of you who have been on a Teams call with... The post My Software Time Machine appeared first on SQLServerCentral .",
-      "title": "My Software Time Machine",
-      "url": "https://www.sqlservercentral.com/blogs/my-software-time-machine"
+      "score": 5.6,
+      "source": "SQLBI",
+      "summary": "A recap of the news in the DAX and SQLBI world in 2026 and a preview of what is coming in 2027. Happy New Year! All links in the blog post: https://www.sqlbi.com/blog/marco/2026/12/28/what-happened-in-the-dax-world-in-2026/",
+      "title": "What happened in 2026",
+      "url": "https://www.sqlbi.com/tv/what-happened-in-2026/"
     },
     {
-      "canonical_url": "https://www.sqlservercentral.com/blogs/my-2026-review-travels",
-      "published": "2026-12-28T14:00:00+00:00",
-      "reasons": [
-        "fresh <12h",
-        "sql"
-      ],
-      "score": 5.7,
-      "source": "SQLServerCentral",
-      "summary": "I’m trying something a little different this year, as I look back at 2026. I’m looking at data, but also using AI to do some analysis of what has... The post My 2026 Review: Travels appeared first on SQLServerCentral .",
-      "title": "My 2026 Review: Travels",
-      "url": "https://www.sqlservercentral.com/blogs/my-2026-review-travels"
-    },
-    {
-      "canonical_url": "https://postgr.es/p/9JV",
-      "published": "2026-12-28T20:07:00+00:00",
+      "canonical_url": "https://postgr.es/p/9K1",
+      "published": "2026-12-29T18:43:57+00:00",
       "reasons": [
         "fresh <12h",
         "sql"
       ],
       "score": 5.5,
       "source": "Planet PostgreSQL",
-      "summary": "Added SLES 16.1 and LEAP 16.1 support to PostgreSQL RPM repository: https://zypp.postgresql.org/news/sles-16.1-leap-16.1-packages-available/ Please see https://zypp.postgresql.org for installation instructions. Enjoy!",
-      "title": "Devrim GÜNDÜZ: SLES 16.1 and OpenSuSE Leap 16.1 packages are now available",
-      "url": "https://postgr.es/p/9JV"
+      "summary": "On 3rd of July 2026, Fujii Masao committed patch: Add log_statement_max_length GUC to limit logged statement text Very large statements can make server logs grow unexpectedly. This is particularly painful when applications accidentally or intentionally send huge literal values and statement logging is enabled: the full statement text may be written to the log … Continue reading \"Waiting for PostgreSQL 20 – Add log_statement_max_length GUC to limit logged statement text\"",
+      "title": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add log_statement_max_length GUC to limit logged statement text",
+      "url": "https://postgr.es/p/9K1"
     },
     {
-      "canonical_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
-      "published": "2026-12-28T21:27:00+00:00",
+      "canonical_url": "https://postgr.es/p/9J_",
+      "published": "2026-12-29T12:11:21+00:00",
       "reasons": [
         "fresh <12h",
-        "model"
+        "sql"
       ],
-      "score": 5.2,
-      "source": "TechCrunch AI",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "This one actually came in three commits, so let's go through all of them. On 2nd of July 2026, Amit Kapila committed patch: Allow logical replication conflicts to be logged to a table. Until now, logical replication conflicts were only written as plain text to the server log, which is hard to query, analyze, … Continue reading \"Waiting for PostgreSQL 20 – Allow logical replication conflicts to be logged to a table\"",
+      "title": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Allow logical replication conflicts to be logged to a table",
+      "url": "https://postgr.es/p/9J_"
     },
     {
-      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
-      "published": "2026-12-28T16:30:45+00:00",
+      "canonical_url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
+      "published": "2026-12-29T16:52:04+00:00",
       "reasons": [
         "fresh <12h",
-        "model"
+        "agent"
       ],
       "score": 5.2,
       "source": "AWS Machine Learning Blog",
-      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
-      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
+      "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/"
     },
     {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "published": "2026-12-28T15:13:10+00:00",
+      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "published": "2026-12-29T13:00:00+00:00",
       "reasons": [
         "fresh <12h",
-        "chip"
+        "claude"
       ],
       "score": 5.1,
       "source": "The Verge AI",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
     },
     {
-      "canonical_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
-      "published": "2026-12-27T22:15:00+00:00",
-      "reasons": [
-        "fresh <30h",
-        "chip"
-      ],
-      "score": 4.4,
-      "source": "TechCrunch AI",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
-    },
-    {
-      "canonical_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
-      "published": "2026-12-28T22:30:28+00:00",
+      "canonical_url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "published": "2026-12-29T13:00:00+00:00",
       "reasons": [
         "fresh <12h",
-        "security"
+        "regulation"
+      ],
+      "score": 5.1,
+      "source": "The Verge AI",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+    },
+    {
+      "canonical_url": "https://www.sqlbi.com/blog/marco/2026/12/28/what-happened-in-the-dax-world-in-2026",
+      "published": "2026-12-28T20:00:11+00:00",
+      "reasons": [
+        "fresh <30h",
+        "sql"
+      ],
+      "score": 4.8,
+      "source": "SQLBI",
+      "summary": "It is time for our annual review of what happened in the DAX and SQLBI worlds, and what we should expect in 2027! If 2025 was the year of major additions to the DAX language, 2026 was the year that…",
+      "title": "What happened in the DAX world in 2026",
+      "url": "https://www.sqlbi.com/blog/marco/2026/12/28/what-happened-in-the-dax-world-in-2026/"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "published": "2026-12-29T20:15:00+00:00",
+      "reasons": [
+        "fresh <12h",
+        "robotics"
       ],
       "score": 4.3,
       "source": "TechCrunch AI",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
     },
     {
-      "canonical_url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "published": "2026-12-28T12:30:00+00:00",
+      "canonical_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "published": "2026-12-29T16:05:00+00:00",
       "reasons": [
-        "fresh <30h",
-        "model"
+        "fresh <12h",
+        "startup"
       ],
       "score": 4.3,
-      "source": "The Verge AI",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
-      "title": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+      "source": "TechCrunch AI",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
     },
     {
-      "canonical_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-      "published": "2026-12-28T16:00:00+00:00",
+      "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "published": "2026-12-29T15:00:00+00:00",
       "reasons": [
         "fresh <12h"
       ],
       "score": 4.0,
       "source": "Google AI Blog",
-      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
-    },
-    {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "published": "2026-12-28T13:00:00+00:00",
-      "reasons": [
-        "fresh <12h"
-      ],
-      "score": 3.4,
-      "source": "The Verge AI",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
     }
   ]
 }
