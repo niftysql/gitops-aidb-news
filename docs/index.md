@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-30T11:15:04.830806+13:00._
+_Last updated: 2026-12-31T12:38:50.947549+13:00._
 
-[Read the latest digest](digests/2026-12-30.html)
+[Read the latest digest](digests/2026-12-31.html)
 
 ## Latest top links
 
-- [Pavlo Golub: Postgres 20 adds IMPLIES, and you don’t need it \[VIDEO\]](https://postgr.es/p/9K0) — Planet PostgreSQL
-- [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
-- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) — The Verge AI
-- [Failed Job Alerts That Actually Tell You Why](https://www.sqlservercentral.com/blogs/failed-job-alerts-that-actually-tell-you-why) — SQLServerCentral
-- [The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/) — Google AI Blog
-- [When One SQL Server Session Brings Everything to a Halt](https://www.sqlservercentral.com/blogs/when-one-sql-server-session-brings-everything-to-a-halt) — SQLServerCentral
-- [Devrim GÜNDÜZ: The PostgreSQL RPM repositories in 2026, in numbers](https://postgr.es/p/9JZ) — Planet PostgreSQL
-- [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) — The Verge AI
+- [Lightweight Detection of AI-Generated Text Across Domains: A Comparative Study of TF-IDF and Sentence Embedding Classifiers on the HC3 Benchmark](https://arxiv.org/abs/2612.42461) — arXiv cs.CL
+- [The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks](https://arxiv.org/abs/2612.42955) — arXiv cs.CL
+- [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/) — AWS Machine Learning Blog
+- [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
+- [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) — The Verge AI
+- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) — The Verge AI
+- [Limited Benefits of Artificial Language Pre-pretraining in Low-Resource Settings: Evidence from 19 Languages](https://arxiv.org/abs/2612.42366) — arXiv cs.CL
+- [Put the Gold Labels on the Shortcut-Breaking Data: Label Allocation for Robust Distillation from LLM Teachers](https://arxiv.org/abs/2612.42458) — arXiv cs.CL
 
 ## Recent digests
 
+- [2026-12-31](digests/2026-12-31.html)
 - [2026-12-30](digests/2026-12-30.html)
 - [2026-12-29](digests/2026-12-29.html)
 - [2026-12-28](digests/2026-12-28.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-30T11:15:04.830806+13:00._
 - [2026-12-03](digests/2026-12-03.html)
 - [2026-12-01](digests/2026-12-01.html)
 - [2026-11-30](digests/2026-11-30.html)
-- [2026-11-29](digests/2026-11-29.html)
 
 ## About this site
 
