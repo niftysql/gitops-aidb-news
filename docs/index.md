@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2026-12-31T12:38:50.947549+13:00._
+_Last updated: 2027-01-01T10:53:24.347063+13:00._
 
-[Read the latest digest](digests/2026-12-31.html)
+[Read the latest digest](digests/2027-01-01.html)
 
 ## Latest top links
 
-- [Lightweight Detection of AI-Generated Text Across Domains: A Comparative Study of TF-IDF and Sentence Embedding Classifiers on the HC3 Benchmark](https://arxiv.org/abs/2612.42461) — arXiv cs.CL
-- [The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks](https://arxiv.org/abs/2612.42955) — arXiv cs.CL
-- [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/) — AWS Machine Learning Blog
-- [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/) — AWS Machine Learning Blog
-- [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) — The Verge AI
-- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) — The Verge AI
-- [Limited Benefits of Artificial Language Pre-pretraining in Low-Resource Settings: Evidence from 19 Languages](https://arxiv.org/abs/2612.42366) — arXiv cs.CL
-- [Put the Gold Labels on the Shortcut-Breaking Data: Label Allocation for Robust Distillation from LLM Teachers](https://arxiv.org/abs/2612.42458) — arXiv cs.CL
+- [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/) — TechCrunch AI
+- [Primary Key on a Nullable Column: Fixing Msg 8111](https://www.sqlservercentral.com/blogs/primary-key-on-a-nullable-column-fixing-msg-8111) — SQLServerCentral
+- [Artur Ścigajło: PostgreSQL 19: Two Concurrent INSERTs, One Row – ON CONFLICT DO SELECT](https://postgr.es/p/9Kk) — Planet PostgreSQL
+- [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/) — TechCrunch AI
+- [Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform](https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/) — AWS Machine Learning Blog
+- [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) — The Verge AI
+- [Gabriele Bartolini: CloudNativePG in 2026: Incubation, three releases and an ecosystem](https://postgr.es/p/9Ka) — Planet PostgreSQL
+- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) — The Verge AI
 
 ## Recent digests
 
+- [2027-01-01](digests/2027-01-01.html)
 - [2026-12-31](digests/2026-12-31.html)
 - [2026-12-30](digests/2026-12-30.html)
 - [2026-12-29](digests/2026-12-29.html)
@@ -46,7 +47,6 @@ _Last updated: 2026-12-31T12:38:50.947549+13:00._
 - [2026-12-04](digests/2026-12-04.html)
 - [2026-12-03](digests/2026-12-03.html)
 - [2026-12-01](digests/2026-12-01.html)
-- [2026-11-30](digests/2026-11-30.html)
 
 ## About this site
 
