@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2027-01-01T10:53:24.347063+13:00._
+_Last updated: 2027-01-02T11:18:13.695957+13:00._
 
-[Read the latest digest](digests/2027-01-01.html)
+[Read the latest digest](digests/2027-01-02.html)
 
 ## Latest top links
 
-- [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/) — TechCrunch AI
-- [Primary Key on a Nullable Column: Fixing Msg 8111](https://www.sqlservercentral.com/blogs/primary-key-on-a-nullable-column-fixing-msg-8111) — SQLServerCentral
-- [Artur Ścigajło: PostgreSQL 19: Two Concurrent INSERTs, One Row – ON CONFLICT DO SELECT](https://postgr.es/p/9Kk) — Planet PostgreSQL
-- [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/) — TechCrunch AI
-- [Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform](https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/) — AWS Machine Learning Blog
-- [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) — The Verge AI
-- [Gabriele Bartolini: CloudNativePG in 2026: Incubation, three releases and an ecosystem](https://postgr.es/p/9Ka) — Planet PostgreSQL
-- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) — The Verge AI
+- [SQL Server Spatial: Happy New Year from Paris 2026](https://www.sqlservercentral.com/blogs/sql-server-spatial-happy-new-year-from-paris-2026) — SQLServerCentral
+- [Anthropic says it ‘unintentionally’ sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift) — The Verge AI
+- [2026 Reflections: Growth at Redgate](https://www.sqlservercentral.com/blogs/2026-reflections-growth-at-redgate) — SQLServerCentral
+- [New Year, New Beginnings, and a Fresh Perspective](https://www.sqlservercentral.com/blogs/new-year-new-beginnings-and-a-fresh-perspective) — SQLServerCentral
+- [Andrei Lepikhov: DuckDB, PostgreSQL and one keynote demo](https://postgr.es/p/9Kl) — Planet PostgreSQL
+- [Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027) — The Verge AI
+- [Power BI Report Server: NTLM vs. Kerberos Authentication](https://www.sqlservercentral.com/blogs/power-bi-report-server-ntlm-vs-kerberos-authentication) — SQLServerCentral
+- [Rafia Sabih: Can I drop this index?](https://postgr.es/p/9Km) — Planet PostgreSQL
 
 ## Recent digests
 
+- [2027-01-02](digests/2027-01-02.html)
 - [2027-01-01](digests/2027-01-01.html)
 - [2026-12-31](digests/2026-12-31.html)
 - [2026-12-30](digests/2026-12-30.html)
@@ -46,7 +47,6 @@ _Last updated: 2027-01-01T10:53:24.347063+13:00._
 - [2026-12-05](digests/2026-12-05.html)
 - [2026-12-04](digests/2026-12-04.html)
 - [2026-12-03](digests/2026-12-03.html)
-- [2026-12-01](digests/2026-12-01.html)
 
 ## About this site
 
