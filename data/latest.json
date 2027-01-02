@@ -1,136 +1,164 @@
 {
-  "digest_date": "2027-01-02",
-  "generated_at": "2027-01-02T11:18:13.695957+13:00",
+  "digest_date": "2027-01-03",
+  "generated_at": "2027-01-03T09:47:22.812559+13:00",
   "items": [
     {
-      "canonical_url": "https://www.sqlservercentral.com/blogs/sql-server-spatial-happy-new-year-from-paris-2026",
-      "published": "2027-01-01T16:30:37+00:00",
+      "canonical_url": "https://postgr.es/p/9KC",
+      "published": "2027-01-02T15:33:31+00:00",
       "reasons": [
         "fresh <12h",
         "sql",
-        "sql server"
+        "sql server",
+        "oracle",
+        "mysql"
       ],
-      "score": 7.4,
-      "source": "SQLServerCentral",
-      "summary": "SQL Server Spatial data draws a New Year card in SSMS: fireworks, snow, the Eiffel Tower, the Arc de Triomphe and Notre-Dame. Run it and see. Bonne année! The post... The post SQL Server Spatial: Happy New Year from Paris 2026 appeared first on SQLServerCentral .",
-      "title": "SQL Server Spatial: Happy New Year from Paris 2026",
-      "url": "https://www.sqlservercentral.com/blogs/sql-server-spatial-happy-new-year-from-paris-2026"
+      "score": 9.7,
+      "source": "Planet PostgreSQL",
+      "summary": "It is 2027, and the first results from DB-Engines.com show PostgreSQL as the only major relational database showing growth. Yes, the flaws in the rankings on this site are well known and probably less representative of 'real life' than they should be. And yes, there are other rankings out there. But this site is valuable for showing trends. January 2027's Rankings Microsoft SQL Server scored 691.91, and PostgreSQL scored 691.77. Oracle was first at 1069.93, and MySQL was at 802.37, falling 167 and 65 points, respectively, since last year. Why is PostgreSQL growing? There are several reasons to believe PostgreSQL’s rise will continue. But rem…",
+      "title": "Dave Stokes: 2027 - PostgreSQL in Ascendancy, Other Databases in Regression",
+      "url": "https://postgr.es/p/9KC"
     },
     {
-      "canonical_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "published": "2027-01-01T16:56:47+00:00",
+      "canonical_url": "https://arxiv.org/abs/2612.49532",
+      "published": "2027-01-02T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "gpt",
+        "model",
+        "agent",
+        "benchmark"
+      ],
+      "score": 9.3,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.49532v1 Announce Type: new Abstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, and in most of the folders something is wrong or misleading. An agentic judge checks the finished work against the author's rubric, and an attempt passes only if it meets at least 95% of the criteria. Across 36 model configurations, the top-scoring one, GPT 6.3 Astra, passes 40.7% of its attempts and the median passes 5.3%. Ten of the tasks have n…",
+      "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+      "url": "https://arxiv.org/abs/2612.49532"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.50976",
+      "published": "2027-01-02T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "benchmark",
+        "training"
+      ],
+      "score": 9.3,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.50976v1 Announce Type: new Abstract: Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward any unnoticed faults. Does optimizing for model performance also lead agents to correct faults in the training pipelines they inherit? We introduce \\textbf{Robust-RSI}, a benchmark comprising 116 executable training environments across four post-training paradigms. Agents take over existing training pipelines without knowing whether or where they contain faults. Alongside model…",
+      "title": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.50976"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.50494",
+      "published": "2027-01-02T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "openai",
+        "gpt",
+        "model",
+        "multimodal"
+      ],
+      "score": 8.4,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.50494v1 Announce Type: new Abstract: OpenAI's Skydive streams desktop video and speech to a proprietary GPT planner that required a costly subscription at launch. Open-source assistants can use cheaper third-party planners, but common turn-based APIs can stream replies without accepting new input during generation. We introduce DuplexBridge, an interaction layer that places a small, fine-tuned native full-duplex model between the client and the planning API. We decouple continuous observation from on-demand planning. The model watches for progress without repeatedly asking the planner whether to wait, and accepts corrections while…",
+      "title": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models",
+      "url": "https://arxiv.org/abs/2612.50494"
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2612.49404",
+      "published": "2027-01-02T05:00:00+00:00",
+      "reasons": [
+        "fresh <30h",
+        "model",
+        "agent",
+        "benchmark"
+      ],
+      "score": 7.6,
+      "source": "arXiv cs.AI",
+      "summary": "arXiv:2612.49404v1 Announce Type: new Abstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time user interactions. Consequently, current agents struggle to handle the non-deterministic, partially observable nature of modern web applications. This exposes fundamental flaws not just in the models themselves, but in current agent architectures and prompting strategies. To address these deficiencies, we introduce FullStackArena, a novel browser-u…",
+      "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "url": "https://arxiv.org/abs/2612.49404"
+    },
+    {
+      "canonical_url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy",
+      "published": "2027-01-02T18:12:30+00:00",
       "reasons": [
         "fresh <12h",
         "anthropic",
-        "claude"
+        "privacy"
       ],
-      "score": 6.8,
-      "source": "The Verge AI",
-      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
-      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      "score": 6.0,
+      "source": "TechCrunch AI",
+      "summary": "Oops.",
+      "title": "A bad week for Anthropic and privacy",
+      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/"
     },
     {
-      "canonical_url": "https://www.sqlservercentral.com/blogs/2026-reflections-growth-at-redgate",
-      "published": "2027-01-01T14:00:00+00:00",
+      "canonical_url": "https://www.sqlservercentral.com/blogs/change-data-capture-turn-it-off-put-it-back-exactly",
+      "published": "2027-01-02T14:20:10+00:00",
       "reasons": [
         "fresh <12h",
         "sql"
       ],
       "score": 5.7,
       "source": "SQLServerCentral",
-      "summary": "My boss’ boss gave me a reflections template that she had been given by her boss. It was a series of prompts on looking back over the year. There... The post 2026 Reflections: Growth at Redgate appeared first on SQLServerCentral .",
-      "title": "2026 Reflections: Growth at Redgate",
-      "url": "https://www.sqlservercentral.com/blogs/2026-reflections-growth-at-redgate"
+      "summary": "Change Data Capture is easy to turn off. Putting it back exactly as it was is not. Script every capture instance, column list, role and job setting first. The post... The post Change Data Capture: Turn It Off, Put It Back Exactly appeared first on SQLServerCentral .",
+      "title": "Change Data Capture: Turn It Off, Put It Back Exactly",
+      "url": "https://www.sqlservercentral.com/blogs/change-data-capture-turn-it-off-put-it-back-exactly"
     },
     {
-      "canonical_url": "https://www.sqlservercentral.com/blogs/new-year-new-beginnings-and-a-fresh-perspective",
-      "published": "2027-01-01T11:30:00+00:00",
+      "canonical_url": "https://postgr.es/p/9KA",
+      "published": "2027-01-02T10:01:13+00:00",
       "reasons": [
         "fresh <12h",
-        "sql"
-      ],
-      "score": 5.7,
-      "source": "SQLServerCentral",
-      "summary": "We can learn from our experiences without allowing them to define what comes next. We can appreciate what worked, recognize what could have been done differently, and use those... The post New Year, New Beginnings, and a Fresh Perspective appeared first on SQLServerCentral .",
-      "title": "New Year, New Beginnings, and a Fresh Perspective",
-      "url": "https://www.sqlservercentral.com/blogs/new-year-new-beginnings-and-a-fresh-perspective"
-    },
-    {
-      "canonical_url": "https://postgr.es/p/9Kl",
-      "published": "2027-01-01T11:59:49+00:00",
-      "reasons": [
-        "fresh <12h",
-        "sql"
+        "training"
       ],
       "score": 5.5,
       "source": "Planet PostgreSQL",
-      "summary": "In recent years, AWS re:Invent has given us some interesting talks. This year is no exception: the Data & AI Keynote and the DuckDB demonstration in particular offered some quite curious food for thought. I was hooked by a phrase Hannes Mühleisen dropped during the live demo, while running one of the aggregate queries — ‘ 3 billion rows in 2 seconds ’. So how much data did DuckDB grind through that quickly on his MacBook? I took a look at this dataset — NOAA's AIS vessel-tracking data from June 2025 to June 2026. There are 365 daily files, about 300 GB of uncompressed CSV. So what do we get: disk reads plus row processing at 150 GB/s? Someth…",
-      "title": "Andrei Lepikhov: DuckDB, PostgreSQL and one keynote demo",
-      "url": "https://postgr.es/p/9Kl"
+      "summary": "I asked TrainingHub how many pages were in the course workbook. The first search result mentioned the workbook, the learner portal and the number 30 . TrainingHub learning materials policy Participants can download the workbook from the learner portal during the 30 days following the course. The materials are for the enrolled participant's own use. The number tells us how long the download stays available. The page count is missing. Now try a second question. Who can use the materials? Sentence 2 answers it directly. The same policy ranked first for both questions. The question it couldn’t answer got the higher similarity score. How many pag…",
+      "title": "Artur Ścigajło: Spring AI RAG — When the Best Match Can’t Answer the Question",
+      "url": "https://postgr.es/p/9KA"
     },
     {
-      "canonical_url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-      "published": "2027-01-01T13:00:00+00:00",
-      "reasons": [
-        "fresh <12h",
-        "model"
-      ],
-      "score": 5.1,
-      "source": "The Verge AI",
-      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
-      "title": "Meet the new tech laws of 2027",
-      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
-    },
-    {
-      "canonical_url": "https://www.sqlservercentral.com/blogs/power-bi-report-server-ntlm-vs-kerberos-authentication",
-      "published": "2027-01-01T00:15:21+00:00",
+      "canonical_url": "https://postgr.es/p/9Ky",
+      "published": "2027-01-02T00:00:00+00:00",
       "reasons": [
         "fresh <30h",
-        "sql"
+        "sql",
+        "security"
       ],
-      "score": 4.9,
-      "source": "SQLServerCentral",
-      "summary": "\"You cannot pass!\"— Gandalf, J.R.R. Tolkien, The Fellowship of the Ring (1954)(2026-Dec-31) This is a continuation of my previous two posts, Paginated Reporting at Scale: Choosing the Right Microsoft Platform and... The post Power BI Report Server: NTLM vs. Kerberos Authentication appeared first on SQLServerCentral .",
-      "title": "Power BI Report Server: NTLM vs. Kerberos Authentication",
-      "url": "https://www.sqlservercentral.com/blogs/power-bi-report-server-ntlm-vs-kerberos-authentication"
+      "score": 5.5,
+      "source": "Planet PostgreSQL",
+      "summary": "Short answer: Supabase's Security and Performance Advisors catch common baseline problems, such as tables with RLS disabled and foreign keys without an index. They can't tell whether a policy matches your business rules, how a policy changes the plan of a real query, or whether your app will run out of pooler connections under load. Before launch, test access as real user types, read query plans as the authenticated role, and review connections and migrations separately. To check this, I ran the open-source SQL behind the Advisors against generated data in a local container running Supabase's PostgreSQL image ( 17.11.0.004 ). I built four of…",
+      "title": "Kiran Sabne: What Supabase's Built-in Security & Performance Advisors Miss in Production",
+      "url": "https://postgr.es/p/9Ky"
     },
     {
-      "canonical_url": "https://postgr.es/p/9Km",
-      "published": "2027-01-01T00:00:00+00:00",
+      "canonical_url": "https://postgr.es/p/9KB",
+      "published": "2027-01-02T00:00:00+00:00",
       "reasons": [
         "fresh <30h",
         "sql"
       ],
       "score": 4.7,
       "source": "Planet PostgreSQL",
-      "summary": "You are cleaning up a database. The orders table has four indexes, and every one of them takes disk space and adds work to writes. So you ask PostgreSQL which ones are really used: SELECT indexrelname, idx_scan, pg_size_pretty(pg_relation_size(indexrelid)) AS size FROM pg_stat_user_indexes WHERE relname = 'orders' ORDER BY idx_scan DESC ; indexrelname | idx_scan | size ---------------------+----------+------- orders_pkey | 5000 | 64 MB orders_customer_idx | 992 | 21 MB orders_created_idx | 9 | 64 MB orders_amount_idx | 0 | 64 MB Two indexes are clearly busy, and one has never been touched. But what about orders_created_idx ? It takes 64 MB a…",
-      "title": "Rafia Sabih: Can I drop this index?",
-      "url": "https://postgr.es/p/9Km"
+      "summary": "An attacker with a stolen PostgreSQL password tries COPY FROM PROGRAM and pg_authid next. See the errors in your log, and block the address with pgCurfew.",
+      "title": "Dinesh Kumar: PostgreSQL: the right password in the wrong hands",
+      "url": "https://postgr.es/p/9KB"
     },
     {
-      "canonical_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
-      "published": "2027-01-01T18:00:00+00:00",
+      "canonical_url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence",
+      "published": "2027-01-02T18:53:25+00:00",
       "reasons": [
         "fresh <12h"
       ],
       "score": 3.5,
       "source": "TechCrunch AI",
-      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
-      "title": "How to regain control of your feed if you’re sticking with social media",
-      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
-    },
-    {
-      "canonical_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-      "published": "2027-01-01T21:08:31+00:00",
-      "reasons": [
-        "fresh <12h"
-      ],
-      "score": 3.4,
-      "source": "The Verge AI",
-      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
-      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
-      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      "summary": "Asha Sharma is still bullish on AI.",
+      "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+      "url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/"
     }
   ]
 }

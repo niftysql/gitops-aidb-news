@@ -1,22 +1,23 @@
 # Daily AI & DB News
 
-_Last updated: 2027-01-02T11:18:13.695957+13:00._
+_Last updated: 2027-01-03T09:47:22.812559+13:00._
 
-[Read the latest digest](digests/2027-01-02.html)
+[Read the latest digest](digests/2027-01-03.html)
 
 ## Latest top links
 
-- [SQL Server Spatial: Happy New Year from Paris 2026](https://www.sqlservercentral.com/blogs/sql-server-spatial-happy-new-year-from-paris-2026) — SQLServerCentral
-- [Anthropic says it ‘unintentionally’ sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift) — The Verge AI
-- [2026 Reflections: Growth at Redgate](https://www.sqlservercentral.com/blogs/2026-reflections-growth-at-redgate) — SQLServerCentral
-- [New Year, New Beginnings, and a Fresh Perspective](https://www.sqlservercentral.com/blogs/new-year-new-beginnings-and-a-fresh-perspective) — SQLServerCentral
-- [Andrei Lepikhov: DuckDB, PostgreSQL and one keynote demo](https://postgr.es/p/9Kl) — Planet PostgreSQL
-- [Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027) — The Verge AI
-- [Power BI Report Server: NTLM vs. Kerberos Authentication](https://www.sqlservercentral.com/blogs/power-bi-report-server-ntlm-vs-kerberos-authentication) — SQLServerCentral
-- [Rafia Sabih: Can I drop this index?](https://postgr.es/p/9Km) — Planet PostgreSQL
+- [Dave Stokes: 2027 - PostgreSQL in Ascendancy, Other Databases in Regression](https://postgr.es/p/9KC) — Planet PostgreSQL
+- [Newtonometry: Benchmarking AI Agents on Applied Science](https://arxiv.org/abs/2612.49532) — arXiv cs.AI
+- [Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement](https://arxiv.org/abs/2612.50976) — arXiv cs.AI
+- [DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models](https://arxiv.org/abs/2612.50494) — arXiv cs.AI
+- [FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404) — arXiv cs.AI
+- [A bad week for Anthropic and privacy](https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/) — TechCrunch AI
+- [Change Data Capture: Turn It Off, Put It Back Exactly](https://www.sqlservercentral.com/blogs/change-data-capture-turn-it-off-put-it-back-exactly) — SQLServerCentral
+- [Artur Ścigajło: Spring AI RAG — When the Best Match Can’t Answer the Question](https://postgr.es/p/9KA) — Planet PostgreSQL
 
 ## Recent digests
 
+- [2027-01-03](digests/2027-01-03.html)
 - [2027-01-02](digests/2027-01-02.html)
 - [2027-01-01](digests/2027-01-01.html)
 - [2026-12-31](digests/2026-12-31.html)
@@ -46,7 +47,6 @@ _Last updated: 2027-01-02T11:18:13.695957+13:00._
 - [2026-12-06](digests/2026-12-06.html)
 - [2026-12-05](digests/2026-12-05.html)
 - [2026-12-04](digests/2026-12-04.html)
-- [2026-12-03](digests/2026-12-03.html)
 
 ## About this site
 
